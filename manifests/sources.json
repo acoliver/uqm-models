@@ -1,0 +1,2162 @@
+[
+  {
+    "bytes": 1882997,
+    "path": "characters/commander/source/arm_rest_sculpt_01/ref/hero.png",
+    "sha256": "fd85d7080d982590f7261ea6c263f3a78747139d5ba2906a9827504e12408302",
+    "source": "tmp/3d/scratch/commander_wrap/under_biceps_contract/work/commander_human_rebuild_20261111/arm_rest_sculpt_01/ref/hero.png"
+  },
+  {
+    "bytes": 1940018,
+    "path": "characters/commander/source/arm_rest_sculpt_01/ref/hero_shirtless.png",
+    "sha256": "71b9700f8b178664824a7c714e72f7da0d50fdcfc0b8687d621a010ee72125b4",
+    "source": "tmp/3d/scratch/commander_wrap/under_biceps_contract/work/commander_human_rebuild_20261111/arm_rest_sculpt_01/ref/hero_shirtless.png"
+  },
+  {
+    "bytes": 1190930,
+    "path": "characters/commander/source/arm_rest_sculpt_01/ref/tailored_f0161.png",
+    "sha256": "e0901cf8edd4bc8c8fe3a41009ded01303eaab172c945e84cc56a49f2921a96b",
+    "source": "tmp/3d/scratch/commander_wrap/under_biceps_contract/work/commander_human_rebuild_20261111/arm_rest_sculpt_01/ref/tailored_f0161.png"
+  },
+  {
+    "bytes": 69301670,
+    "path": "characters/commander/source/arm_rest_sculpt_01/trials/t06.blend",
+    "sha256": "9effd3faabaf28acc9d9b948ce76002aed91717a4f97a392cef09a1a58f4506e",
+    "source": "tmp/3d/scratch/commander_wrap/under_biceps_contract/work/commander_human_rebuild_20261111/arm_rest_sculpt_01/trials/t06.blend"
+  },
+  {
+    "bytes": 1308,
+    "path": "characters/commander/source/arm_volume_reference_01/NOTES.md",
+    "sha256": "99c5d0f2626e56124c62d4c82f4fa2bf5f0fb65bc0fa2bc778baa8b724b44d1c",
+    "source": "tmp/3d/scratch/commander_wrap/under_biceps_contract/work/commander_human_rebuild_20261111/arm_volume_reference_01/NOTES.md"
+  },
+  {
+    "bytes": 980535,
+    "path": "characters/commander/source/arm_volume_reference_01/commander_arm_volume_reference.png",
+    "sha256": "8c79d72d26ff5e01ef39f4ae4be1bcf43ad750b13e39fd62c7b67306b43189ce",
+    "source": "tmp/3d/scratch/commander_wrap/under_biceps_contract/work/commander_human_rebuild_20261111/arm_volume_reference_01/commander_arm_volume_reference.png"
+  },
+  {
+    "bytes": 117034,
+    "path": "characters/commander/source/body/HEAD_ADAPTER.json",
+    "sha256": "049b1439a28d267669c87a8383955aed5bcb85fb788a2e9f7818305b3b37e307",
+    "source": "tmp/3d/scratch/commander_wrap/under_biceps_contract/work/commander_human_rebuild_20261111/body/HEAD_ADAPTER.json"
+  },
+  {
+    "bytes": 103702,
+    "path": "characters/commander/source/body/adapter_final.json",
+    "sha256": "860d8fb3bc6bc55232d9f944c7aaf30e993fdb19a17f809fd34360b954fd3620",
+    "source": "tmp/3d/scratch/commander_wrap/under_biceps_contract/work/commander_human_rebuild_20261111/body/adapter_final.json"
+  },
+  {
+    "bytes": 768,
+    "path": "characters/commander/source/body/authored_shape.json",
+    "sha256": "2db7db251b2edf11b27000ef3c90dae2b0c3b86f918d0ff728f2027d7e398d2d",
+    "source": "tmp/3d/scratch/commander_wrap/under_biceps_contract/work/commander_human_rebuild_20261111/body/authored_shape.json"
+  },
+  {
+    "bytes": 32866,
+    "path": "characters/commander/source/body/buff_physical.json",
+    "sha256": "c34b09da5df911935edda312036b9960b9ba3962c2130b1e5f5dac560701d6ab",
+    "source": "tmp/3d/scratch/commander_wrap/under_biceps_contract/work/commander_human_rebuild_20261111/body/buff_physical.json"
+  },
+  {
+    "bytes": 39707,
+    "path": "characters/commander/source/body/concept.jpg",
+    "sha256": "26426e2dbbf8ce50c8f8b43101b13ca7b930d68c03aa4df72607414a66aac883",
+    "source": "tmp/3d/scratch/commander_wrap/under_biceps_contract/work/commander_human_rebuild_20261111/body/concept.jpg"
+  },
+  {
+    "bytes": 42097,
+    "path": "characters/commander/source/body/concept_shirtless.jpg",
+    "sha256": "08c16c790b5bd99d7d4c2524426aec35f7aa30f03f51d7ba2b94622c27cf6736",
+    "source": "tmp/3d/scratch/commander_wrap/under_biceps_contract/work/commander_human_rebuild_20261111/body/concept_shirtless.jpg"
+  },
+  {
+    "bytes": 32817,
+    "path": "characters/commander/source/body/correction_physical.json",
+    "sha256": "897b5910ccace52fbbeb2f84e9833acb0fc6d9e74fface7b91743804971a4c93",
+    "source": "tmp/3d/scratch/commander_wrap/under_biceps_contract/work/commander_human_rebuild_20261111/body/correction_physical.json"
+  },
+  {
+    "bytes": 45886,
+    "path": "characters/commander/source/body/final_control_channels.json",
+    "sha256": "be74504e7cbd1e47af0e511c4f0494622dcd3b64c8208baf25536f09f2a8a985",
+    "source": "tmp/3d/scratch/commander_wrap/under_biceps_contract/work/commander_human_rebuild_20261111/body/final_control_channels.json"
+  },
+  {
+    "bytes": 225760,
+    "path": "characters/commander/source/body/final_physical.json",
+    "sha256": "b800e26d6c4e72ca6017dd06f0325af06057db1df99cf29bb9eec22d0ddae4db",
+    "source": "tmp/3d/scratch/commander_wrap/under_biceps_contract/work/commander_human_rebuild_20261111/body/final_physical.json"
+  },
+  {
+    "bytes": 786330,
+    "path": "characters/commander/source/body/fold_final_back.png",
+    "sha256": "1c1ccd9cc2e672678ce275607b957d64c6f370076479f7fea82b8de3201db659",
+    "source": "tmp/3d/scratch/commander_wrap/under_biceps_contract/work/commander_human_rebuild_20261111/body/fold_final_back.png"
+  },
+  {
+    "bytes": 811566,
+    "path": "characters/commander/source/body/fold_final_front.png",
+    "sha256": "255b56c352a872091e171c74ecdc4195a01635b65ad4178757c3cfafb32237c3",
+    "source": "tmp/3d/scratch/commander_wrap/under_biceps_contract/work/commander_human_rebuild_20261111/body/fold_final_front.png"
+  },
+  {
+    "bytes": 810691,
+    "path": "characters/commander/source/body/fold_final_quarter.png",
+    "sha256": "1f75cdf67e96616b7531414e75252a8a55311c56aa8244e32fcd04cb98f0bd5d",
+    "source": "tmp/3d/scratch/commander_wrap/under_biceps_contract/work/commander_human_rebuild_20261111/body/fold_final_quarter.png"
+  },
+  {
+    "bytes": 799760,
+    "path": "characters/commander/source/body/fold_final_side.png",
+    "sha256": "7c611dbc34683b3b3fc30259014a2957a4639bfb04a5f4d4b5cf4491dcbfc330",
+    "source": "tmp/3d/scratch/commander_wrap/under_biceps_contract/work/commander_human_rebuild_20261111/body/fold_final_side.png"
+  },
+  {
+    "bytes": 812855,
+    "path": "characters/commander/source/body/neutral_final_back.png",
+    "sha256": "e55c8e9a1a2c570284bdacdf8a5c42323bd19e51442c77ebaae812030e4bb477",
+    "source": "tmp/3d/scratch/commander_wrap/under_biceps_contract/work/commander_human_rebuild_20261111/body/neutral_final_back.png"
+  },
+  {
+    "bytes": 812525,
+    "path": "characters/commander/source/body/neutral_final_front.png",
+    "sha256": "7e8d541a56a5aba6ac917678b455f25c6b824780348a69aadf0882aba62347b7",
+    "source": "tmp/3d/scratch/commander_wrap/under_biceps_contract/work/commander_human_rebuild_20261111/body/neutral_final_front.png"
+  },
+  {
+    "bytes": 813124,
+    "path": "characters/commander/source/body/neutral_final_quarter.png",
+    "sha256": "47f65650ef214b6e03ab790fdba9eaa4c4ce76d6e2517a07cafe09e409c127aa",
+    "source": "tmp/3d/scratch/commander_wrap/under_biceps_contract/work/commander_human_rebuild_20261111/body/neutral_final_quarter.png"
+  },
+  {
+    "bytes": 801851,
+    "path": "characters/commander/source/body/neutral_final_side.png",
+    "sha256": "1a0cbd535c60c6902ee0d418f55b85fef5a653e8a98b8bb3be8e45fbb85f072b",
+    "source": "tmp/3d/scratch/commander_wrap/under_biceps_contract/work/commander_human_rebuild_20261111/body/neutral_final_side.png"
+  },
+  {
+    "bytes": 5287,
+    "path": "characters/commander/source/body/pose_authorship.json",
+    "sha256": "d80cf114be50731ef43095e65c8f9658b28f3340b93a76d4bd201a29090f55c0",
+    "source": "tmp/3d/scratch/commander_wrap/under_biceps_contract/work/commander_human_rebuild_20261111/body/pose_authorship.json"
+  },
+  {
+    "bytes": 32014,
+    "path": "characters/commander/source/body/seed_physical.json",
+    "sha256": "10f1fa1e87aa418c14a9c572edbfdc34291afaaf9bbc380b63ab52f530434565",
+    "source": "tmp/3d/scratch/commander_wrap/under_biceps_contract/work/commander_human_rebuild_20261111/body/seed_physical.json"
+  },
+  {
+    "bytes": 31361,
+    "path": "characters/commander/source/body/trial2_physical.json",
+    "sha256": "01d2b0ebdff33be0feb810ba2398c59d0b45bf8919c09d95d7cc07fdfbf8e978",
+    "source": "tmp/3d/scratch/commander_wrap/under_biceps_contract/work/commander_human_rebuild_20261111/body/trial2_physical.json"
+  },
+  {
+    "bytes": 10578,
+    "path": "characters/commander/source/face/HANDOFF.md",
+    "sha256": "19623deb2fe203e7e26b311f5cad87ac55003fb2a54660aa5f022e9c87fe5a5d",
+    "source": "tmp/3d/scratch/commander_wrap/under_biceps_contract/work/commander_human_rebuild_20261111/face/HANDOFF.md"
+  },
+  {
+    "bytes": 546,
+    "path": "characters/commander/source/face/compare_t6_originals.json",
+    "sha256": "789e0091bc5eb6236b276d5718244e0df11df74b17607db6abfeb17de8202d2d",
+    "source": "tmp/3d/scratch/commander_wrap/under_biceps_contract/work/commander_human_rebuild_20261111/face/compare_t6_originals.json"
+  },
+  {
+    "bytes": 8740,
+    "path": "characters/commander/source/face/head_contract.json",
+    "sha256": "cdb276229fa9de83236f05c67e1e351ec46262431b97570629708b1490f43c00",
+    "source": "tmp/3d/scratch/commander_wrap/under_biceps_contract/work/commander_human_rebuild_20261111/face/head_contract.json"
+  },
+  {
+    "bytes": 75420079,
+    "path": "characters/commander/source/hair_01/Commander_Hair.blend",
+    "sha256": "978e33b8914e35d12694463d7e29df0516fb38d9a7f76bdbffeb42d495abfa43",
+    "source": "tmp/3d/scratch/commander_wrap/under_biceps_contract/work/commander_human_rebuild_20261111/hair_01/Commander_Hair.blend"
+  },
+  {
+    "bytes": 6858185,
+    "path": "characters/commander/source/hair_01/append/Commander_Hair_Collection.blend",
+    "sha256": "7fef714eb3254b71aca910c1f423f2e3533b0775a5e8187abf5a7d987c37a5e3",
+    "source": "tmp/3d/scratch/commander_wrap/under_biceps_contract/work/commander_human_rebuild_20261111/hair_01/append/Commander_Hair_Collection.blend"
+  },
+  {
+    "bytes": 521077,
+    "path": "characters/commander/source/hair_01/ref/concept_head.png",
+    "sha256": "03e275b6cbf7733e5c57aa01875b63760d28707650f21f1ba1e4783aa5feb952",
+    "source": "tmp/3d/scratch/commander_wrap/under_biceps_contract/work/commander_human_rebuild_20261111/hair_01/ref/concept_head.png"
+  },
+  {
+    "bytes": 592458,
+    "path": "characters/commander/source/hair_01/ref/hero_small.png",
+    "sha256": "91731cc960a50c3593de22dd5a362d41269e25bc0183e0fedf7531c2625b8910",
+    "source": "tmp/3d/scratch/commander_wrap/under_biceps_contract/work/commander_human_rebuild_20261111/hair_01/ref/hero_small.png"
+  },
+  {
+    "bytes": 451864,
+    "path": "characters/commander/source/proportion_v1/concept_grid.jpg",
+    "sha256": "9c75afe286055ede252d871cfe01bd7e9b4474ec15bdca0a12e1fbfb9df7c24c",
+    "source": "tmp/3d/scratch/commander_wrap/under_biceps_contract/work/commander_human_rebuild_20261111/proportion_v1/concept_grid.jpg"
+  },
+  {
+    "bytes": 428494,
+    "path": "characters/commander/source/skin_v1/concept_chest_neck_crop.png",
+    "sha256": "b39bb948f4fb3f816d902168d9bbad579f32fe5702d4e1e4f097841ab14f7b85",
+    "source": "tmp/3d/scratch/commander_wrap/under_biceps_contract/work/commander_human_rebuild_20261111/skin_v1/concept_chest_neck_crop.png"
+  },
+  {
+    "bytes": 215516,
+    "path": "characters/commander/source/skin_v2/concept_sampling_reference.jpg",
+    "sha256": "81facad8941069f571e1bce2f3c268fba6189d2f7bba3703572933fd59eeaa08",
+    "source": "tmp/3d/scratch/commander_wrap/under_biceps_contract/work/commander_human_rebuild_20261111/skin_v2/concept_sampling_reference.jpg"
+  },
+  {
+    "bytes": 312968,
+    "path": "characters/commander/source/skin_v2/reference_epidermis_detail.png",
+    "sha256": "676592e200eafa6eb8b4bc3120d83311f47d8c0a8ea3a2d0f271530a64cb12cb",
+    "source": "tmp/3d/scratch/commander_wrap/under_biceps_contract/work/commander_human_rebuild_20261111/skin_v2/reference_epidermis_detail.png"
+  },
+  {
+    "bytes": 161910,
+    "path": "characters/commander/source/skin_v3/concept_safe.jpg",
+    "sha256": "33b2bbef18e27f3a948bfbb7896176535564da79e7c1c359ad5e4fbd45de71d2",
+    "source": "tmp/3d/scratch/commander_wrap/under_biceps_contract/work/commander_human_rebuild_20261111/skin_v3/concept_safe.jpg"
+  },
+  {
+    "bytes": 68659686,
+    "path": "characters/commander/source/tailored_speech_01/Commander_Speaking.blend",
+    "sha256": "4c60105f1768ec318fad755c3c7aacb4918efd963398649e71c20ad25d99a0f8",
+    "source": "tmp/3d/scratch/commander_wrap/under_biceps_contract/work/commander_human_rebuild_20261111/tailored_speech_01/Commander_Speaking.blend"
+  },
+  {
+    "bytes": 6711,
+    "path": "characters/commander/source/tailored_speech_01/NOTES.md",
+    "sha256": "7cac87293717d0648bab551af8527515c7e623cb177676d6ce214851aaf7cab9",
+    "source": "tmp/3d/scratch/commander_wrap/under_biceps_contract/work/commander_human_rebuild_20261111/tailored_speech_01/NOTES.md"
+  },
+  {
+    "bytes": 4022,
+    "path": "characters/races/CONCEPT_BRIEF.md",
+    "sha256": "6b6f3bda7691252ca300d0603b89c3d57e8f40f50ae34f3e91b8276749502b03",
+    "source": "tmp/3d/races/CONCEPT_BRIEF.md"
+  },
+  {
+    "bytes": 1980,
+    "path": "characters/races/arilou/anim.json",
+    "sha256": "9b313b5a6e7281e0bcede3151f22cd139b27aab6ee1d4682af0e83dcad33bb52",
+    "source": "tmp/3d/races/arilou/anim.json"
+  },
+  {
+    "bytes": 1446,
+    "path": "characters/races/arilou/concept.json",
+    "sha256": "e50a285e7dba194805d0667f18cc394449bf64334a731ea230e01ff2f05dff9f",
+    "source": "tmp/3d/races/arilou/concept.json"
+  },
+  {
+    "bytes": 18021,
+    "path": "characters/races/arilou/game_anims.json",
+    "sha256": "2379ab114b674d527f496bdecefe345df67f8c9801bcfa1ecefafc6074b2980a",
+    "source": "tmp/3d/races/arilou/game_anims.json"
+  },
+  {
+    "bytes": 102223,
+    "path": "characters/races/arilou/game_regions.png",
+    "sha256": "1727caa7392f5bdaa23e953884a5c181677a6c0cd3015358c3701bae8477d259",
+    "source": "tmp/3d/races/arilou/game_regions.png"
+  },
+  {
+    "bytes": 2111514,
+    "path": "characters/races/arilou/hero.png",
+    "sha256": "87ace0f2968e6fce94656506b962a9071758664afeb24011840f1be731a01823",
+    "source": "tmp/3d/races/arilou/hero.png"
+  },
+  {
+    "bytes": 469,
+    "path": "characters/races/arilou/line.json",
+    "sha256": "e6cc978873fa0905cec73a8c90805231421b8c03cf4b157c16f07657f5e5250f",
+    "source": "tmp/3d/races/arilou/line.json"
+  },
+  {
+    "bytes": 17524668,
+    "path": "characters/races/arilou/model.glb",
+    "sha256": "7b9e11eee7a91278a4bab73b5a93d18b68f2fcd935751288644b6c4fec350d43",
+    "source": "tmp/3d/races/arilou/model.glb"
+  },
+  {
+    "bytes": 1759234,
+    "path": "characters/races/arilou/plate.png",
+    "sha256": "a529eaa3a082c7c144068358438dddccb399e2e6d9f67f7bf3d9cba457fcdb36",
+    "source": "tmp/3d/races/arilou/plate.png"
+  },
+  {
+    "bytes": 1044,
+    "path": "characters/races/arilou/scene.json",
+    "sha256": "be92a89fd5a83839915a5de2aba5b99d9a30ddd96892af369b5a8524679f8bd8",
+    "source": "tmp/3d/races/arilou/scene.json"
+  },
+  {
+    "bytes": 281791,
+    "path": "characters/races/arilou/sprite_4x.png",
+    "sha256": "317dedae0a1f7f95979e15d59316a4a2c230c1e6b3359c88b8772b7d512791cf",
+    "source": "tmp/3d/races/arilou/sprite_4x.png"
+  },
+  {
+    "bytes": 1791594,
+    "path": "characters/races/arilou/turnaround.png",
+    "sha256": "a412507cbd08f86f80ae43933d5c30dfdfc0eb682a5cd1f1f88690b14774633c",
+    "source": "tmp/3d/races/arilou/turnaround.png"
+  },
+  {
+    "bytes": 1486,
+    "path": "characters/races/arilou/video.json",
+    "sha256": "d1018a2334c227d58dd24ca0f3c3ce0b16a1d17c3f952602d37e186fe0dac11a",
+    "source": "tmp/3d/races/arilou/video.json"
+  },
+  {
+    "bytes": 79705,
+    "path": "characters/races/briefs.json",
+    "sha256": "33c8e7673ca6c33a292b1cf03f01133553b552659c90f2916b54ee6ef0586c7b",
+    "source": "tmp/3d/races/briefs.json"
+  },
+  {
+    "bytes": 2353,
+    "path": "characters/races/chmmr/anim.json",
+    "sha256": "b0f868ad45c705e3d706e080e6e20e36f1647dd1aa9a2eb6823274aee5e8789c",
+    "source": "tmp/3d/races/chmmr/anim.json"
+  },
+  {
+    "bytes": 1207,
+    "path": "characters/races/chmmr/concept.json",
+    "sha256": "04411eb93b6d8f5d678787b7ef9e20bd1ff18c2b98c12ee12062f0bdd3185d03",
+    "source": "tmp/3d/races/chmmr/concept.json"
+  },
+  {
+    "bytes": 8692,
+    "path": "characters/races/chmmr/game_anims.json",
+    "sha256": "5a13c678f3d41c4deed1086b803d15748b6f24d707dbe4bf5d44543916ac6f50",
+    "source": "tmp/3d/races/chmmr/game_anims.json"
+  },
+  {
+    "bytes": 70688,
+    "path": "characters/races/chmmr/game_regions.png",
+    "sha256": "aa82ba55da11b87008c7d403756e041e5b7b77e0873930f26237163f4f3352f9",
+    "source": "tmp/3d/races/chmmr/game_regions.png"
+  },
+  {
+    "bytes": 2175322,
+    "path": "characters/races/chmmr/hero.png",
+    "sha256": "85e8692e38a8090f7907167dcd7a9d03493c74efc3bd0891b97e8dd0e4538c2c",
+    "source": "tmp/3d/races/chmmr/hero.png"
+  },
+  {
+    "bytes": 478,
+    "path": "characters/races/chmmr/line.json",
+    "sha256": "26af692e2e878896200ad416af568801d352e21f4330e5f9c6eaf6a7c32f2008",
+    "source": "tmp/3d/races/chmmr/line.json"
+  },
+  {
+    "bytes": 17150308,
+    "path": "characters/races/chmmr/model.glb",
+    "sha256": "249e16285ddcc9a3fd53142717203e613a73a03ad4673d2699dfed7345934667",
+    "source": "tmp/3d/races/chmmr/model.glb"
+  },
+  {
+    "bytes": 1842921,
+    "path": "characters/races/chmmr/plate.png",
+    "sha256": "6922d2a72e53ea3ec480c19903067eb78279e89b03089e6372e28210c1363db3",
+    "source": "tmp/3d/races/chmmr/plate.png"
+  },
+  {
+    "bytes": 130,
+    "path": "characters/races/chmmr/scene.json",
+    "sha256": "5c93b45d2f10f45652fe5647aff218c1a6548a1a5234491b69ca3ecc7750c956",
+    "source": "tmp/3d/races/chmmr/scene.json"
+  },
+  {
+    "bytes": 447511,
+    "path": "characters/races/chmmr/sprite_4x.png",
+    "sha256": "10c0e6b1dc77a59554a4b72230fd9c4041b1bd60768d4df7be262b76e188eddd",
+    "source": "tmp/3d/races/chmmr/sprite_4x.png"
+  },
+  {
+    "bytes": 1759319,
+    "path": "characters/races/chmmr/turnaround.png",
+    "sha256": "62321a0a337afdffd971b047427c9591bd49887003d266bb83f77988489c5222",
+    "source": "tmp/3d/races/chmmr/turnaround.png"
+  },
+  {
+    "bytes": 568,
+    "path": "characters/races/chmmr/video.json",
+    "sha256": "9254bbf4e953c8011ed865366224f94d4e069136b8cac549649e48d41c9814e0",
+    "source": "tmp/3d/races/chmmr/video.json"
+  },
+  {
+    "bytes": 155,
+    "path": "characters/races/commander/anim.json",
+    "sha256": "b89524a894a52d2de4f6a3e5e46707d3c732bd2c9c396b1abe56f8acad860616",
+    "source": "tmp/3d/races/commander/anim.json"
+  },
+  {
+    "bytes": 457,
+    "path": "characters/races/commander/concept.json",
+    "sha256": "6a821f02e2268f7c1ddc1857c39d3b31a7a84c9ca16bca8e85ca55794b3fe047",
+    "source": "tmp/3d/races/commander/concept.json"
+  },
+  {
+    "bytes": 513,
+    "path": "characters/races/commander/fit/concept_pose.json",
+    "sha256": "98cf237d5a08741e2a55193a37edf8a33cdd8ed5794e9311d3dd6c736be2b161",
+    "source": "tmp/3d/races/commander/fit/concept_pose.json"
+  },
+  {
+    "bytes": 3372514,
+    "path": "characters/races/commander/fit/face_skin_v5.png",
+    "sha256": "835c39ca8f6525c763a7b8c8e33c9e81385cead818a2d5e94e3ff9dfa128aa3e",
+    "source": "tmp/3d/races/commander/fit/face_skin_v5.png"
+  },
+  {
+    "bytes": 1747,
+    "path": "characters/races/commander/fit/fit_ict.json",
+    "sha256": "7c564958e07eac18ff5db6f3caa21f2446d5aad1b9e57db1875667b84e4f5062",
+    "source": "tmp/3d/races/commander/fit/fit_ict.json"
+  },
+  {
+    "bytes": 571001,
+    "path": "characters/races/commander/fit/hero_face.png",
+    "sha256": "a8d9757c0ac3d9de85d1f86f6c2f89d41a2c1c5a82c2f16b68e3343ed512092a",
+    "source": "tmp/3d/races/commander/fit/hero_face.png"
+  },
+  {
+    "bytes": 1839,
+    "path": "characters/races/commander/fit/ref.json",
+    "sha256": "fa1ebc6f9675ed4937ce3ba68d6a650f74fd0822365199f1edbd96b8075b7dc8",
+    "source": "tmp/3d/races/commander/fit/ref.json"
+  },
+  {
+    "bytes": 755795,
+    "path": "characters/races/commander/fit/ref_front.png",
+    "sha256": "90b4cca6845ea4c5e393a0f8a62405dcd846826d4aea4bf3792456eb35b793a6",
+    "source": "tmp/3d/races/commander/fit/ref_front.png"
+  },
+  {
+    "bytes": 882955,
+    "path": "characters/races/commander/fit/ref_head_front.png",
+    "sha256": "d9d3823750ad9f23b6a8f21bd3296342a85cfccfec622dc5b33710ec7c2f7bd3",
+    "source": "tmp/3d/races/commander/fit/ref_head_front.png"
+  },
+  {
+    "bytes": 870436,
+    "path": "characters/races/commander/fit/ref_head_side.png",
+    "sha256": "5c17d607f16f4935d1f04a7b047e6868eda1c45061911d3bff406b0b86b55689",
+    "source": "tmp/3d/races/commander/fit/ref_head_side.png"
+  },
+  {
+    "bytes": 520642,
+    "path": "characters/races/commander/fit/ref_side.png",
+    "sha256": "c9601fc4f22e9f60aa03bf5dc3247abeb6513d94be31fbaa388ca3c68739d4ab",
+    "source": "tmp/3d/races/commander/fit/ref_side.png"
+  },
+  {
+    "bytes": 10522,
+    "path": "characters/races/commander/game_anims.json",
+    "sha256": "bcce5f4892c1dcfac3617bbbb4f692cfda7ed7f13eba7d27d6fe750414d531e8",
+    "source": "tmp/3d/races/commander/game_anims.json"
+  },
+  {
+    "bytes": 39124,
+    "path": "characters/races/commander/game_regions.png",
+    "sha256": "6f1c2b4cce5f13023774827bb10be84c68943013e40cf95071f3e2ea0066a967",
+    "source": "tmp/3d/races/commander/game_regions.png"
+  },
+  {
+    "bytes": 1882997,
+    "path": "characters/races/commander/hero.png",
+    "sha256": "fd85d7080d982590f7261ea6c263f3a78747139d5ba2906a9827504e12408302",
+    "source": "tmp/3d/races/commander/hero.png"
+  },
+  {
+    "bytes": 1940018,
+    "path": "characters/races/commander/hero_shirtless.png",
+    "sha256": "71b9700f8b178664824a7c714e72f7da0d50fdcfc0b8687d621a010ee72125b4",
+    "source": "tmp/3d/races/commander/hero_shirtless.png"
+  },
+  {
+    "bytes": 27579593,
+    "path": "characters/races/commander/human.blend",
+    "sha256": "847d36b8ce6ebf14772be3b05d2e9bfd84a9a1ad5caf93a84c8b9b0172047b9f",
+    "source": "tmp/3d/races/commander/human.blend"
+  },
+  {
+    "bytes": 1991,
+    "path": "characters/races/commander/human.json",
+    "sha256": "1ed5191e704507f04519b5d1c3a7eb7528f16e6969d81bb825f555bf8562ea31",
+    "source": "tmp/3d/races/commander/human.json"
+  },
+  {
+    "bytes": 514,
+    "path": "characters/races/commander/line.json",
+    "sha256": "bb4a701705be8cfb9978e6280f3ff2fdb19ef27f54676367fdb13e203d8eb058",
+    "source": "tmp/3d/races/commander/line.json"
+  },
+  {
+    "bytes": 31635460,
+    "path": "characters/races/commander/model.glb",
+    "sha256": "b419b05c7e554f336e42d8c95c2195ebd1722ef2af684ac0135d1becd1233252",
+    "source": "tmp/3d/races/commander/model.glb"
+  },
+  {
+    "bytes": 1711046,
+    "path": "characters/races/commander/plate.png",
+    "sha256": "5b907b50ea800c9b96beefbb0b771f1d414f07243d3fc5849097c80d854b09fa",
+    "source": "tmp/3d/races/commander/plate.png"
+  },
+  {
+    "bytes": 169,
+    "path": "characters/races/commander/scene.json",
+    "sha256": "6b72fe6de1b51866601ca56a225f893e0173a94c68628136552f15a816421ecd",
+    "source": "tmp/3d/races/commander/scene.json"
+  },
+  {
+    "bytes": 216777,
+    "path": "characters/races/commander/sprite_4x.png",
+    "sha256": "14b7dc9c36683a716876d1f1e93d8e7bd842af80c1e30cc92e58a21b0c92d4de",
+    "source": "tmp/3d/races/commander/sprite_4x.png"
+  },
+  {
+    "bytes": 626,
+    "path": "characters/races/commander/video.json",
+    "sha256": "5c9393066fb2e7ea4a3fa59c742580d02e57ab6e2e236dd4c8372d7ff37469ca",
+    "source": "tmp/3d/races/commander/video.json"
+  },
+  {
+    "bytes": 393,
+    "path": "characters/races/commander_body/concept.json",
+    "sha256": "08337aac9de3dcb060bf0bcf08476a72166cc76e03132639b6b25b50cd39d036",
+    "source": "tmp/3d/races/commander_body/concept.json"
+  },
+  {
+    "bytes": 17480228,
+    "path": "characters/races/commander_body/model.glb",
+    "sha256": "43c7db067e2e66116863f3b2e5d9b4e5cce11e62bb4449f9b389c7e4c2faddc0",
+    "source": "tmp/3d/races/commander_body/model.glb"
+  },
+  {
+    "bytes": 1404464,
+    "path": "characters/races/commander_body/turnaround.png",
+    "sha256": "ab6dc53e34fe2c5d1cebd1febc4f87592f63a179053f30d77c2d8a6446d99dba",
+    "source": "tmp/3d/races/commander_body/turnaround.png"
+  },
+  {
+    "bytes": 2050,
+    "path": "characters/races/druuge/anim.json",
+    "sha256": "990c6e1bff7142f1b60632591b4383e9e2532f41afc542a0fe1cd08f010cddaa",
+    "source": "tmp/3d/races/druuge/anim.json"
+  },
+  {
+    "bytes": 1438,
+    "path": "characters/races/druuge/concept.json",
+    "sha256": "a4e315034443b3f16f5bbf474f8e773cde4cfe009fb5e8d1927a20e2150a5e2b",
+    "source": "tmp/3d/races/druuge/concept.json"
+  },
+  {
+    "bytes": 6614,
+    "path": "characters/races/druuge/game_anims.json",
+    "sha256": "d6aebaaa3b19053464b7461a71ca9d6b79df9c7aa94e1754a7da7f401aa026e2",
+    "source": "tmp/3d/races/druuge/game_anims.json"
+  },
+  {
+    "bytes": 89823,
+    "path": "characters/races/druuge/game_regions.png",
+    "sha256": "eb3dbeaf0a700adca1ec3e204d3935799272f9df40b5a77e4cabd278ab037894",
+    "source": "tmp/3d/races/druuge/game_regions.png"
+  },
+  {
+    "bytes": 2273401,
+    "path": "characters/races/druuge/hero.png",
+    "sha256": "e1933dcd6a82dd531c1dd72d887183f93382900a181d3fc43500e011efd1fce8",
+    "source": "tmp/3d/races/druuge/hero.png"
+  },
+  {
+    "bytes": 436,
+    "path": "characters/races/druuge/line.json",
+    "sha256": "6ee465b7ce21979f53ffcab757f81449016dfc4c6b25719b1fb3db90e0b90002",
+    "source": "tmp/3d/races/druuge/line.json"
+  },
+  {
+    "bytes": 18864732,
+    "path": "characters/races/druuge/model.glb",
+    "sha256": "c486011dab479d2310d909cccb18f301b68274d8fb33b862b2ce40e8a1e178c7",
+    "source": "tmp/3d/races/druuge/model.glb"
+  },
+  {
+    "bytes": 2020759,
+    "path": "characters/races/druuge/plate.png",
+    "sha256": "26e25490535635d6c16759dd3037a2b5c43bbf7983c66fa53400e7efbe20b7d3",
+    "source": "tmp/3d/races/druuge/plate.png"
+  },
+  {
+    "bytes": 148,
+    "path": "characters/races/druuge/scene.json",
+    "sha256": "57ba51b186b53b77526b96d75206b0ce69cb0b399d7e9021eab1cc062bc920ea",
+    "source": "tmp/3d/races/druuge/scene.json"
+  },
+  {
+    "bytes": 536394,
+    "path": "characters/races/druuge/sprite_4x.png",
+    "sha256": "a1914269cc786ffd7234170e423f3b943a649824dcd3a0656ec34a07a16fd8b8",
+    "source": "tmp/3d/races/druuge/sprite_4x.png"
+  },
+  {
+    "bytes": 2008442,
+    "path": "characters/races/druuge/turnaround.png",
+    "sha256": "64f68876059bcb493f9162b6061c605741e61131b6ff7a5f7ae08f63d1053295",
+    "source": "tmp/3d/races/druuge/turnaround.png"
+  },
+  {
+    "bytes": 591,
+    "path": "characters/races/druuge/video.json",
+    "sha256": "e6c9bff51911d9d4bf1a1eb2aff5d12fab0f405b610cc73ca8cad65ad7a9ab11",
+    "source": "tmp/3d/races/druuge/video.json"
+  },
+  {
+    "bytes": 3087,
+    "path": "characters/races/ilwrath/anim.json",
+    "sha256": "16936c54304a00164eb42d60adebf2ac064d0708598507330a4f8a660d3cc77b",
+    "source": "tmp/3d/races/ilwrath/anim.json"
+  },
+  {
+    "bytes": 3380,
+    "path": "characters/races/ilwrath/concept.json",
+    "sha256": "706d32c6c8a2fe663d320f756013ceaccabcd542414abc1656091e00458d12b8",
+    "source": "tmp/3d/races/ilwrath/concept.json"
+  },
+  {
+    "bytes": 3321,
+    "path": "characters/races/ilwrath/game_anims.json",
+    "sha256": "432fbe5d61fe627cfdd5cdad8c3fd9b82986cf3b5085834495ef9fb6bd0d5b65",
+    "source": "tmp/3d/races/ilwrath/game_anims.json"
+  },
+  {
+    "bytes": 60581,
+    "path": "characters/races/ilwrath/game_regions.png",
+    "sha256": "78f294160ec72cf87190b1263ecab173de742476cf36c48c8df5a2e579a3499a",
+    "source": "tmp/3d/races/ilwrath/game_regions.png"
+  },
+  {
+    "bytes": 2542928,
+    "path": "characters/races/ilwrath/hero.png",
+    "sha256": "23a2ea6a530fa4f8cad2d1479e3e69fcb32ecbd4d76104a3b5931619f70dde7c",
+    "source": "tmp/3d/races/ilwrath/hero.png"
+  },
+  {
+    "bytes": 472,
+    "path": "characters/races/ilwrath/line.json",
+    "sha256": "1adbf5866d4b0462f0ad10908b31eee2688a31a64d95f3aba9e99e6a795d6adb",
+    "source": "tmp/3d/races/ilwrath/line.json"
+  },
+  {
+    "bytes": 19883708,
+    "path": "characters/races/ilwrath/model.glb",
+    "sha256": "7d270f3709f2fcce223babea2379bb7c9de51879e915abcd0985c4a222364646",
+    "source": "tmp/3d/races/ilwrath/model.glb"
+  },
+  {
+    "bytes": 1969638,
+    "path": "characters/races/ilwrath/plate.png",
+    "sha256": "9056d34358dad085c5789de053f84d0634cc1762568bea43cbba762a58952bf7",
+    "source": "tmp/3d/races/ilwrath/plate.png"
+  },
+  {
+    "bytes": 1043,
+    "path": "characters/races/ilwrath/scene.json",
+    "sha256": "9519784fa45db774900b73fc8ef6b6256366ebb075d8be7ab6b7b079b4f5ed4b",
+    "source": "tmp/3d/races/ilwrath/scene.json"
+  },
+  {
+    "bytes": 452032,
+    "path": "characters/races/ilwrath/sprite_4x.png",
+    "sha256": "db2352f352ad4232712fedabc538169a98ab79f821719d9b50564c3dce8e705a",
+    "source": "tmp/3d/races/ilwrath/sprite_4x.png"
+  },
+  {
+    "bytes": 1318153,
+    "path": "characters/races/ilwrath/turnaround.png",
+    "sha256": "bad83e889e4919b8226ab387f937d1b746e5310fc5c1fb68fff7833d27463bab",
+    "source": "tmp/3d/races/ilwrath/turnaround.png"
+  },
+  {
+    "bytes": 1035,
+    "path": "characters/races/ilwrath/turnaround_check.json",
+    "sha256": "a26a4ffb788b9c9508c9538224117f586ebf695cdf17a20d92f332c4f183d896",
+    "source": "tmp/3d/races/ilwrath/turnaround_check.json"
+  },
+  {
+    "bytes": 1491,
+    "path": "characters/races/ilwrath/video.json",
+    "sha256": "3e5f7209acc17eef25634c2ac483d73350ffec48d3fad1a9b3ee7acdadfcc983",
+    "source": "tmp/3d/races/ilwrath/video.json"
+  },
+  {
+    "bytes": 2595,
+    "path": "characters/races/kohrah/anim.json",
+    "sha256": "ca5798b6434429b295d251ddc0f61f5feb815467999eb05e4a35a75990f59e9f",
+    "source": "tmp/3d/races/kohrah/anim.json"
+  },
+  {
+    "bytes": 1012,
+    "path": "characters/races/kohrah/concept.json",
+    "sha256": "64e49d7e14032dbd4b1663dae4fdf4a5db375bc15077f261a7c1ddd60b11bc6e",
+    "source": "tmp/3d/races/kohrah/concept.json"
+  },
+  {
+    "bytes": 5479,
+    "path": "characters/races/kohrah/game_anims.json",
+    "sha256": "87715bdf1625f42bfffe56e372bd8c079ced6682ae72a03d151028318ddca8f6",
+    "source": "tmp/3d/races/kohrah/game_anims.json"
+  },
+  {
+    "bytes": 123902,
+    "path": "characters/races/kohrah/game_regions.png",
+    "sha256": "c84893aba17ab6a97ebffd7da4496b3751d488b5e6c4632028e2d401468c37f5",
+    "source": "tmp/3d/races/kohrah/game_regions.png"
+  },
+  {
+    "bytes": 2864263,
+    "path": "characters/races/kohrah/hero.png",
+    "sha256": "ba938c0fdebca250675dfefd06f60e80a507b2538926bfa59b4e9dd7ce33c915",
+    "source": "tmp/3d/races/kohrah/hero.png"
+  },
+  {
+    "bytes": 505,
+    "path": "characters/races/kohrah/line.json",
+    "sha256": "ca5e407942ce1ab06f9169f632c1d2c3377359b954ccd25c110761731df4893c",
+    "source": "tmp/3d/races/kohrah/line.json"
+  },
+  {
+    "bytes": 22154020,
+    "path": "characters/races/kohrah/model.glb",
+    "sha256": "b6909ac6849f9bb4c0fd81c5f0b7669e38c98705b932d28503b80011ee2a7f35",
+    "source": "tmp/3d/races/kohrah/model.glb"
+  },
+  {
+    "bytes": 1921277,
+    "path": "characters/races/kohrah/plate.png",
+    "sha256": "014edd6d5e4f24f04bad6fdf6a031f11e70cb9d8042d46fae2c215007b90977b",
+    "source": "tmp/3d/races/kohrah/plate.png"
+  },
+  {
+    "bytes": 193,
+    "path": "characters/races/kohrah/scene.json",
+    "sha256": "3dbe532a721da277ddd4466569fffcd3588f2dbf115941ea18cce6384d3f34be",
+    "source": "tmp/3d/races/kohrah/scene.json"
+  },
+  {
+    "bytes": 639643,
+    "path": "characters/races/kohrah/sprite_4x.png",
+    "sha256": "84afe8dd50f8eafdce4beeff055424a746909254de2c0f1618f8d9d2042e4ebe",
+    "source": "tmp/3d/races/kohrah/sprite_4x.png"
+  },
+  {
+    "bytes": 2297716,
+    "path": "characters/races/kohrah/turnaround.png",
+    "sha256": "921754757ce445f5e5b5300701cbc60e8bd590d1401043757714d08b009d098f",
+    "source": "tmp/3d/races/kohrah/turnaround.png"
+  },
+  {
+    "bytes": 619,
+    "path": "characters/races/kohrah/video.json",
+    "sha256": "e92556e89a55d1d621b1db2e6385bb5f7357b2fe7950909a7f2f371b4a826327",
+    "source": "tmp/3d/races/kohrah/video.json"
+  },
+  {
+    "bytes": 1188,
+    "path": "characters/races/melnorme/anim.json",
+    "sha256": "c16caa80d41d42894de8696d984b5a05174fd7b7f33edfe065e27d43db42b484",
+    "source": "tmp/3d/races/melnorme/anim.json"
+  },
+  {
+    "bytes": 2202,
+    "path": "characters/races/melnorme/concept.json",
+    "sha256": "92236bf62d0babd2a4870ebdfbfae23a72c6024eb34f6af455137d99bc109974",
+    "source": "tmp/3d/races/melnorme/concept.json"
+  },
+  {
+    "bytes": 3104,
+    "path": "characters/races/melnorme/game_anims.json",
+    "sha256": "d4418a2ef860940c94d5cb530bc1805d065132763f2713681fc71fdaab5d9fcf",
+    "source": "tmp/3d/races/melnorme/game_anims.json"
+  },
+  {
+    "bytes": 38197,
+    "path": "characters/races/melnorme/game_regions.png",
+    "sha256": "824ccac55fb6c14dfd00bcf789b059e0bff67e610790e8fe5da40b111b753eeb",
+    "source": "tmp/3d/races/melnorme/game_regions.png"
+  },
+  {
+    "bytes": 2027035,
+    "path": "characters/races/melnorme/hero.png",
+    "sha256": "d25db52d411c96957fad125b0cd6289aff5d306bbf73bad1a5ab192f1c07f196",
+    "source": "tmp/3d/races/melnorme/hero.png"
+  },
+  {
+    "bytes": 533,
+    "path": "characters/races/melnorme/line.json",
+    "sha256": "73c607bbfc6c080eb3d15524af05de3027c73f1117332a82e6f5cafed7858b83",
+    "source": "tmp/3d/races/melnorme/line.json"
+  },
+  {
+    "bytes": 18076016,
+    "path": "characters/races/melnorme/model.glb",
+    "sha256": "c39ac8d7cfdf912b9c940a149ad67fdf7e6df4d5b5267571721cbb30785edc1b",
+    "source": "tmp/3d/races/melnorme/model.glb"
+  },
+  {
+    "bytes": 2183973,
+    "path": "characters/races/melnorme/plate.png",
+    "sha256": "e4ba249d86abb8348294415440a27f16da227da2c485595c40482cd57c5dde91",
+    "source": "tmp/3d/races/melnorme/plate.png"
+  },
+  {
+    "bytes": 105,
+    "path": "characters/races/melnorme/scene.json",
+    "sha256": "31672f48e8d55f08ba1b6d29963ea867680407361b71ab46caac460b9340632d",
+    "source": "tmp/3d/races/melnorme/scene.json"
+  },
+  {
+    "bytes": 331926,
+    "path": "characters/races/melnorme/sprite_4x.png",
+    "sha256": "ec0571840441e29bfbfc56e9adc74fa3be6a81cea67ea147e2855a3b00047f84",
+    "source": "tmp/3d/races/melnorme/sprite_4x.png"
+  },
+  {
+    "bytes": 2024079,
+    "path": "characters/races/melnorme/turnaround.png",
+    "sha256": "d32abff7c8601eae149b2ca1462ccc395ea3809630e11475f016d742265c46c0",
+    "source": "tmp/3d/races/melnorme/turnaround.png"
+  },
+  {
+    "bytes": 584,
+    "path": "characters/races/melnorme/video.json",
+    "sha256": "a8530f91e6a0048b625dd3aab526c1b78c8c3222f3ba6e35966a64f9415da327",
+    "source": "tmp/3d/races/melnorme/video.json"
+  },
+  {
+    "bytes": 1485,
+    "path": "characters/races/mycon/anim.json",
+    "sha256": "097838e5ace790e21a3847083d3a5054cb5c8499830e8159177d0e4d9392fc4c",
+    "source": "tmp/3d/races/mycon/anim.json"
+  },
+  {
+    "bytes": 2256,
+    "path": "characters/races/mycon/concept.json",
+    "sha256": "25f5d9e73ace4dab2191252da96d1acb482e79b0f1a790616945baed586f2fbb",
+    "source": "tmp/3d/races/mycon/concept.json"
+  },
+  {
+    "bytes": 4454,
+    "path": "characters/races/mycon/game_anims.json",
+    "sha256": "9f72a242cdd210e0f43306433f312b606406728b1fa0f3fc83d1e4d6d80e3f91",
+    "source": "tmp/3d/races/mycon/game_anims.json"
+  },
+  {
+    "bytes": 70593,
+    "path": "characters/races/mycon/game_regions.png",
+    "sha256": "1a8006030ccf45678633f97bbcb611a11db45b915bfb46150a6d779d45ee1a11",
+    "source": "tmp/3d/races/mycon/game_regions.png"
+  },
+  {
+    "bytes": 2234564,
+    "path": "characters/races/mycon/hero.png",
+    "sha256": "1c2f1218d354ca2540edc45bf97b832267065af0e3a99d41e6d27af37b6a93f2",
+    "source": "tmp/3d/races/mycon/hero.png"
+  },
+  {
+    "bytes": 480,
+    "path": "characters/races/mycon/line.json",
+    "sha256": "402c3aaaeaff916e88ba60e810cb6d9782fdab557b95e2ac902b888e9283ebdc",
+    "source": "tmp/3d/races/mycon/line.json"
+  },
+  {
+    "bytes": 19927512,
+    "path": "characters/races/mycon/model.glb",
+    "sha256": "c22d0d1c62de3bb7477b1680e8baf38f0a84e3cb6a02b547322a50eac086e62f",
+    "source": "tmp/3d/races/mycon/model.glb"
+  },
+  {
+    "bytes": 1974978,
+    "path": "characters/races/mycon/plate.png",
+    "sha256": "03ca574a3ecc0cd51494a8f2e472b3de1e52520819d6ecbc2ff4952b68791ce4",
+    "source": "tmp/3d/races/mycon/plate.png"
+  },
+  {
+    "bytes": 1866,
+    "path": "characters/races/mycon/scene.json",
+    "sha256": "b4de949c216c9ea1800be59999f04206a9445fd521614049c4cd1a6479a04b7e",
+    "source": "tmp/3d/races/mycon/scene.json"
+  },
+  {
+    "bytes": 372483,
+    "path": "characters/races/mycon/sprite_4x.png",
+    "sha256": "7683d1f4415d2c4375d3647cadb2b981f5f3107684f3726b5e62e68b1fd3bcfb",
+    "source": "tmp/3d/races/mycon/sprite_4x.png"
+  },
+  {
+    "bytes": 1983118,
+    "path": "characters/races/mycon/turnaround.png",
+    "sha256": "21217d327894c3c4a3b3e2053f191143edaaf6d5d4074621d5180087b50f73fb",
+    "source": "tmp/3d/races/mycon/turnaround.png"
+  },
+  {
+    "bytes": 2303,
+    "path": "characters/races/mycon/video.json",
+    "sha256": "c5bbacf5d4e91ea7b69ca34f1d5c3a0a3f7d9ff2fea2148ee05eafa540ddd37d",
+    "source": "tmp/3d/races/mycon/video.json"
+  },
+  {
+    "bytes": 1679,
+    "path": "characters/races/orz/anim.json",
+    "sha256": "c549e495070bda5ee05ac152b9e3abf9d87bd3f758cb175c12931d4f17a52240",
+    "source": "tmp/3d/races/orz/anim.json"
+  },
+  {
+    "bytes": 3168,
+    "path": "characters/races/orz/concept.json",
+    "sha256": "07fa385fc7f266561fd40ed232e8743deeb2933b27696d8e322d359bc8b0b348",
+    "source": "tmp/3d/races/orz/concept.json"
+  },
+  {
+    "bytes": 13376,
+    "path": "characters/races/orz/game_anims.json",
+    "sha256": "bd97c4255c2a5a3185c00711a53f24c04773b8e4b3818fa2e740b6f91113d631",
+    "source": "tmp/3d/races/orz/game_anims.json"
+  },
+  {
+    "bytes": 112776,
+    "path": "characters/races/orz/game_regions.png",
+    "sha256": "93d85da3c0f7c01c5fb23f930068bb5a666b24ba4c9f20761012cf76d261b066",
+    "source": "tmp/3d/races/orz/game_regions.png"
+  },
+  {
+    "bytes": 2410599,
+    "path": "characters/races/orz/hero.png",
+    "sha256": "6b8b47a19fc310183ace47706b2b8dcd3625e1e320c055920d87c2a947227f6c",
+    "source": "tmp/3d/races/orz/hero.png"
+  },
+  {
+    "bytes": 398,
+    "path": "characters/races/orz/line.json",
+    "sha256": "ab7a1bde79597093b882a1fa1ce1a7ab04eac324b27faa6575aac0942a53ef19",
+    "source": "tmp/3d/races/orz/line.json"
+  },
+  {
+    "bytes": 18150596,
+    "path": "characters/races/orz/model.glb",
+    "sha256": "85a38f33052c96373af840ea8fec8183897a0ace74da331596f0516e8d96933d",
+    "source": "tmp/3d/races/orz/model.glb"
+  },
+  {
+    "bytes": 2045379,
+    "path": "characters/races/orz/plate.png",
+    "sha256": "741ceeb6be426aec3a637160f07cec4a3dac24b967c55d148fb2500a115820b0",
+    "source": "tmp/3d/races/orz/plate.png"
+  },
+  {
+    "bytes": 490124,
+    "path": "characters/races/orz/props.glb",
+    "sha256": "1e5d6027d25f6ccc3d4b480e0fde1772f58a911d78054cd8ad4f490acfff107c",
+    "source": "tmp/3d/races/orz/props.glb"
+  },
+  {
+    "bytes": 325,
+    "path": "characters/races/orz/scene.json",
+    "sha256": "0652e7f019019431e004b62f52491967fd3fbe097a989ee3848f66ec359048dc",
+    "source": "tmp/3d/races/orz/scene.json"
+  },
+  {
+    "bytes": 550071,
+    "path": "characters/races/orz/sprite_4x.png",
+    "sha256": "0f2c4628cb98e54118171da578bfeeb6cfd616e9d1ce1589d30c4f160b6df4a7",
+    "source": "tmp/3d/races/orz/sprite_4x.png"
+  },
+  {
+    "bytes": 1755071,
+    "path": "characters/races/orz/turnaround.png",
+    "sha256": "6b99e922fd002e430e518d6b3c299c0df3fdb5f72e2933ba88e4ca855dc7f26f",
+    "source": "tmp/3d/races/orz/turnaround.png"
+  },
+  {
+    "bytes": 66,
+    "path": "characters/races/orz/turnaround_check.json",
+    "sha256": "b7377034a58cca6ae6f20004125823fcc92149e41adfcaebea12b5397944461a",
+    "source": "tmp/3d/races/orz/turnaround_check.json"
+  },
+  {
+    "bytes": 996,
+    "path": "characters/races/orz/video.json",
+    "sha256": "903eebf3478ba011aaa7ddd3db481e05c5e16b5893e6daa6cc90742014749f52",
+    "source": "tmp/3d/races/orz/video.json"
+  },
+  {
+    "bytes": 2047,
+    "path": "characters/races/pkunk/anim.json",
+    "sha256": "bb5cb7921dc39185c1d7de4cf71134050d1c911825bd89bc0a5fcf3743709db7",
+    "source": "tmp/3d/races/pkunk/anim.json"
+  },
+  {
+    "bytes": 3116,
+    "path": "characters/races/pkunk/concept.json",
+    "sha256": "921b1fea975eff3e182cae30365d53839eed496af8a70a3ab54ab36702a965d2",
+    "source": "tmp/3d/races/pkunk/concept.json"
+  },
+  {
+    "bytes": 2284,
+    "path": "characters/races/pkunk/game_anims.json",
+    "sha256": "5b04cf92c582eccd761e2e2ba1db5e3b1bfad413b74ea28f65628f9f8702e1e5",
+    "source": "tmp/3d/races/pkunk/game_anims.json"
+  },
+  {
+    "bytes": 57465,
+    "path": "characters/races/pkunk/game_regions.png",
+    "sha256": "b3c535481d66cc76c9aac1f19b17e0ee22a25de550b542861ca8ae5df7d17656",
+    "source": "tmp/3d/races/pkunk/game_regions.png"
+  },
+  {
+    "bytes": 2503442,
+    "path": "characters/races/pkunk/hero.png",
+    "sha256": "33f65e8e857522e2bb3a8919db4d5e998d0961e852a8946d7642275653e5d4ed",
+    "source": "tmp/3d/races/pkunk/hero.png"
+  },
+  {
+    "bytes": 465,
+    "path": "characters/races/pkunk/line.json",
+    "sha256": "1d02838f3d0001f6c7f4c4c65eb630e936c65473b3bc12322f283a79916a9936",
+    "source": "tmp/3d/races/pkunk/line.json"
+  },
+  {
+    "bytes": 20678268,
+    "path": "characters/races/pkunk/model.glb",
+    "sha256": "2e5eabc9bf207572ca404483b4b95b8dac86cf3c2e75a83c80d1f15806bb4dbe",
+    "source": "tmp/3d/races/pkunk/model.glb"
+  },
+  {
+    "bytes": 2273981,
+    "path": "characters/races/pkunk/plate.png",
+    "sha256": "c7794844981100a7bc9591cafbf977ac70921a8d70d494788f9747838cb98eef",
+    "source": "tmp/3d/races/pkunk/plate.png"
+  },
+  {
+    "bytes": 287,
+    "path": "characters/races/pkunk/scene.json",
+    "sha256": "a2654c88658b7a1ebc86ced780a8025e89ffef6fdad41f5d1152a1fa8ca6a34f",
+    "source": "tmp/3d/races/pkunk/scene.json"
+  },
+  {
+    "bytes": 513079,
+    "path": "characters/races/pkunk/sprite_4x.png",
+    "sha256": "32c3495fb66d83c341516d13152b5c95d4b80be4e79b0f412f18de500ad9dd60",
+    "source": "tmp/3d/races/pkunk/sprite_4x.png"
+  },
+  {
+    "bytes": 1875574,
+    "path": "characters/races/pkunk/turnaround.png",
+    "sha256": "7a774696be49641b473e3d43ffd82cbae584f58a1545e9d4fa857ab86917bab9",
+    "source": "tmp/3d/races/pkunk/turnaround.png"
+  },
+  {
+    "bytes": 66,
+    "path": "characters/races/pkunk/turnaround_check.json",
+    "sha256": "b7377034a58cca6ae6f20004125823fcc92149e41adfcaebea12b5397944461a",
+    "source": "tmp/3d/races/pkunk/turnaround_check.json"
+  },
+  {
+    "bytes": 673,
+    "path": "characters/races/pkunk/video.json",
+    "sha256": "a17954dabbf25b020597639216ca099daa4755524ad4d824abaf95210a0e91ca",
+    "source": "tmp/3d/races/pkunk/video.json"
+  },
+  {
+    "bytes": 1850,
+    "path": "characters/races/probe/anim.json",
+    "sha256": "8387dfd625569ebdcbb04fbf359e25b1055f0ce567ba9c57f5395700907e8fb1",
+    "source": "tmp/3d/races/probe/anim.json"
+  },
+  {
+    "bytes": 2572,
+    "path": "characters/races/probe/concept.json",
+    "sha256": "3188d776e919e0a6546c3765a2f94358bc9942f90095bcf2dce8c4d37fc72b3f",
+    "source": "tmp/3d/races/probe/concept.json"
+  },
+  {
+    "bytes": 5527,
+    "path": "characters/races/probe/game_anims.json",
+    "sha256": "8b96ae5a3f543eedbfe8e851296d73325a0b71a1b695865d80da3118c27a6406",
+    "source": "tmp/3d/races/probe/game_anims.json"
+  },
+  {
+    "bytes": 47702,
+    "path": "characters/races/probe/game_regions.png",
+    "sha256": "e78c6d9aff25b375a680ca44fb87e99d7fab5ef23ad623aa8ea64313757c15fb",
+    "source": "tmp/3d/races/probe/game_regions.png"
+  },
+  {
+    "bytes": 1780674,
+    "path": "characters/races/probe/hero.png",
+    "sha256": "c0b979cde95b93aff8ded3b6042c8c014858dac65be57d3c6dc3b4469e58dc4e",
+    "source": "tmp/3d/races/probe/hero.png"
+  },
+  {
+    "bytes": 516,
+    "path": "characters/races/probe/line.json",
+    "sha256": "1e67603bc54195af0a5b537e44dfc4870562ac2aa33de31339cbfbc947c08b03",
+    "source": "tmp/3d/races/probe/line.json"
+  },
+  {
+    "bytes": 18328452,
+    "path": "characters/races/probe/model.glb",
+    "sha256": "c5ab959f632b441119d03b3e5f9e59b270b3cf7f010b76bd1864627a878cbca2",
+    "source": "tmp/3d/races/probe/model.glb"
+  },
+  {
+    "bytes": 1973625,
+    "path": "characters/races/probe/plate.png",
+    "sha256": "63da7c465c80f39753c6fc163103d542d9948de138fd339a13f9cc37388fb1bb",
+    "source": "tmp/3d/races/probe/plate.png"
+  },
+  {
+    "bytes": 468,
+    "path": "characters/races/probe/scene.json",
+    "sha256": "965fb9853554a9d83198ba4f45652b83b9cda23c47c4a4be0bdff317d9f9f70a",
+    "source": "tmp/3d/races/probe/scene.json"
+  },
+  {
+    "bytes": 255277,
+    "path": "characters/races/probe/sprite_4x.png",
+    "sha256": "c6233a0f140667b36f00214b5597dc8403e8510f9997b34cb7648a14c0675372",
+    "source": "tmp/3d/races/probe/sprite_4x.png"
+  },
+  {
+    "bytes": 1803637,
+    "path": "characters/races/probe/turnaround.png",
+    "sha256": "162d8982f1a57c8d13aa49e9d0bbcfbdcd51d9c6d0858313b928c127672e877e",
+    "source": "tmp/3d/races/probe/turnaround.png"
+  },
+  {
+    "bytes": 58,
+    "path": "characters/races/probe/turnaround_check.json",
+    "sha256": "7a6d32b9397e5283c00d50b8d9cf5200447c1ffe42cd97b8c65a01fff2550953",
+    "source": "tmp/3d/races/probe/turnaround_check.json"
+  },
+  {
+    "bytes": 1133,
+    "path": "characters/races/probe/video.json",
+    "sha256": "9092727fa6acd6dbb382151917c766a71dc8ee2e134023b35def9d6cf1c456b4",
+    "source": "tmp/3d/races/probe/video.json"
+  },
+  {
+    "bytes": 590,
+    "path": "characters/races/safeones/concept.json",
+    "sha256": "008b304b42e7168e548952743e47a12cf75eeaf49a57459a3687da1c4494158b",
+    "source": "tmp/3d/races/safeones/concept.json"
+  },
+  {
+    "bytes": 7911,
+    "path": "characters/races/safeones/game_anims.json",
+    "sha256": "62150607ddb9a462f24bc57a1f8257379023a16a84252698ed67fca0b891f677",
+    "source": "tmp/3d/races/safeones/game_anims.json"
+  },
+  {
+    "bytes": 118590,
+    "path": "characters/races/safeones/game_regions.png",
+    "sha256": "f8866eaaa48c4cb4a0dc3af8c2af97b0872dbc501e22f4d329219d2ca809df54",
+    "source": "tmp/3d/races/safeones/game_regions.png"
+  },
+  {
+    "bytes": 2353089,
+    "path": "characters/races/safeones/hero.png",
+    "sha256": "8e70ed28ecfba1d54775a0472eb0f8f3d02ad030b7c4572c35d5ae2bbf50c66f",
+    "source": "tmp/3d/races/safeones/hero.png"
+  },
+  {
+    "bytes": 520,
+    "path": "characters/races/safeones/line.json",
+    "sha256": "877927228bed77f771943900a1ddb3db1e9327049f62a73d44a77a4baa94b035",
+    "source": "tmp/3d/races/safeones/line.json"
+  },
+  {
+    "bytes": 2176781,
+    "path": "characters/races/safeones/plate.png",
+    "sha256": "11c350b9837e3aa93005f29bec8efd29d6f0eb0fd91f910d79d01912aaf5d561",
+    "source": "tmp/3d/races/safeones/plate.png"
+  },
+  {
+    "bytes": 1890,
+    "path": "characters/races/safeones/scene.json",
+    "sha256": "51aa13a279b9e438bd7b77a20f3c5f3180182254ae1f1c59864bac7b533ffddc",
+    "source": "tmp/3d/races/safeones/scene.json"
+  },
+  {
+    "bytes": 613526,
+    "path": "characters/races/safeones/sprite_4x.png",
+    "sha256": "d7662d25383d260e3a2ef6bdfd188b689d914ae9d6da4b981d49554593d679fb",
+    "source": "tmp/3d/races/safeones/sprite_4x.png"
+  },
+  {
+    "bytes": 2542,
+    "path": "characters/races/safeones/video.json",
+    "sha256": "96d389b2a4609a8f7835e32c1002deb2aae6858d1e9a955fed53be8898c2cb4f",
+    "source": "tmp/3d/races/safeones/video.json"
+  },
+  {
+    "bytes": 1869,
+    "path": "characters/races/shofixti/anim.json",
+    "sha256": "e3be7468f46f3b5f1ca7313966208e2d3e42f2a8597024d5ca57b40d47df9bb6",
+    "source": "tmp/3d/races/shofixti/anim.json"
+  },
+  {
+    "bytes": 1861,
+    "path": "characters/races/shofixti/concept.json",
+    "sha256": "8283b39f3b05208812d650a0e1e77c2bda40c4d99f5dcd6a55fbd848026ed07e",
+    "source": "tmp/3d/races/shofixti/concept.json"
+  },
+  {
+    "bytes": 8360,
+    "path": "characters/races/shofixti/game_anims.json",
+    "sha256": "838f4cf1462ca5be40401dfb73dbc0bf03f5aea2df0632889a6a4b11a8428a3b",
+    "source": "tmp/3d/races/shofixti/game_anims.json"
+  },
+  {
+    "bytes": 112012,
+    "path": "characters/races/shofixti/game_regions.png",
+    "sha256": "b886602f67fb27aa825b4452bab9c9ebee84fc9ef715385b15ba77c558aa9273",
+    "source": "tmp/3d/races/shofixti/game_regions.png"
+  },
+  {
+    "bytes": 2483795,
+    "path": "characters/races/shofixti/hero.png",
+    "sha256": "f091139efc03493ef6569e0019d19b09a80ee1d06c8d2178326d6ab7d7c92cc7",
+    "source": "tmp/3d/races/shofixti/hero.png"
+  },
+  {
+    "bytes": 542,
+    "path": "characters/races/shofixti/line.json",
+    "sha256": "e465afe72f1313020b01be926c3b3646fdd3df1ac795c899e9ac1a5462ef682e",
+    "source": "tmp/3d/races/shofixti/line.json"
+  },
+  {
+    "bytes": 20268408,
+    "path": "characters/races/shofixti/model.glb",
+    "sha256": "2d776e5c05fd794bbfd2132c3771e80a45a92dd36c44ee2e0cd5833c06667c2b",
+    "source": "tmp/3d/races/shofixti/model.glb"
+  },
+  {
+    "bytes": 2024318,
+    "path": "characters/races/shofixti/plate.png",
+    "sha256": "5d5b9a5ce05f6b6898f169f6b97c98c88dc7d255ce11942226009e641f74e445",
+    "source": "tmp/3d/races/shofixti/plate.png"
+  },
+  {
+    "bytes": 149,
+    "path": "characters/races/shofixti/scene.json",
+    "sha256": "9d48a333c77a62e7f887ec9608e1660928311fa073b94ece77feb746008804ff",
+    "source": "tmp/3d/races/shofixti/scene.json"
+  },
+  {
+    "bytes": 586010,
+    "path": "characters/races/shofixti/sprite_4x.png",
+    "sha256": "8d8d7ef21bf634f067abfa86a2b25341c3f66f777167b078a32326aafc68d256",
+    "source": "tmp/3d/races/shofixti/sprite_4x.png"
+  },
+  {
+    "bytes": 2590703,
+    "path": "characters/races/shofixti/turnaround.png",
+    "sha256": "090c8040dd187f2fcc32ddbd6fe4eba0c7c52af42df13ca3e796b1866ad9b7b3",
+    "source": "tmp/3d/races/shofixti/turnaround.png"
+  },
+  {
+    "bytes": 601,
+    "path": "characters/races/shofixti/video.json",
+    "sha256": "d001f97c2d12430e4528501ef04ae767f836f4368e26944b6f18b6d6afcadd00",
+    "source": "tmp/3d/races/shofixti/video.json"
+  },
+  {
+    "bytes": 3176,
+    "path": "characters/races/slylandro/anim.json",
+    "sha256": "3ad9f7b0e12a2c1b476b4a6b7bb84d9306b6478ad9af87d99255e17fb7868624",
+    "source": "tmp/3d/races/slylandro/anim.json"
+  },
+  {
+    "bytes": 3271,
+    "path": "characters/races/slylandro/concept.json",
+    "sha256": "900f1ca3d6a4f278647ea5a0e8729723c0eccd0c1d61c8f163010698224a0499",
+    "source": "tmp/3d/races/slylandro/concept.json"
+  },
+  {
+    "bytes": 9256,
+    "path": "characters/races/slylandro/game_anims.json",
+    "sha256": "e0cb8e2a2b333c0e1dcb2ef6ca6d8e4f534c4d5a702977af93d65e2f018a24e6",
+    "source": "tmp/3d/races/slylandro/game_anims.json"
+  },
+  {
+    "bytes": 149036,
+    "path": "characters/races/slylandro/game_regions.png",
+    "sha256": "5a1a57d070ef0d18422196cf2b083269079713f06462698d5f27f7cac54d8ffc",
+    "source": "tmp/3d/races/slylandro/game_regions.png"
+  },
+  {
+    "bytes": 2163846,
+    "path": "characters/races/slylandro/hero.png",
+    "sha256": "2889bf2e0ded9bf7f7df49dc683f5d229ce2298965dea3afc0728bfc0ae298cf",
+    "source": "tmp/3d/races/slylandro/hero.png"
+  },
+  {
+    "bytes": 545,
+    "path": "characters/races/slylandro/line.json",
+    "sha256": "7f9c54af6cfe4856fec4182ebb4d52c8dbbb99cecba48b1ecc0050f377ba5d0a",
+    "source": "tmp/3d/races/slylandro/line.json"
+  },
+  {
+    "bytes": 17964492,
+    "path": "characters/races/slylandro/model.glb",
+    "sha256": "ed418db34d7f223ab2e9801899ea3374f238c8a85a1c6228d86722af07efd051",
+    "source": "tmp/3d/races/slylandro/model.glb"
+  },
+  {
+    "bytes": 2107286,
+    "path": "characters/races/slylandro/plate.png",
+    "sha256": "60ff03fc50e29ecae10c2a71c30d3cde1c8259f244a51f34dde66b057bcf4de5",
+    "source": "tmp/3d/races/slylandro/plate.png"
+  },
+  {
+    "bytes": 1089,
+    "path": "characters/races/slylandro/scene.json",
+    "sha256": "dbdd98aefee05f7b9e4bb0f14f635bc715441d2058cdbf473fc2e70f3155158f",
+    "source": "tmp/3d/races/slylandro/scene.json"
+  },
+  {
+    "bytes": 474176,
+    "path": "characters/races/slylandro/sprite_4x.png",
+    "sha256": "6dc3e888281a34cc1f464913932f79f7914703a5d48ef1f62c4dece5919525cc",
+    "source": "tmp/3d/races/slylandro/sprite_4x.png"
+  },
+  {
+    "bytes": 1071478,
+    "path": "characters/races/slylandro/turnaround.png",
+    "sha256": "1abc9dbe97b611a9548101448f082fe7a19be7edfeb1fe1c343f2e7d5ae32d7b",
+    "source": "tmp/3d/races/slylandro/turnaround.png"
+  },
+  {
+    "bytes": 770,
+    "path": "characters/races/slylandro/turnaround_check.json",
+    "sha256": "02fe406f591600f2104ead0b7ba67c67b132d1f43ebe03c617b1337c4b01c9ce",
+    "source": "tmp/3d/races/slylandro/turnaround_check.json"
+  },
+  {
+    "bytes": 1781,
+    "path": "characters/races/slylandro/video.json",
+    "sha256": "e6bf080331c1bd843ad689dcd64201def42a16cd1f974533d07b60014798bfc6",
+    "source": "tmp/3d/races/slylandro/video.json"
+  },
+  {
+    "bytes": 784,
+    "path": "characters/races/spathi/anim.json",
+    "sha256": "04f3d2fda842109e21299b6643ed3c5cfa016a09eea1bc38284cadd506999d36",
+    "source": "tmp/3d/races/spathi/anim.json"
+  },
+  {
+    "bytes": 1364,
+    "path": "characters/races/spathi/concept.json",
+    "sha256": "80a0193abe8eb32ccde5dfd21dd7afc812504e609aad5b9acb1debf8e44d440b",
+    "source": "tmp/3d/races/spathi/concept.json"
+  },
+  {
+    "bytes": 5508,
+    "path": "characters/races/spathi/game_anims.json",
+    "sha256": "7660bee091e4f6c7074d98633ded6ac87339bcd767e16990d0fa6877a0418c2e",
+    "source": "tmp/3d/races/spathi/game_anims.json"
+  },
+  {
+    "bytes": 66994,
+    "path": "characters/races/spathi/game_regions.png",
+    "sha256": "a4a85f350bd47a6a31eb1d87f81b3ab1b3b8ded48ae2e989ec30417b9edaccaf",
+    "source": "tmp/3d/races/spathi/game_regions.png"
+  },
+  {
+    "bytes": 2005450,
+    "path": "characters/races/spathi/hero.png",
+    "sha256": "86990ed6ddc99894f2849008cc7f9b13b8bba4a3bbdc9dcaf5ea7aa668341400",
+    "source": "tmp/3d/races/spathi/hero.png"
+  },
+  {
+    "bytes": 529,
+    "path": "characters/races/spathi/line.json",
+    "sha256": "b96e449a35846320ffc407aee8946f5585159c6e2b4ff53246a2c1e394ef52ea",
+    "source": "tmp/3d/races/spathi/line.json"
+  },
+  {
+    "bytes": 18375604,
+    "path": "characters/races/spathi/model.glb",
+    "sha256": "7ea5930642247760a979187f521b79bdb52de8de08bba271ff5d9ea477ee33e7",
+    "source": "tmp/3d/races/spathi/model.glb"
+  },
+  {
+    "bytes": 1667271,
+    "path": "characters/races/spathi/plate.png",
+    "sha256": "83e52902b0c2a23572928543235cf38357d62cb3c1b4c675c950e869835582d8",
+    "source": "tmp/3d/races/spathi/plate.png"
+  },
+  {
+    "bytes": 149,
+    "path": "characters/races/spathi/scene.json",
+    "sha256": "83bedbd6ed98621f2182c8c21ac06ceac9edf54cd3676ce722499b7f99c83b82",
+    "source": "tmp/3d/races/spathi/scene.json"
+  },
+  {
+    "bytes": 274370,
+    "path": "characters/races/spathi/sprite_4x.png",
+    "sha256": "778d98ab694702d917271d409d27d88d387039c751c1d46ce9bbf7689f3a6323",
+    "source": "tmp/3d/races/spathi/sprite_4x.png"
+  },
+  {
+    "bytes": 2140882,
+    "path": "characters/races/spathi/turnaround.png",
+    "sha256": "0f8887e32ddd80832a2bbd0f2b4536c4024045e9d738c7d410c1703eabb832df",
+    "source": "tmp/3d/races/spathi/turnaround.png"
+  },
+  {
+    "bytes": 591,
+    "path": "characters/races/spathi/video.json",
+    "sha256": "6965607fe6f7ea1016849912e9eb9b381e6a13291de60cd426b930034c8716be",
+    "source": "tmp/3d/races/spathi/video.json"
+  },
+  {
+    "bytes": 1577,
+    "path": "characters/races/supox/anim.json",
+    "sha256": "1a7b09b1fca263dad285400a3909b85dff67b1109e7cdfc69dddc1fc524aee41",
+    "source": "tmp/3d/races/supox/anim.json"
+  },
+  {
+    "bytes": 3181,
+    "path": "characters/races/supox/concept.json",
+    "sha256": "08e2653a592185161dbbf6f240960a9488b84453e04ff6150941cda8a8bed739",
+    "source": "tmp/3d/races/supox/concept.json"
+  },
+  {
+    "bytes": 4726,
+    "path": "characters/races/supox/game_anims.json",
+    "sha256": "369cfa1ba7e62b199470f52a8a11474b971be675ad26d85b2112b20cbcb7707d",
+    "source": "tmp/3d/races/supox/game_anims.json"
+  },
+  {
+    "bytes": 86060,
+    "path": "characters/races/supox/game_regions.png",
+    "sha256": "e897c72f7ac63fc629ed6910194abef922b508da497b131ee81e77192b26f83b",
+    "source": "tmp/3d/races/supox/game_regions.png"
+  },
+  {
+    "bytes": 2173324,
+    "path": "characters/races/supox/hero.png",
+    "sha256": "de67c2b78c0389f8cc97b7db97742e1146e86eee09ea19e269f5010cd8ca7213",
+    "source": "tmp/3d/races/supox/hero.png"
+  },
+  {
+    "bytes": 436,
+    "path": "characters/races/supox/line.json",
+    "sha256": "67792e784bd1059498c7ca056ecaf500f13bab1a61185fbe7c9c46759c96fe90",
+    "source": "tmp/3d/races/supox/line.json"
+  },
+  {
+    "bytes": 18491660,
+    "path": "characters/races/supox/model.glb",
+    "sha256": "fbb9468a71aa52ceb4ef594979550e6865e7d04ec55e66a7fbf0448fe747127b",
+    "source": "tmp/3d/races/supox/model.glb"
+  },
+  {
+    "bytes": 2243297,
+    "path": "characters/races/supox/plate.png",
+    "sha256": "947fa95ff8b7282dccc63d5b2ff1588e64e629b06cd01e181509f39ca88dc877",
+    "source": "tmp/3d/races/supox/plate.png"
+  },
+  {
+    "bytes": 128,
+    "path": "characters/races/supox/scene.json",
+    "sha256": "65c62334b4c5eacda34313a4dc65d25b14d92b948823f9c6c11fb1d4d6dc7c1a",
+    "source": "tmp/3d/races/supox/scene.json"
+  },
+  {
+    "bytes": 538793,
+    "path": "characters/races/supox/sprite_4x.png",
+    "sha256": "0be5e3fe2f64e96a3b73f3a88cd57947754795f0243e7c3eb074631584692205",
+    "source": "tmp/3d/races/supox/sprite_4x.png"
+  },
+  {
+    "bytes": 1742245,
+    "path": "characters/races/supox/turnaround.png",
+    "sha256": "d227d9c96accfd5e08dccd8cef4d63ef49bd2785fc3db93326e1cf1d3e4e1c52",
+    "source": "tmp/3d/races/supox/turnaround.png"
+  },
+  {
+    "bytes": 66,
+    "path": "characters/races/supox/turnaround_check.json",
+    "sha256": "b7377034a58cca6ae6f20004125823fcc92149e41adfcaebea12b5397944461a",
+    "source": "tmp/3d/races/supox/turnaround_check.json"
+  },
+  {
+    "bytes": 586,
+    "path": "characters/races/supox/video.json",
+    "sha256": "5048682a34eb0db277febce627880a2a45e8857724a0d867d348d74ec2c2b968",
+    "source": "tmp/3d/races/supox/video.json"
+  },
+  {
+    "bytes": 155,
+    "path": "characters/races/syreen/anim.json",
+    "sha256": "b89524a894a52d2de4f6a3e5e46707d3c732bd2c9c396b1abe56f8acad860616",
+    "source": "tmp/3d/races/syreen/anim.json"
+  },
+  {
+    "bytes": 456,
+    "path": "characters/races/syreen/concept.json",
+    "sha256": "c3dbb6272170d9171499601a00a08f6cacfdddb2cfb8d35f944f00887641b274",
+    "source": "tmp/3d/races/syreen/concept.json"
+  },
+  {
+    "bytes": 2277269,
+    "path": "characters/races/syreen/face_concept.png",
+    "sha256": "0b49167e60c96d1e849ca0a3f54ff26e7e8e7b6fa89d770073362bffc5a7cede",
+    "source": "tmp/3d/races/syreen/face_concept.png"
+  },
+  {
+    "bytes": 2306168,
+    "path": "characters/races/syreen/fit/head_sheet.png",
+    "sha256": "c1eed927c4e2b25cb8be1075cd1ab837bd7e1dcfad96a6609dfe98d1387b9f32",
+    "source": "tmp/3d/races/syreen/fit/head_sheet.png"
+  },
+  {
+    "bytes": 7669,
+    "path": "characters/races/syreen/game_anims.json",
+    "sha256": "7466dccc6f174621ff4798953c7d16788ad435cac4e7ecba0572ce1fdfafbd36",
+    "source": "tmp/3d/races/syreen/game_anims.json"
+  },
+  {
+    "bytes": 112846,
+    "path": "characters/races/syreen/game_regions.png",
+    "sha256": "2a5fb1538365c68997ad41d405124ef9d54545d7067f140289839cf439affb33",
+    "source": "tmp/3d/races/syreen/game_regions.png"
+  },
+  {
+    "bytes": 2709019,
+    "path": "characters/races/syreen/hero.png",
+    "sha256": "b3cf218b53382e9de031ee44fb3b7fa7e355c68469fce662dad54ba8c84ecf09",
+    "source": "tmp/3d/races/syreen/hero.png"
+  },
+  {
+    "bytes": 21575612,
+    "path": "characters/races/syreen/human.blend",
+    "sha256": "71a6d349ba975209d6beb8159a3cf1327b7f74d77e2441e86e1def7d6045eb74",
+    "source": "tmp/3d/races/syreen/human.blend"
+  },
+  {
+    "bytes": 1899,
+    "path": "characters/races/syreen/human.json",
+    "sha256": "9778588f68f59fedbd5510b15dd5c1495d6dfee9e7411c0a61aa931e2ee12ed0",
+    "source": "tmp/3d/races/syreen/human.json"
+  },
+  {
+    "bytes": 431,
+    "path": "characters/races/syreen/line.json",
+    "sha256": "cd8ba17c6d8c4bb69f2d595af27107e8cd7528251546eb156a8298d763aedcd5",
+    "source": "tmp/3d/races/syreen/line.json"
+  },
+  {
+    "bytes": 18038432,
+    "path": "characters/races/syreen/model.glb",
+    "sha256": "f6913002240d88e9f5ab2d2afbbab3733eb70093220eb6975b7e4854e6579bce",
+    "source": "tmp/3d/races/syreen/model.glb"
+  },
+  {
+    "bytes": 2493090,
+    "path": "characters/races/syreen/plate.png",
+    "sha256": "10436c03ff7e514112bf4059fccefe94bf690a0470618e90f698542a5ab4fea3",
+    "source": "tmp/3d/races/syreen/plate.png"
+  },
+  {
+    "bytes": 491736,
+    "path": "characters/races/syreen/props.glb",
+    "sha256": "b250b8c0a1588787ae78cf1028defd898e09ea98bf6a18f19e0da6b967b43eab",
+    "source": "tmp/3d/races/syreen/props.glb"
+  },
+  {
+    "bytes": 174,
+    "path": "characters/races/syreen/scene.json",
+    "sha256": "d59d2519918b14d4517a0f65868ae25fcb60daa913475856477275a4b1b246a3",
+    "source": "tmp/3d/races/syreen/scene.json"
+  },
+  {
+    "bytes": 548100,
+    "path": "characters/races/syreen/sprite_4x.png",
+    "sha256": "447a2be613739718176bc3533a5a7666931a9a212d1dd2e5d0d45ae00de09635",
+    "source": "tmp/3d/races/syreen/sprite_4x.png"
+  },
+  {
+    "bytes": 699,
+    "path": "characters/races/syreen/video.json",
+    "sha256": "24f108728fef07fa810841d062a13d12ea7994d2136628f41f293c499e01b45d",
+    "source": "tmp/3d/races/syreen/video.json"
+  },
+  {
+    "bytes": 2387272,
+    "path": "characters/races/talkingpet/concept.png",
+    "sha256": "37fd7f33309f6c1dd8d3b3c4c0d16066aafad17f0b577b71e92f8dc3d38ca500",
+    "source": "tmp/3d/pet/pet_photoreal_hero.png"
+  },
+  {
+    "bytes": 8619,
+    "path": "characters/races/talkingpet/game_anims.json",
+    "sha256": "e688539a877bfee20d6b79144779ba0370c70ee602f5935d56e741d2401e32d7",
+    "source": "tmp/3d/races/talkingpet/game_anims.json"
+  },
+  {
+    "bytes": 133016,
+    "path": "characters/races/talkingpet/game_regions.png",
+    "sha256": "8630cc384693c883fb9bc92fe2c5eac01c2f2e0a27e7f63a26097652028c3238",
+    "source": "tmp/3d/races/talkingpet/game_regions.png"
+  },
+  {
+    "bytes": 21177724,
+    "path": "characters/races/talkingpet/model.glb",
+    "sha256": "f203c627565df86da37e97fef93bdeecd9a3ffd8d8bf7c61db6c351bf936f333",
+    "source": "tmp/3d/pet/pet_textured.glb"
+  },
+  {
+    "bytes": 2222651,
+    "path": "characters/races/talkingpet/turnaround.png",
+    "sha256": "a8e951f571880dcb0743e3f1960acfa325b6865d1dad18807624b43fe2f3a313",
+    "source": "tmp/3d/pet/pet_turnaround.png"
+  },
+  {
+    "bytes": 2116,
+    "path": "characters/races/thraddash/anim.json",
+    "sha256": "a79eaf3399f12ed1f9c9f8529d19f59d1097333acc41a76da91e2a2bd578dcb8",
+    "source": "tmp/3d/races/thraddash/anim.json"
+  },
+  {
+    "bytes": 3393,
+    "path": "characters/races/thraddash/concept.json",
+    "sha256": "19e5c88d750f7372c868ceff8f85faa318750ff2ad3becfc5348607d20bcecb3",
+    "source": "tmp/3d/races/thraddash/concept.json"
+  },
+  {
+    "bytes": 6892,
+    "path": "characters/races/thraddash/game_anims.json",
+    "sha256": "71eed7914db60c8be4e2c00aba66ef063d241082f8d2253a22e2d7ca11889c22",
+    "source": "tmp/3d/races/thraddash/game_anims.json"
+  },
+  {
+    "bytes": 107777,
+    "path": "characters/races/thraddash/game_regions.png",
+    "sha256": "470d45a1197af3fdc707135d20d34b695e9d421ddd43f18ea27a7c97bcaabbab",
+    "source": "tmp/3d/races/thraddash/game_regions.png"
+  },
+  {
+    "bytes": 2674646,
+    "path": "characters/races/thraddash/hero.png",
+    "sha256": "6a94c454d6091166a31fa2867341faf2f6ac5db738afe436590baf223aeb8888",
+    "source": "tmp/3d/races/thraddash/hero.png"
+  },
+  {
+    "bytes": 558,
+    "path": "characters/races/thraddash/line.json",
+    "sha256": "5fa41bcef05c9000a914f4162398de73c6208486dd1a0cca93dc7a578321a7b1",
+    "source": "tmp/3d/races/thraddash/line.json"
+  },
+  {
+    "bytes": 19919048,
+    "path": "characters/races/thraddash/model.glb",
+    "sha256": "74303b09010b8cdbbfea8e17c0d31fbdf9441132fa0517d6ca8d3c14e4042217",
+    "source": "tmp/3d/races/thraddash/model.glb"
+  },
+  {
+    "bytes": 1954188,
+    "path": "characters/races/thraddash/plate.png",
+    "sha256": "63404dc963f6851d4e7b2433d258ca284b2b3d0e93b01e2f3cba78ae7ee21b72",
+    "source": "tmp/3d/races/thraddash/plate.png"
+  },
+  {
+    "bytes": 150,
+    "path": "characters/races/thraddash/scene.json",
+    "sha256": "8972f84254b766199eabe229a2c682f7b5bd5991e9493cb14972b6341607c9f9",
+    "source": "tmp/3d/races/thraddash/scene.json"
+  },
+  {
+    "bytes": 487743,
+    "path": "characters/races/thraddash/sprite_4x.png",
+    "sha256": "7a79b7a6ed216232d0206488c4f74e858f238d8c1620940dfcf8ae8c6c9a7730",
+    "source": "tmp/3d/races/thraddash/sprite_4x.png"
+  },
+  {
+    "bytes": 1864261,
+    "path": "characters/races/thraddash/turnaround.png",
+    "sha256": "b01e72f56f7fe36d05d10edc1dcf6b50224633f89e55ab50857c60a827bc10d4",
+    "source": "tmp/3d/races/thraddash/turnaround.png"
+  },
+  {
+    "bytes": 879,
+    "path": "characters/races/thraddash/turnaround_check.json",
+    "sha256": "2bb9b0a7ab51c59821a90c976e735078fbeaab3ed7bf089dc002abb3b0d21037",
+    "source": "tmp/3d/races/thraddash/turnaround_check.json"
+  },
+  {
+    "bytes": 608,
+    "path": "characters/races/thraddash/video.json",
+    "sha256": "9db2ec0695ce22ff52ad16f16898f839759f0df2ab4b88988216787cbbf7538b",
+    "source": "tmp/3d/races/thraddash/video.json"
+  },
+  {
+    "bytes": 1990,
+    "path": "characters/races/umgah/anim.json",
+    "sha256": "403e0fcc00ca95d8342afe8f4262c9e22c6a241aee67af8a04096a9d25534b00",
+    "source": "tmp/3d/races/umgah/anim.json"
+  },
+  {
+    "bytes": 1699,
+    "path": "characters/races/umgah/concept.json",
+    "sha256": "e8350d187687e2f53e9d427f0944b88742de9b04d586ea44d0cb6a78c8b0ae1a",
+    "source": "tmp/3d/races/umgah/concept.json"
+  },
+  {
+    "bytes": 7676,
+    "path": "characters/races/umgah/game_anims.json",
+    "sha256": "48d523b9e094f60edcc7483a633854c9fbc7456f29c3656d5332edcf4b023edb",
+    "source": "tmp/3d/races/umgah/game_anims.json"
+  },
+  {
+    "bytes": 137440,
+    "path": "characters/races/umgah/game_regions.png",
+    "sha256": "9e4e60bdc35d67f3c7392c035fe8dbe1676e9c2ce05564c7df366641e83ec224",
+    "source": "tmp/3d/races/umgah/game_regions.png"
+  },
+  {
+    "bytes": 2778630,
+    "path": "characters/races/umgah/hero.png",
+    "sha256": "e565367bfd14f95a6b9deef24886a2c83a091c7fd9697cc5dab86a2e62b7aa41",
+    "source": "tmp/3d/races/umgah/hero.png"
+  },
+  {
+    "bytes": 492,
+    "path": "characters/races/umgah/line.json",
+    "sha256": "dda92cae88314b6c8cec1f67700da1804a032a07b2be5163f2698d9fae2646cc",
+    "source": "tmp/3d/races/umgah/line.json"
+  },
+  {
+    "bytes": 19442176,
+    "path": "characters/races/umgah/model.glb",
+    "sha256": "db1c23bdcc8c141c4b952933ce6a30a84fa6cb106265ff8db6f5314290f3fe96",
+    "source": "tmp/3d/races/umgah/model.glb"
+  },
+  {
+    "bytes": 2678690,
+    "path": "characters/races/umgah/plate.png",
+    "sha256": "1294d37ed2c91104b95cb68b6c205bfaac51448f18bebc5c041295a853f293cc",
+    "source": "tmp/3d/races/umgah/plate.png"
+  },
+  {
+    "bytes": 102,
+    "path": "characters/races/umgah/scene.json",
+    "sha256": "8b94177ee1741bee16d7f8185590e8cf41acc95be1d58a6596188c54d8907480",
+    "source": "tmp/3d/races/umgah/scene.json"
+  },
+  {
+    "bytes": 631047,
+    "path": "characters/races/umgah/sprite_4x.png",
+    "sha256": "55504ef3fb5e7a08c2b829d3f91807f604c043f1a4be91646ab25f9cbde1537a",
+    "source": "tmp/3d/races/umgah/sprite_4x.png"
+  },
+  {
+    "bytes": 1596775,
+    "path": "characters/races/umgah/turnaround.png",
+    "sha256": "5f86fcc621005209eea8213e79578ee2a57c50f347d68e6f08262d1c2e4489a1",
+    "source": "tmp/3d/races/umgah/turnaround.png"
+  },
+  {
+    "bytes": 566,
+    "path": "characters/races/umgah/video.json",
+    "sha256": "e320955467f0586387bec639a59e551fa754a5fcf620907cdb343a6e05d0d212",
+    "source": "tmp/3d/races/umgah/video.json"
+  },
+  {
+    "bytes": 2465661,
+    "path": "characters/races/urquan/concept.png",
+    "sha256": "e9cfe698831aca129ed29680dbdb847f29620a7f21c66146c3cc465f512feada",
+    "source": "tmp/3d/concept2/urquan_photoreal_hero.png"
+  },
+  {
+    "bytes": 4916,
+    "path": "characters/races/urquan/game_anims.json",
+    "sha256": "5c37d4d57b0faa11ec4c69c27c087e43c15fabca9a863ec5148b18900eb2c230",
+    "source": "tmp/3d/races/urquan/game_anims.json"
+  },
+  {
+    "bytes": 73897,
+    "path": "characters/races/urquan/game_regions.png",
+    "sha256": "d1f3fb78d917d494925bd50406e27f17145d6ba5f0ef7dc8afdca0f82e5a1b6b",
+    "source": "tmp/3d/races/urquan/game_regions.png"
+  },
+  {
+    "bytes": 23730288,
+    "path": "characters/races/urquan/model.glb",
+    "sha256": "1af0c5c2e75ee75d6a6d1aac9c0ef4a0599271e4e8726a09d6f33a8b0431d90c",
+    "source": "tmp/3d/out2/urquan_mv_textured.glb"
+  },
+  {
+    "bytes": 2169233,
+    "path": "characters/races/urquan/turnaround.png",
+    "sha256": "45114f024c5cfc28b284e93c8d32434a93641beef8a5c2540d86984d452bfd4e",
+    "source": "tmp/3d/concept2/urquan_turnaround.png"
+  },
+  {
+    "bytes": 1347,
+    "path": "characters/races/utwig/anim.json",
+    "sha256": "a301348c1e089c983635b3ed403f4eb877f6259bee97d911b6f64b72a7acbdda",
+    "source": "tmp/3d/races/utwig/anim.json"
+  },
+  {
+    "bytes": 1315,
+    "path": "characters/races/utwig/concept.json",
+    "sha256": "62fa480e14dfee726d3cb3269d09a5a7c919fb59a94cd4ded64de840fa7c9566",
+    "source": "tmp/3d/races/utwig/concept.json"
+  },
+  {
+    "bytes": 7282,
+    "path": "characters/races/utwig/game_anims.json",
+    "sha256": "469ee519a30b6fb7e6b44919b2c1c3f91e7e907572cabddea57057e9bb1b7247",
+    "source": "tmp/3d/races/utwig/game_anims.json"
+  },
+  {
+    "bytes": 76939,
+    "path": "characters/races/utwig/game_regions.png",
+    "sha256": "a7ce8ff01ee9ac69729ebadf6dbf5b216e3a8a3c5269d097b08a28c59ae8ee12",
+    "source": "tmp/3d/races/utwig/game_regions.png"
+  },
+  {
+    "bytes": 2235661,
+    "path": "characters/races/utwig/hero.png",
+    "sha256": "5d980424a18b4306a20b172d7d4ac75da1e50347ae697efa79bc27ac79afc706",
+    "source": "tmp/3d/races/utwig/hero.png"
+  },
+  {
+    "bytes": 488,
+    "path": "characters/races/utwig/line.json",
+    "sha256": "380938d4c262ce236a6d273eb1d13e2804075a7cc187cf8060d14942f2f65255",
+    "source": "tmp/3d/races/utwig/line.json"
+  },
+  {
+    "bytes": 16358400,
+    "path": "characters/races/utwig/model.glb",
+    "sha256": "b9624fadc4d8f316c5ede76030bca23210e50f6319799586c27ee9f9df0d7604",
+    "source": "tmp/3d/races/utwig/model.glb"
+  },
+  {
+    "bytes": 2274648,
+    "path": "characters/races/utwig/plate.png",
+    "sha256": "cebe81ef7f3a5ad2d63836e0af637e8cc5c0382047dde06656941d307760202c",
+    "source": "tmp/3d/races/utwig/plate.png"
+  },
+  {
+    "bytes": 147,
+    "path": "characters/races/utwig/scene.json",
+    "sha256": "12f21d44e663b660b9835dd2d94d694e0970c152a3b6fa4af8e0cddf935059b6",
+    "source": "tmp/3d/races/utwig/scene.json"
+  },
+  {
+    "bytes": 288918,
+    "path": "characters/races/utwig/sprite_4x.png",
+    "sha256": "c68c8e8b9d2d7520021066c11558be8622581d43becc66ab0abb09cd1f179cf4",
+    "source": "tmp/3d/races/utwig/sprite_4x.png"
+  },
+  {
+    "bytes": 1916808,
+    "path": "characters/races/utwig/turnaround.png",
+    "sha256": "958b5306d5700c173a64ef6b64f3fbcb718f36bd9f46de2120e9b69ac01f1445",
+    "source": "tmp/3d/races/utwig/turnaround.png"
+  },
+  {
+    "bytes": 584,
+    "path": "characters/races/utwig/video.json",
+    "sha256": "b3a30608680fe1bc7fef9c9dd21e7fe60964d185249a54bc7405d158143861b2",
+    "source": "tmp/3d/races/utwig/video.json"
+  },
+  {
+    "bytes": 2127,
+    "path": "characters/races/vux/anim.json",
+    "sha256": "447403c940576d8700b942f4d0b35cdb1f4ed2d7bb375be3df5cf2061f2429b7",
+    "source": "tmp/3d/races/vux/anim.json"
+  },
+  {
+    "bytes": 4257,
+    "path": "characters/races/vux/concept.json",
+    "sha256": "2374cc9e7c7794f8fb9f46bfdf0db840846dc849e6c33c1898dd812397f4c5ba",
+    "source": "tmp/3d/races/vux/concept.json"
+  },
+  {
+    "bytes": 11896,
+    "path": "characters/races/vux/game_anims.json",
+    "sha256": "c47bf35220cecfeb7327140394a21b9e91d2f06ad5e0267cb46f8898f4a0fb09",
+    "source": "tmp/3d/races/vux/game_anims.json"
+  },
+  {
+    "bytes": 129809,
+    "path": "characters/races/vux/game_regions.png",
+    "sha256": "139921dd35ed80f648282dc74deca57af32c5c1e619e7f47609f14c608412788",
+    "source": "tmp/3d/races/vux/game_regions.png"
+  },
+  {
+    "bytes": 2226866,
+    "path": "characters/races/vux/hero.png",
+    "sha256": "27ea901e15148f9d732f2ea97f0e25ddec0b6b416c6c4f10e15e50458d0c73c9",
+    "source": "tmp/3d/races/vux/hero.png"
+  },
+  {
+    "bytes": 463,
+    "path": "characters/races/vux/line.json",
+    "sha256": "0be2c0190ca2c088a1fdc256666bf4ba22c8f46436b03a0572691c94dda3d22a",
+    "source": "tmp/3d/races/vux/line.json"
+  },
+  {
+    "bytes": 18130456,
+    "path": "characters/races/vux/model.glb",
+    "sha256": "714093d6581f691004706a53af92d334ce02bf48398d9ea65ac502b1590b1f04",
+    "source": "tmp/3d/races/vux/model.glb"
+  },
+  {
+    "bytes": 2450141,
+    "path": "characters/races/vux/plate.png",
+    "sha256": "76bad9dea40f62d982ee5b4a74851449c4b9020979ef392dc762e5bc3e3000dc",
+    "source": "tmp/3d/races/vux/plate.png"
+  },
+  {
+    "bytes": 343,
+    "path": "characters/races/vux/scene.json",
+    "sha256": "cd3203685e8801ba5bc46ee006c4ba2039f55efdeff5b28586614e37bb05e1a0",
+    "source": "tmp/3d/races/vux/scene.json"
+  },
+  {
+    "bytes": 597944,
+    "path": "characters/races/vux/sprite_4x.png",
+    "sha256": "4a617a619de6480ba9fea0d31f4507b478d8d3744a079c801b2093a472e039f5",
+    "source": "tmp/3d/races/vux/sprite_4x.png"
+  },
+  {
+    "bytes": 1183377,
+    "path": "characters/races/vux/turnaround.png",
+    "sha256": "056de6edb7e9897718ec3435b206b0e61adc8e68b1a8207bbb3e748f8dbf9ea8",
+    "source": "tmp/3d/races/vux/turnaround.png"
+  },
+  {
+    "bytes": 781,
+    "path": "characters/races/vux/turnaround_check.json",
+    "sha256": "bc126296ceb2d0d2186775d4fd00350c23a4e3384430b8ecb29a6aca5ce95214",
+    "source": "tmp/3d/races/vux/turnaround_check.json"
+  },
+  {
+    "bytes": 770,
+    "path": "characters/races/vux/video.json",
+    "sha256": "8fb114272b53cdfc49f015b03417dc20f463759cb4bb8beaf7c26e7f613e666e",
+    "source": "tmp/3d/races/vux/video.json"
+  },
+  {
+    "bytes": 2395,
+    "path": "characters/races/yehat/anim.json",
+    "sha256": "7feb898cd2e3e91f73a5e5dbf7f0cdb55bb18d7ef4a49046960bc6ce13546f64",
+    "source": "tmp/3d/races/yehat/anim.json"
+  },
+  {
+    "bytes": 3684,
+    "path": "characters/races/yehat/concept.json",
+    "sha256": "ad20a83d0965eb8c02187e963c20e7414e551c2a0a64b2256e49f57ae1250792",
+    "source": "tmp/3d/races/yehat/concept.json"
+  },
+  {
+    "bytes": 7553,
+    "path": "characters/races/yehat/game_anims.json",
+    "sha256": "d7a84d993956ed1a5eafc68a640f62ccc1ba32660957ca9256235d57387f4f6e",
+    "source": "tmp/3d/races/yehat/game_anims.json"
+  },
+  {
+    "bytes": 107852,
+    "path": "characters/races/yehat/game_regions.png",
+    "sha256": "4e21789b38def639c0be4c71bdc361a424b7676d645ad682a38d98e590df6158",
+    "source": "tmp/3d/races/yehat/game_regions.png"
+  },
+  {
+    "bytes": 2302812,
+    "path": "characters/races/yehat/hero.png",
+    "sha256": "39ba5bc1e625a7c50883974ca8b69e8db1e190538e73a4d5dc42472cc716f5d0",
+    "source": "tmp/3d/races/yehat/hero.png"
+  },
+  {
+    "bytes": 543,
+    "path": "characters/races/yehat/line.json",
+    "sha256": "c894fb116b4b235f34778f8c28fe46ec9a6678134931a9c67c5fae7c0257c986",
+    "source": "tmp/3d/races/yehat/line.json"
+  },
+  {
+    "bytes": 19921260,
+    "path": "characters/races/yehat/model.glb",
+    "sha256": "971c322dcc528a319ff01f590b9053f0c22c86ab074aa727635f086d7c29a075",
+    "source": "tmp/3d/races/yehat/model.glb"
+  },
+  {
+    "bytes": 1584121,
+    "path": "characters/races/yehat/plate.png",
+    "sha256": "01181c5be83c6ad8fb0fc6724fbf49300164b7755cbf955c213592d680e56620",
+    "source": "tmp/3d/races/yehat/plate.png"
+  },
+  {
+    "bytes": 343,
+    "path": "characters/races/yehat/scene.json",
+    "sha256": "dd4afefe11d8734fe29dc00467710fabbdb57623b929a8d71aa080d7685ea175",
+    "source": "tmp/3d/races/yehat/scene.json"
+  },
+  {
+    "bytes": 380113,
+    "path": "characters/races/yehat/sprite_4x.png",
+    "sha256": "b880901128df5159710591cf41cc454080610a997f134d2bf82e3cb540223bbc",
+    "source": "tmp/3d/races/yehat/sprite_4x.png"
+  },
+  {
+    "bytes": 2014684,
+    "path": "characters/races/yehat/turnaround.png",
+    "sha256": "865b3a49558472cfe722b5f0b30211838d35ac8b7d9f51369f534bae133eb9e7",
+    "source": "tmp/3d/races/yehat/turnaround.png"
+  },
+  {
+    "bytes": 58,
+    "path": "characters/races/yehat/turnaround_check.json",
+    "sha256": "7a6d32b9397e5283c00d50b8d9cf5200447c1ffe42cd97b8c65a01fff2550953",
+    "source": "tmp/3d/races/yehat/turnaround_check.json"
+  },
+  {
+    "bytes": 853,
+    "path": "characters/races/yehat/video.json",
+    "sha256": "bd4a596b8a4cda8831ff57bcf0ea4906dc2e43a68db3165cf33037a3eeee423d",
+    "source": "tmp/3d/races/yehat/video.json"
+  },
+  {
+    "bytes": 3793,
+    "path": "characters/races/zoqfotpik/concept.json",
+    "sha256": "e8e47cc6cff096b2f807e95fbbebe63c23cb6941bb0f30ccdf8e928dfed7854d",
+    "source": "tmp/3d/races/zoqfotpik/concept.json"
+  },
+  {
+    "bytes": 1165,
+    "path": "characters/races/zoqfotpik/fot/anim.json",
+    "sha256": "3fd43d62e5322ad945e3076730fefd4b116af42de80720ada14bd8d9c36b50e1",
+    "source": "tmp/3d/races/zoqfotpik/fot/anim.json"
+  },
+  {
+    "bytes": 18840652,
+    "path": "characters/races/zoqfotpik/fot/model.glb",
+    "sha256": "c3ac065e2ecd4492c42bbef379e1afe5f27e8ae5d3c0ddbcd0f985efbd6cb878",
+    "source": "tmp/3d/races/zoqfotpik/fot/model.glb"
+  },
+  {
+    "bytes": 3725,
+    "path": "characters/races/zoqfotpik/game_anims.json",
+    "sha256": "9089b9d98de32188585b3f8a81b46baaba7dd1ab264f6f9a0c45d270472a2245",
+    "source": "tmp/3d/races/zoqfotpik/game_anims.json"
+  },
+  {
+    "bytes": 70972,
+    "path": "characters/races/zoqfotpik/game_regions.png",
+    "sha256": "91d5478235b52fc8f3835fcab7ddab9fd95ad56706c63d861248e7930f16c033",
+    "source": "tmp/3d/races/zoqfotpik/game_regions.png"
+  },
+  {
+    "bytes": 2612106,
+    "path": "characters/races/zoqfotpik/hero.png",
+    "sha256": "1ed0d2f7f28e5db7ecee40bb943e703584629fbc508c95b426418df62b3a25bb",
+    "source": "tmp/3d/races/zoqfotpik/hero.png"
+  },
+  {
+    "bytes": 665,
+    "path": "characters/races/zoqfotpik/line.json",
+    "sha256": "a2c318c3bd7c7008bc3ea9169af6f9e1b607a5bc51a5930104a20479f5827556",
+    "source": "tmp/3d/races/zoqfotpik/line.json"
+  },
+  {
+    "bytes": 1807,
+    "path": "characters/races/zoqfotpik/pik/anim.json",
+    "sha256": "6e22e688c3f976afa886053bdfb9aff81a36f1c42f250c6152f636b5230465f3",
+    "source": "tmp/3d/races/zoqfotpik/pik/anim.json"
+  },
+  {
+    "bytes": 16415216,
+    "path": "characters/races/zoqfotpik/pik/model.glb",
+    "sha256": "d81f5a4e719658b789ee9277408cfb733be278373253f836f676c7a764244087",
+    "source": "tmp/3d/races/zoqfotpik/pik/model.glb"
+  },
+  {
+    "bytes": 1512717,
+    "path": "characters/races/zoqfotpik/plate.png",
+    "sha256": "acf0d22d5be1b04e1e4409283bd50d7ba1e2e61d59af9df4cac6fd2e8953aa1d",
+    "source": "tmp/3d/races/zoqfotpik/plate.png"
+  },
+  {
+    "bytes": 539,
+    "path": "characters/races/zoqfotpik/scene.json",
+    "sha256": "6ea1a457e076cd65cf54752ec988059c0e77417322f3b40548bca7393d94956b",
+    "source": "tmp/3d/races/zoqfotpik/scene.json"
+  },
+  {
+    "bytes": 482095,
+    "path": "characters/races/zoqfotpik/sprite_4x.png",
+    "sha256": "0b364eb7f044197d19d2cce5b6563181dbb0a8b71c2b26c2e5d7298777ffea0b",
+    "source": "tmp/3d/races/zoqfotpik/sprite_4x.png"
+  },
+  {
+    "bytes": 1843,
+    "path": "characters/races/zoqfotpik/turnaround_check.json",
+    "sha256": "2072f9b0dbd4037c9f0bc3939645576f118fbc091d60320e72e60bdd479371ea",
+    "source": "tmp/3d/races/zoqfotpik/turnaround_check.json"
+  },
+  {
+    "bytes": 1828567,
+    "path": "characters/races/zoqfotpik/turnaround_fot.png",
+    "sha256": "254be7e91fade5cfad479daaa76de52f6a70813d7d7b1aa992aa57aa225c4938",
+    "source": "tmp/3d/races/zoqfotpik/turnaround_fot.png"
+  },
+  {
+    "bytes": 1500307,
+    "path": "characters/races/zoqfotpik/turnaround_pik.png",
+    "sha256": "cb6f7225975855c1ef48c107c2eb1e42ae2568e571f82cf685693c11a2f0bad4",
+    "source": "tmp/3d/races/zoqfotpik/turnaround_pik.png"
+  },
+  {
+    "bytes": 2204919,
+    "path": "characters/races/zoqfotpik/turnaround_zoq.png",
+    "sha256": "08cbd4aefb24e4bd5e9d148f2f793e07f581751bdbd51eb3a29636d496dde7b5",
+    "source": "tmp/3d/races/zoqfotpik/turnaround_zoq.png"
+  },
+  {
+    "bytes": 1250,
+    "path": "characters/races/zoqfotpik/video.json",
+    "sha256": "639f7db8b1c2eb6b06bf9aaf0eb8fbc3c9415ca319d0b3c40f17d18a443c1aba",
+    "source": "tmp/3d/races/zoqfotpik/video.json"
+  },
+  {
+    "bytes": 1564,
+    "path": "characters/races/zoqfotpik/zoq/anim.json",
+    "sha256": "ddc3ad314f6b093d394ea52481d861d24bd3ae32cc9e61e7b6f2017a284fde1c",
+    "source": "tmp/3d/races/zoqfotpik/zoq/anim.json"
+  },
+  {
+    "bytes": 18501672,
+    "path": "characters/races/zoqfotpik/zoq/model.glb",
+    "sha256": "2ec75800896457a9574c123045b24c313e55b8e27c20c58bc93c250ff43c8596",
+    "source": "tmp/3d/races/zoqfotpik/zoq/model.glb"
+  }
+]

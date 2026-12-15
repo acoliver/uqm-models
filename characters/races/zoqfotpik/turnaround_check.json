@@ -1,0 +1,19 @@
+{
+  "zoq": {"verdict": "ok", "problems": [], "fix_instructions": ""},
+  "fot": {
+    "verdict": "fix",
+    "problems": [
+      "A wide, flat, dished brown disc spreads under the whole creature in all three views. It reads as a pedestal or platform, like the dark disc the sprite sits on, not as part of the animal. This breaks the 'no slab, floor or pedestal under the figure' rule, and a 3D builder will probably model it as a base."
+    ],
+    "fix_instructions": "Regenerate the Fot turnaround without the flat disc/platform. The scalloped shell body with its curled lower lobes should rest directly on the white background, with no plate wider than the body. Keep the central pale eye with a green iris in the front view, the four upright brown ribs, and the green/blue/yellow fan crest behind them. Keep the side view in profile facing image-left and the back view showing the ribbed shell. Use a pure white background with no cast shadow disc."
+  },
+  "pik": {
+    "verdict": "fix",
+    "problems": [
+      "The file is an RGBA cutout with a transparent background, not a pure white one. It renders black in viewers.",
+      "Each of the three figures sits on an opaque grey elliptical floor/shadow disc that spreads beyond the base of the body. A 3D builder will read it as a slab or floor.",
+      "The cutout edge is ragged, with a speckled halo around the whole silhouette."
+    ],
+    "fix_instructions": "Regenerate or re-composite the Pik turnaround on a pure white (255,255,255) opaque background with no alpha. Remove the grey floor ellipses and any contact shadow. Keep the blue bumpy dome-headed body with three small dark eyes in a row on the front, the stack of four or five horizontal ring folds at the base, and the narrow base. The side view should face image-left and show one eye. The back view should be plain."
+  }
+}

@@ -1,0 +1,8 @@
+{
+ "prompts": {
+  "hero": "(kept unchanged) Photoreal comm-screen concept of tall pale crystal spires with pink and aqua tints, riveted metal bands and machined bases against a starfield.",
+  "turnaround": "Character turnaround model sheet of a single compact crystal-and-machine object, three views (front, left side facing image-left, back) on a plain pure white #FFFFFF background with no gradient, vignette, glow or floor. Five to six separate faceted pale rose, lavender and aqua quartz spires, each in a riveted polished steel collar, on a round stepped brushed-aluminium base, with slender silver antennae topped with pearl spheres. Spires staggered in depth with white gaps so each reads individually; real round volume; orthographic, flat even light, nothing cropped, no text."
+ },
+ "profile": "hard",
+ "notes": "Old turnaround had a grey gradient backdrop with glow that the 3D reconstruction baked onto a box. New turnaround is on pure white with a compact ring of separated faceted crystal spires, metallic collars, a round stepped base and pearl-tipped antennae so the mesh can be built as real geometry. hero.png kept. Side and back views differ mainly by spire arrangement around the ring."
+}

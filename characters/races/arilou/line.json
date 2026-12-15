@@ -1,0 +1,13 @@
+{
+ "race": "arilou",
+ "key": "INIT_HELLO",
+ "ogg": "/home/acoliver/projects/uqm/branch-1/sc2/content/addons/3dovoice/arilou/arilou-000.ogg",
+ "duration": 7.58,
+ "text": [
+  "Hello my little one. I am so pleased to see you!",
+  "You have done well for yourself.",
+  "It is gratifying."
+ ],
+ "txt": "/home/acoliver/projects/uqm/branch-1/sc2/content/base/comm/arilou/arilou.txt",
+ "ts": "/home/acoliver/projects/uqm/branch-1/sc2/content/addons/3dovoice/arilou/arilou.ts"
+}

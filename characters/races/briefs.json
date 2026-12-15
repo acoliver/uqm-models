@@ -1,0 +1,975 @@
+{
+  "arilou": {
+    "name": "Arilou Lalee'lay (Arilou)",
+    "lore_appearance": "The manual describes the Arilou as pale-skinned humanoids about 1.5 meters tall with large childlike heads, dark soulful eyes and a wide innocent smile, who speak by telepathy and probably caused the flying saucer sightings and crop circles of the twentieth century [SC2 manual text, Arilou page (SCWC)]. The UQM comm screen shows a green-skinned figure in a blue high-collared garment, seated cross-legged and holding a glowing yellow-green sphere in front of a black field with red and violet swirls.",
+    "designer_inspiration": "Documented: George Barr painted the original Arilou art, and Ars Technica published his source painting next to the Druuge and Umgah paintings [Ars Technica, War Stories article with Barr source art]. Greg Johnson wrote most of the Arilou dialogue [1998 IRC chat with Paul Reiche and Fred Ford (Ultronomicon, Wayback copy)]. Not documented: any animal or object the Arilou face was drawn from. Fan opinion, unconfirmed: a fan page reads the Arilou as the classic flying saucer 'little men' with the usual grey skin changed to another colour [SCWC SC Inspiration page (fan opinion)].",
+    "earth_analogs": [
+      {
+        "creature": "Glass frog (Centrolenidae)",
+        "borrow": "Pale green semi-translucent skin with faint vessels and a damp satin sheen. Use for the skin colour and the slightly glassy depth.",
+        "reference": "https://en.wikipedia.org/wiki/Glass_frog"
+      },
+      {
+        "creature": "Axolotl (Ambystoma mexicanum)",
+        "borrow": "Smooth wet infant-proportioned head and a permanent wide gentle mouth line. Use for the smile and the soft rounded skull.",
+        "reference": "https://en.wikipedia.org/wiki/Axolotl"
+      },
+      {
+        "creature": "Philippine tarsier (Carlito syrichta)",
+        "borrow": "Huge dark glossy eyes set in a small face, thin finely veined ear skin. Use for eye depth and the ear texture.",
+        "reference": "https://en.wikipedia.org/wiki/Philippine_tarsier"
+      }
+    ],
+    "material_brief": "Photoreal small humanoid alien, 1.5 meters tall, seated cross-legged in a calm lotus pose. Smooth hairless skin in pale yellow-green that deepens to leaf green in the recesses, semi-translucent like the skin of a glass frog with faint vessels at the temples and fingertips and a slightly damp satin sheen. Oversized rounded head with infant proportions, high smooth forehead, narrow chin, thin pointed ears with translucent cartilage. Large almond eyes with wet glossy corneas, near-black irises and a small amber highlight, bare lash line. Small mouth drawn into a wide gentle smile as long as an axolotl's. Slim torso, long delicate fingers, a close-fitting deep blue high-collared garment with magenta piping. Both hands cradle a softly glowing yellow-green sphere that lights the chin and palms from below. Black backdrop with violet, teal and red light streaks, soft rim light, shallow depth of field.",
+    "features_to_keep": [
+      "Green skin",
+      "Oversized childlike head with large dark eyes",
+      "Wide, permanent, innocent smile",
+      "Small slim body about 1.5 meters tall",
+      "Cross-legged seated pose holding a glowing orb",
+      "Elfin, gentle expression"
+    ],
+    "sources": [
+      "http://www.star-control.com/hosted/scwc/species/arilou.htm",
+      "https://arstechnica.com/gaming/2018/12/video-how-star-control-ii-was-almost-a-much-more-boring-game/",
+      "https://web.archive.org/web/2023/https://wiki.uqm.stack.nl/IRC_chat_Oct_1998_QA_trim",
+      "http://www.star-control.com/hosted/scwc/sc_inspiration.shtml",
+      "https://en.wikipedia.org/wiki/Glass_frog",
+      "https://en.wikipedia.org/wiki/Axolotl",
+      "https://en.wikipedia.org/wiki/Philippine_tarsier"
+    ]
+  },
+  "chmmr": {
+    "name": "Chmmr",
+    "lore_appearance": "The manual calls the Chmmr half living crystal and half machine, a hybrid of the crystalline Chenjesu and the robotic Mmrnmhrm that formed when the player's Sun Device completed their long Process in seconds [SC2 manual text, Chmmr page (SCWC)]. The comm screen shows tall pale crystal spires with pink and aqua tints, banded and riveted with metal, rising from machined bases against a starfield.",
+    "designer_inspiration": "Documented: George Barr painted the Chmmr and named it his favourite piece. He says it was a fairly accurate rendering of an Art Deco glass object he had owned for over thirty years, picked up when MGM was selling off its costumes and props, and he recognised it when Paul Reiche described what the Chmmr should look like [George Barr letter interview (2001)]. Erol Otus voiced the Chmmr in the 3DO version [Star Control II 3DO credits].",
+    "earth_analogs": [
+      {
+        "creature": "Venus' flower basket (Euplectella aspergillum)",
+        "borrow": "A living animal whose skeleton is a lattice of glass fibres. Use for the idea of living glass and for fine fused lattice detail on the spires.",
+        "reference": "https://en.wikipedia.org/wiki/Euplectella_aspergillum"
+      },
+      {
+        "creature": "Quartz, clear and rose (mineral)",
+        "borrow": "Faceted terminated points with internal fractures, faint pink and lavender tints, and bright internal scatter. Use for the crystal bodies.",
+        "reference": "https://en.wikipedia.org/wiki/Quartz"
+      },
+      {
+        "creature": "Selenite gypsum (mineral)",
+        "borrow": "Long translucent blades with pearly cleavage and soft colour shifts. Use for the tall tapering spire shapes.",
+        "reference": "https://en.wikipedia.org/wiki/Selenite_(mineral)"
+      }
+    ],
+    "material_brief": "Photoreal living crystal being built as a cluster of tall pale spires, each a faceted terminated point of clear and rose quartz with lavender, pink and aqua tints, internal fractures and a pearly glow. The spires rise from machined brushed-aluminium bases and are wrapped by riveted Art Deco bands of polished steel and silver with rows of small bolts. Pearl-like spheres and slender antennae crown the tallest spire. Fine glass-lattice detail like a Venus' flower basket runs along the crystal edges. Cool starfield behind, soft blue rim light, caustic highlights and gentle subsurface scattering inside the crystal, pale silvery white overall.",
+    "features_to_keep": [
+      "Tall pale crystal spires",
+      "Riveted metal bands and machined bases (half crystal, half machine)",
+      "Art Deco glass character documented by Barr",
+      "Pearly pink, lavender and aqua tints on near-white crystal"
+    ],
+    "sources": [
+      "http://www.star-control.com/hosted/scwc/species/chmmr.htm",
+      "https://web.archive.org/web/20060313095138/starcontrol.classicgaming.gamespy.com/history/george_barr.shtml",
+      "https://wiki.starcontrol.com/index.php/Star_Control_II_3DO_Credits",
+      "https://en.wikipedia.org/wiki/Euplectella_aspergillum",
+      "https://en.wikipedia.org/wiki/Quartz",
+      "https://en.wikipedia.org/wiki/Selenite_(mineral)"
+    ]
+  },
+  "commander": {
+    "name": "Starbase Commander Hayes (human)",
+    "lore_appearance": "The manual's Earthling entry quotes Starbase Commander Hayes, and describes humans as bipedal humanoids 1.75 to 2 meters tall who vary widely in eye, hair and skin colour [SC2 manual text, Earthling page (SCWC)]. The comm screen shows a broad-shouldered man with short dark hair in a grey short-sleeved shirt with a green round emblem, arms crossed, in front of a blue-grid window and a red nebula.",
+    "designer_inspiration": "Documented: according to Wikipedia, Fred Ford inspired the character design of the Earth starbase commander [Wikipedia, Star Control II]. The sources found give no detail on which features came from Ford. Alex Bennett is credited as the 3DO Starbase Commander voice [Star Control II 3DO credits]. Own design choice: build a composite face, because no source says the character should look like a real person.",
+    "earth_analogs": [
+      {
+        "creature": "Human (Homo sapiens), adult male, 40s",
+        "borrow": "Weathered skin with fine pores, light stubble shadow, laugh lines, and the posture of a long-serving service officer. Use photographic portraits of ordinary middle-aged service personnel as the lighting and skin reference, and invent a composite face.",
+        "reference": "https://en.wikipedia.org/wiki/Human"
+      }
+    ],
+    "material_brief": "Photoreal portrait of a human man in his early forties, broad-shouldered and fit, short dark brown hair, calm direct gaze, firm jaw with a light shadow of stubble, fine pores and faint laugh lines on sun-weathered skin. He wears a close-fitting grey short-sleeved crew shirt with a small round green emblem on the left chest and a dark utility belt, arms crossed over his chest. Behind him a blue-grid starbase window frames a deep red nebula that lights one side of his face, cool blue fill on the other side, realistic fabric weave and skin detail, cinematic portrait lens.",
+    "features_to_keep": [
+      "Arms-crossed, steady stance",
+      "Grey shirt with a round green chest emblem",
+      "Short dark hair and square build",
+      "Window onto a red nebula behind him"
+    ],
+    "sources": [
+      "http://www.star-control.com/hosted/scwc/species/urthling.htm",
+      "https://en.wikipedia.org/wiki/Star_Control_II",
+      "https://wiki.starcontrol.com/index.php/Star_Control_II_3DO_Credits",
+      "https://en.wikipedia.org/wiki/Human"
+    ]
+  },
+  "druuge": {
+    "name": "Druuge",
+    "lore_appearance": "The manual calls the Druuge humanoid but unattractive, with body odour, constant oozing from mouth, nose and ears, and putrid breath, in a society where every Druuge works for the Crimson Corporation [SC2 manual text, Druuge page (SCWC)]. The comm screen shows a squat, obese pale-pink figure in a red tunic crouched on a chained perch above green carved pedestals, with a heavy-jawed face and small horns or tusks.",
+    "designer_inspiration": "Documented: George Barr painted the original Druuge art [Ars Technica, War Stories article with Barr source art]. Asked about race inspirations in 1998, the designers' handle Fwiffo answered 'Sometimes, the ship art and function inspired the race. Like the Druuge' [1998 IRC chat with Paul Reiche and Fred Ford (Ultronomicon, Wayback copy)]. Fan opinion, unconfirmed: a fan page says the Druuge were probably based in part on the publisher Accolade [SCWC SC Inspiration page (fan opinion)], and a fan wiki links the name to the Persian 'druj' (demon of lies) [Star Control wiki, Influences and references (fan wiki)]. Not documented: any animal source for the body.",
+    "earth_analogs": [
+      {
+        "creature": "Hippopotamus (Hippopotamus amphibius)",
+        "borrow": "Pink-grey skin that glistens with a red-orange oily secretion, thick neck folds. Use for the sweaty sheen and the oozing look.",
+        "reference": "https://en.wikipedia.org/wiki/Hippopotamus"
+      },
+      {
+        "creature": "Babirusa (Babyrousa)",
+        "borrow": "Nearly hairless wrinkled grey skin and tusks that curve up through the snout. Use for the tusks and the wrinkled hairless hide.",
+        "reference": "https://en.wikipedia.org/wiki/Babirusa"
+      },
+      {
+        "creature": "Naked mole-rat (Heterocephalus glaber)",
+        "borrow": "Pink translucent wrinkled skin with sparse whiskers. Use for the pale pink skin tone and loose folds.",
+        "reference": "https://en.wikipedia.org/wiki/Naked_mole-rat"
+      },
+      {
+        "creature": "Common warthog (Phacochoerus africanus)",
+        "borrow": "Facial warts and heavy cheek pads. Use for the lumpy jowls.",
+        "reference": "https://en.wikipedia.org/wiki/Common_warthog"
+      }
+    ],
+    "material_brief": "Photoreal squat obese humanoid alien merchant, hairless, with pale pink-beige skin like a naked mole-rat, loose wrinkled folds across the belly and neck, and a damp oily sheen like a hippopotamus. Broad heavy-jawed face with warty cheek pads, small bloodshot eyes, two short upturned tusks curving out of the lower jaw like a babirusa, small horn nubs and drooping pointed ears, with slick fluid beading at the nostrils, mouth corners and ears. He crouches on a chained iron perch wearing a deep saturated crimson tunic with gold trim stretched over his round belly. Dim ornate chamber with carved green pedestals topped by glowing lamps, warm rim light, shiny sweat highlights.",
+    "features_to_keep": [
+      "Obese squat body",
+      "Crimson tunic",
+      "Pale pink skin",
+      "Small horns or tusks and heavy jaw",
+      "Oozing from mouth, nose and ears",
+      "Crouched on a chained perch"
+    ],
+    "sources": [
+      "http://www.star-control.com/hosted/scwc/species/druuge.htm",
+      "https://arstechnica.com/gaming/2018/12/video-how-star-control-ii-was-almost-a-much-more-boring-game/",
+      "https://web.archive.org/web/2023/https://wiki.uqm.stack.nl/IRC_chat_Oct_1998_QA_trim",
+      "http://www.star-control.com/hosted/scwc/sc_inspiration.shtml",
+      "https://wiki.starcontrol.com/index.php/Influences_and_references",
+      "https://en.wikipedia.org/wiki/Hippopotamus",
+      "https://en.wikipedia.org/wiki/Babirusa",
+      "https://en.wikipedia.org/wiki/Naked_mole-rat",
+      "https://en.wikipedia.org/wiki/Common_warthog"
+    ]
+  },
+  "ilwrath": {
+    "name": "Ilwrath",
+    "lore_appearance": "The manual calls the Ilwrath violent, religious, spiderlike insectoids who serve the twin gods Dogar and Kazon, and the first manual says their hospitality is 'dinner fit for a spider' [SC2 manual text, Ilwrath page (SCWC)]. The comm screen shows a glossy crimson spider with long legs spread across white webs, a dark purple and gold head ornament, and an ornate gold base between green columns.",
+    "designer_inspiration": "Documented: the Ilwrath name is a bastardisation of a friend's name, McIlwraith (answer by the designers' chat handle Fwiffo, 1998) [1998 IRC chat with Paul Reiche and Fred Ford (Ultronomicon, Wayback copy)]. Mat Genser wrote the Ilwrath dialogue [1998 IRC chat with Paul Reiche and Fred Ford (Ultronomicon, Wayback copy)], and David Bryce voiced the Ilwrath in the 3DO version [Star Control II 3DO credits]. Not documented: who painted the Ilwrath screen and any creature it was drawn from. Fan opinion, unconfirmed: a fan wiki compares the Ilwrath ship to the Klingon Bird of Prey [Star Control wiki, Influences and references (fan wiki)], and a fan page links the Ilwrath gods to a Lovecraft phrase [SCWC SC Inspiration page (fan opinion)]. Both concern the ship or the story and make no claim about the creature's look.",
+    "earth_analogs": [
+      {
+        "creature": "Mexican red-knee tarantula (Brachypelma hamorii)",
+        "borrow": "Dense short setae with a velvety orange-red knee and leg banding, thick leg joints. Use for leg anatomy and the setae.",
+        "reference": "https://en.wikipedia.org/wiki/Brachypelma_hamorii"
+      },
+      {
+        "creature": "Ladybird spider (Eresus)",
+        "borrow": "Velvety scarlet abdomen with black spots in the male. Use for the saturated red velvet surface.",
+        "reference": "https://en.wikipedia.org/wiki/Eresus"
+      },
+      {
+        "creature": "Red-backed jumping spider (Phidippus johnsoni)",
+        "borrow": "Large forward eyes with glassy corneas, iridescent chelicerae and a bright red dorsal patch. Use for the eyes and the fangs.",
+        "reference": "https://en.wikipedia.org/wiki/Phidippus_johnsoni"
+      }
+    ],
+    "material_brief": "Photoreal giant spider alien with a glossy crimson carapace shading to deep maroon in the joints, covered in fine short setae that catch the light like velvet. Eight long jointed legs spread wide with thick knees, a cluster of glassy black eyes with two large forward-facing ones like a jumping spider, and curved dark chelicerae with wet fang tips. A dark purple hood-like head plate trimmed with gold sits over the head. The creature perches on an ornate gold dais between green columns, wrapped in white cobwebs that sparkle with dew points. Dim temple lighting, warm gold bounce, crimson rim highlights.",
+    "features_to_keep": [
+      "Crimson spider body",
+      "Eight long legs and many eyes",
+      "Cobwebs",
+      "Purple and gold ornament on the head",
+      "Perched on an ornate gold base"
+    ],
+    "sources": [
+      "http://www.star-control.com/hosted/scwc/species/ilwrath.htm",
+      "https://web.archive.org/web/2023/https://wiki.uqm.stack.nl/IRC_chat_Oct_1998_QA_trim",
+      "https://wiki.starcontrol.com/index.php/Star_Control_II_3DO_Credits",
+      "https://wiki.starcontrol.com/index.php/Influences_and_references",
+      "http://www.star-control.com/hosted/scwc/sc_inspiration.shtml",
+      "https://en.wikipedia.org/wiki/Brachypelma_hamorii",
+      "https://en.wikipedia.org/wiki/Eresus",
+      "https://en.wikipedia.org/wiki/Phidippus_johnsoni"
+    ]
+  },
+  "kohrah": {
+    "name": "Ur-Quan Kohr-Ah",
+    "lore_appearance": "The manual describes the Kohr-Ah as a variant of the ten-meter caterpillar-like Ur-Quan with a black body sheath, where the Ur-Quan face is full of sensory organs and the creature clings to ceilings with its hind legs [SC2 manual text, Kohrah page (SCWC)] [SC2 manual text, Ur-Quan page (SCWC)]. The comm screen shows a dark blue-grey, glossy, segmented creature with limb-like appendages, three large red eyes in a triangle on the face, a red mouth, and a bed of pale larvae below.",
+    "designer_inspiration": "Documented: according to Wikipedia, the Ur-Quan appearance was based on a National Geographic image of a predatory caterpillar dangling over its prey [Wikipedia, Star Control]. The manual says the Ur-Quan resemble the predatory caterpillar native to Hawaii, grown to over ten meters [SC2 manual text, Ur-Quan page (SCWC)]. A fan wiki states that Erol Otus drew the Kohr-Ah art [Star Control wiki, Erol Otus (fan wiki)]. Otus, who composed the Ur-Quan theme, said he was thinking 'Grimness and grandeur' when he wrote it [Erol Otus interview with Paul Reiche (2017 transcript)]; that remark concerns the music.",
+    "earth_analogs": [
+      {
+        "creature": "Hawaiian carnivorous caterpillar (Eupithecia)",
+        "borrow": "The only known ambush-predator caterpillar. It clings with its hind legs and whips around to seize prey. Use for the posture, grip and sudden strike.",
+        "reference": "https://www.nps.gov/havo/learn/nature/insects-and-arachnids.htm"
+      },
+      {
+        "creature": "Tobacco hornworm (Manduca sexta)",
+        "borrow": "Segmented body with a row of spiracle rings and a smooth taut cuticle. Use for the segmentation and the glossy body sheath.",
+        "reference": "https://en.wikipedia.org/wiki/Manduca_sexta"
+      },
+      {
+        "creature": "Mourning cloak caterpillar (Nymphalis antiopa)",
+        "borrow": "Black body, fine hairs, red-orange markings. Use for black pigment with red accents.",
+        "reference": "https://en.wikipedia.org/wiki/Nymphalis_antiopa"
+      },
+      {
+        "creature": "Horse-fly (Tabanidae)",
+        "borrow": "Large compound eyes with red and green iridescent bands. Use for the three glossy red eyes.",
+        "reference": "https://en.wikipedia.org/wiki/Horse-fly"
+      }
+    ],
+    "material_brief": "Photoreal giant predatory caterpillar alien, ten meters long, with a glossy blue-black segmented body sheath like the taut cuticle of a hornworm, charcoal with a faint blue sheen and pale spiracle rings. The front of the body rears up with a clawed grip of paired segmented limbs. The face carries three large faceted red eyes arranged in a triangle with horse-fly iridescence, fine sensory palps and a wet red mouth slit with dark mandibles. It rests over a pale mass of larvae. Cold blue-grey light with red eye glow, wet specular highlights, shallow depth of field.",
+    "features_to_keep": [
+      "Black or dark blue-grey caterpillar body",
+      "Three red eyes on the face",
+      "Segmented clawed limbs",
+      "Face full of sensory organs",
+      "Menacing predatory posture"
+    ],
+    "sources": [
+      "http://www.star-control.com/hosted/scwc/species/kohrah.htm",
+      "http://www.star-control.com/hosted/scwc/species/urquan.htm",
+      "https://en.wikipedia.org/wiki/Star_Control",
+      "https://wiki.starcontrol.com/index.php/Erol_Otus",
+      "https://pistolshrimpgames.com/wp-content/uploads/2022/11/Erol_Otus_18-NOV-2017_Interview_Transcript.txt",
+      "https://www.nps.gov/havo/learn/nature/insects-and-arachnids.htm",
+      "https://en.wikipedia.org/wiki/Manduca_sexta",
+      "https://en.wikipedia.org/wiki/Nymphalis_antiopa",
+      "https://en.wikipedia.org/wiki/Horse-fly"
+    ]
+  },
+  "melnorme": {
+    "name": "Melnorme",
+    "lore_appearance": "The manual calls the Melnorme interstellar information traders with one eye, no depth perception and light sensitivity far beyond human vision, which leads them to care greatly about colour [SC2 manual text, Melnorme page (SCWC)]. The comm screen shows a puffy, lobed, saturated orange body with one large round blue eye and a flat grimacing mouth with small square teeth, in front of a red field.",
+    "designer_inspiration": "Documented: the Melnorme name comes from the jazz singer Mel Torme, confirmed in the 1998 chat by the designers' handle Fwiffo ('Give Manta a prize! He's absolutely correct!') [1998 IRC chat with Paul Reiche and Fred Ford (Ultronomicon, Wayback copy)]. Not documented: who painted the Melnorme screen and which animal it was drawn from.",
+    "earth_analogs": [
+      {
+        "creature": "Sea peach (Halocynthia aurantium)",
+        "borrow": "Bright orange lumpy tunicate skin with a firm leathery texture. Use for the lobed orange body.",
+        "reference": "https://en.wikipedia.org/wiki/Halocynthia_aurantium"
+      },
+      {
+        "creature": "Giant Pacific octopus (Enteroctopus dofleini)",
+        "borrow": "Large glossy eye with a dark pupil and a ring of skin around it. Use for the eye and the wet highlights.",
+        "reference": "https://en.wikipedia.org/wiki/Giant_Pacific_octopus"
+      },
+      {
+        "creature": "Triggerfish (Balistidae)",
+        "borrow": "Small blunt square teeth in a tight horizontal mouth. Use for the grimacing mouth line and teeth.",
+        "reference": "https://en.wikipedia.org/wiki/Triggerfish"
+      },
+      {
+        "creature": "Orange sea cucumber (Holothuroidea)",
+        "borrow": "Matte orange skin with small tubercles. Use for the surface bumps.",
+        "reference": "https://en.wikipedia.org/wiki/Sea_cucumber"
+      }
+    ],
+    "material_brief": "Photoreal cyclopean alien trader, a plump rounded body of soft lobes in saturated orange with small tubercles like a sea peach, damp matte skin with warm highlights. A single large round eye sits in the upper middle with a glossy blue iris, black pupil and a small star-shaped highlight, ringed by a thick fold of skin like an octopus eye. Below it a wide flat horizontal mouth shows a row of small blunt square teeth like a triggerfish. Behind the creature is a deep red wall lit with warm light, soft studio rim light.",
+    "features_to_keep": [
+      "One large blue eye",
+      "Saturated orange puffy body",
+      "Flat grimacing mouth with small square teeth",
+      "Red backdrop"
+    ],
+    "sources": [
+      "http://www.star-control.com/hosted/scwc/species/melnorme.htm",
+      "https://web.archive.org/web/2023/https://wiki.uqm.stack.nl/IRC_chat_Oct_1998_QA_trim",
+      "https://en.wikipedia.org/wiki/Halocynthia_aurantium",
+      "https://en.wikipedia.org/wiki/Giant_Pacific_octopus",
+      "https://en.wikipedia.org/wiki/Triggerfish",
+      "https://en.wikipedia.org/wiki/Sea_cucumber"
+    ]
+  },
+  "mycon": {
+    "name": "Mycon",
+    "lore_appearance": "The manual calls the Mycon an ambulatory fungus, neither plant nor animal, that reproduces by budding and exchanging spores and is comfortable in molten rock and poisonous vapours [SC2 manual text, Mycon page (SCWC)]. The comm screen shows a translucent violet-blue ribbed shell shaped like a bell or clam, pale vapour rising from the top, short pale tendrils underneath, against lava glow.",
+    "designer_inspiration": "Documented: in the 1998 chat the designers' handle Fwiffo said the Mycon were biological tools of the Precursors, programmed for terraforming, whose programs drifted into the worship of Juffo-Wup after the Precursors vanished [1998 IRC chat with Paul Reiche and Fred Ford (Ultronomicon, Wayback copy)]. According to Wikipedia, to justify the Mycon's organic structures and plasma weapon the designers decided the Mycon lived beneath the planet's crust and were artificially created [Wikipedia, Star Control II]. The name comes from the Greek prefix myco-, meaning fungus (fan wiki) [Star Control wiki, Influences and references (fan wiki)]. Not documented: which artist painted the screen and which fungus or animal served as a model.",
+    "earth_analogs": [
+      {
+        "creature": "Pixie's parasol (Mycena interrupta)",
+        "borrow": "Sky-blue translucent ribbed bell cap on a slender stem. Use for the ribbed translucent shell.",
+        "reference": "https://en.wikipedia.org/wiki/Mycena_interrupta"
+      },
+      {
+        "creature": "Amethyst deceiver (Laccaria amethystina)",
+        "borrow": "Deep violet cap and gills that fade in colour as they dry. Use for the violet gradient and the gill ribs.",
+        "reference": "https://en.wikipedia.org/wiki/Laccaria_amethystina"
+      },
+      {
+        "creature": "Moon jelly (Aurelia aurita)",
+        "borrow": "Glassy translucent bell with radial canals and a fringe of short cilia. Use for translucency and the underside fringe.",
+        "reference": "https://en.wikipedia.org/wiki/Aurelia_aurita"
+      },
+      {
+        "creature": "Puffball (Lycoperdon)",
+        "borrow": "Releases a puff of spores when struck. Use for the vapour and spore cloud.",
+        "reference": "https://en.wikipedia.org/wiki/Lycoperdon"
+      }
+    ],
+    "material_brief": "Photoreal fungal creature shaped like a large ribbed bell, translucent violet-blue flesh with radiating gill ridges visible through the surface like an amethyst deceiver, glossy and slightly wet like a moon jelly, with a pale blue-white glow inside. A soft cloud of luminous spores and vapour rises from the crown. A fringe of short pale cilia and tendrils spreads along the base where it rests on dark volcanic rock. Glowing orange lava rivers and heat haze in the background, red and orange rim light, volumetric steam.",
+    "features_to_keep": [
+      "Translucent violet-blue ribbed shell",
+      "Vapour or spore cloud rising from the top",
+      "Short pale tendrils below",
+      "Lava environment"
+    ],
+    "sources": [
+      "http://www.star-control.com/hosted/scwc/species/mycon.htm",
+      "https://web.archive.org/web/2023/https://wiki.uqm.stack.nl/IRC_chat_Oct_1998_QA_trim",
+      "https://en.wikipedia.org/wiki/Star_Control_II",
+      "https://wiki.starcontrol.com/index.php/Influences_and_references",
+      "https://en.wikipedia.org/wiki/Mycena_interrupta",
+      "https://en.wikipedia.org/wiki/Laccaria_amethystina",
+      "https://en.wikipedia.org/wiki/Aurelia_aurita",
+      "https://en.wikipedia.org/wiki/Lycoperdon"
+    ]
+  },
+  "orz": {
+    "name": "Orz",
+    "lore_appearance": "The manual says the Orz displaced the Androsynth, seem to be gill breathers extracting dissolved gases from a strong ethanol solution, and come from another dimension [SC2 manual text, Orz page (SCWC)]. The comm screen shows round lime-yellow bodies with two bulging eyes on short stalks, an orange beak above a pink lip frill, vertical red gill slits on the chest and curling tentacle arms, seated on brown cups with an orange shell panel behind.",
+    "designer_inspiration": "Documented: the Orz language grew from a sheet of scrawled phrases such as 'We are happy campers' and 'Jumping Peppers' that Erol Otus wrote, with Greg Johnson writing most of the dialogue; Otus links 'happy campers' to remarks by a vice president whose speech was hard to follow [Erol Otus interview with Paul Reiche (2017 transcript)] [Star Control wiki, Erol Otus (fan wiki)]. In the 1998 chat Fwiffo described the Orz as the visible fingers of an entity projecting into our dimension [1998 IRC chat with Paul Reiche and Fred Ford (Ultronomicon, Wayback copy)]. Not documented: any animal that inspired the body or the artist of the screen. Fan opinion, unconfirmed: a fan page ties the Orz to Lovecraft's Great Old Ones [SCWC SC Inspiration page (fan opinion)].",
+    "earth_analogs": [
+      {
+        "creature": "Mudskipper (Periophthalmus)",
+        "borrow": "Amphibious fish with periscope eyes on top of the head and moist gill chambers. Use for the eye placement and the wet gill skin.",
+        "reference": "https://en.wikipedia.org/wiki/Mudskipper"
+      },
+      {
+        "creature": "Red-eyed tree frog (Agalychnis callidryas)",
+        "borrow": "Glossy bright green skin and big bulging eyes. Use for the green skin and the eye shape.",
+        "reference": "https://en.wikipedia.org/wiki/Agalychnis_callidryas"
+      },
+      {
+        "creature": "Chameleon (Chamaeleonidae)",
+        "borrow": "Eyes in turrets that swivel independently. Use for the eye stalks.",
+        "reference": "https://en.wikipedia.org/wiki/Chameleon"
+      },
+      {
+        "creature": "Atlantic puffin (Fratercula arctica)",
+        "borrow": "Orange keratin beak plates with a glossy sheen. Use for the orange beak.",
+        "reference": "https://en.wikipedia.org/wiki/Atlantic_puffin"
+      },
+      {
+        "creature": "Stalk-eyed fly (Diopsidae)",
+        "borrow": "Eyes carried on thin stalks. Use for the proportions of the eye stalks.",
+        "reference": "https://en.wikipedia.org/wiki/Diopsidae"
+      }
+    ],
+    "material_brief": "Photoreal amphibious alien with a plump round body of glossy lime-yellow skin like a tree frog, damp and smooth with subtle green shading. Two large bulging eyes with round dark pupils and a yellow-gold iris sit on short fleshy stalks like a chameleon turret. Below the eyes a short orange keratin beak like a puffin's sits above a wet pink lip frill. Vertical red gill slits line the chest, and slender curved tentacle arms with pointed tips arc from both sides. The creature rests in a brown cup-like seat with an orange shell panel marked with red veins and dots behind it, against a deep blue cellular pattern that glows softly.",
+    "features_to_keep": [
+      "Lime-yellow rounded body",
+      "Two bulging eyes on stalks",
+      "Orange beak with pink lip frill",
+      "Red gill slits on the chest",
+      "Curling tentacle arms"
+    ],
+    "sources": [
+      "http://www.star-control.com/hosted/scwc/species/orz.htm",
+      "https://pistolshrimpgames.com/wp-content/uploads/2022/11/Erol_Otus_18-NOV-2017_Interview_Transcript.txt",
+      "https://wiki.starcontrol.com/index.php/Erol_Otus",
+      "https://web.archive.org/web/2023/https://wiki.uqm.stack.nl/IRC_chat_Oct_1998_QA_trim",
+      "http://www.star-control.com/hosted/scwc/sc_inspiration.shtml",
+      "https://en.wikipedia.org/wiki/Mudskipper",
+      "https://en.wikipedia.org/wiki/Agalychnis_callidryas",
+      "https://en.wikipedia.org/wiki/Chameleon",
+      "https://en.wikipedia.org/wiki/Atlantic_puffin",
+      "https://en.wikipedia.org/wiki/Diopsidae"
+    ]
+  },
+  "pkunk": {
+    "name": "Pkunk",
+    "lore_appearance": "The manual calls the Pkunk a mystical avian species that split from the warlike Yehat to found a peaceful enclave, and the Star Control 3 text on the same page adds that their name means 'peace' in their language [SC2 manual text, Pkunk page (SCWC)]. The comm screen shows a close head profile with swirling brown feathers, a pale blue-white eye with a tiny pupil, a coral-red beak far longer than the head and a small bead collar, against a blue field.",
+    "designer_inspiration": "Documented: according to Wikipedia, Fred Ford inspired the Pkunk's insult ability [Wikipedia, Star Control II]. Greg Johnson wrote most of the Pkunk dialogue and voiced the Pkunk in the 3DO version [1998 IRC chat with Paul Reiche and Fred Ford (Ultronomicon, Wayback copy)] [Star Control II 3DO credits]. Fan opinion, unconfirmed: a fan wiki reads the Captain's 'fruit loops' dialogue joke as a reference to the Froot Loops toucan mascot [Star Control wiki, Influences and references (fan wiki)]. Not documented: which artist painted the Pkunk screen.",
+    "earth_analogs": [
+      {
+        "creature": "Keel-billed toucan (Ramphastos sulfuratus)",
+        "borrow": "Huge lightweight bill with a colour gradient and a thin hard lacquered keratin surface. Use for the beak shape and colour.",
+        "reference": "https://en.wikipedia.org/wiki/Keel-billed_toucan"
+      },
+      {
+        "creature": "Tawny frogmouth (Podargus strigoides)",
+        "borrow": "Mottled brown, tan and grey feathers with a soft wood-bark pattern and a broad head. Use for the feather texture.",
+        "reference": "https://en.wikipedia.org/wiki/Tawny_frogmouth"
+      },
+      {
+        "creature": "Shoebill (Balaeniceps rex)",
+        "borrow": "Enormous bill and a pale yellow-white eye with a stern stare. Use for the stern pale eye.",
+        "reference": "https://en.wikipedia.org/wiki/Shoebill"
+      }
+    ],
+    "material_brief": "Photoreal giant bird-headed alien shown in close profile, covered in layered brown, tan and amber feathers with a swirling soft barred pattern like a tawny frogmouth. The coral-red beak is far longer than the skull, smooth and lacquered like a toucan's with a gradient from salmon to deep red and a fine hard keratin edge. A single pale blue-white eye with a tiny black pupil is set in a ring of bare skin. A small collar of pink beads hangs at the base of the neck. Clean blue background, soft side light, crisp feather barbs and a glossy beak highlight.",
+    "features_to_keep": [
+      "Beak longer than the head, salmon-red",
+      "Swirling brown feathers",
+      "Pale blue-white eye",
+      "Profile view",
+      "Beaded collar"
+    ],
+    "sources": [
+      "http://www.star-control.com/hosted/scwc/species/pkunk.htm",
+      "https://en.wikipedia.org/wiki/Star_Control_II",
+      "https://web.archive.org/web/2023/https://wiki.uqm.stack.nl/IRC_chat_Oct_1998_QA_trim",
+      "https://wiki.starcontrol.com/index.php/Star_Control_II_3DO_Credits",
+      "https://wiki.starcontrol.com/index.php/Influences_and_references",
+      "https://en.wikipedia.org/wiki/Keel-billed_toucan",
+      "https://en.wikipedia.org/wiki/Tawny_frogmouth",
+      "https://en.wikipedia.org/wiki/Shoebill"
+    ]
+  },
+  "probe": {
+    "name": "Slylandro Probe",
+    "lore_appearance": "The manual calls the Slylandro Probe (catalog item 2418-B) a robotic probe sold by the Melnorme which tumbles through space, devours asteroids, zaps targets with lightning, and like a shark must keep moving to scoop hydrogen [SC2 manual text, Slylandro page (SCWC)]. The comm screen shows three faceted red octagonal gems on short bundles of pale blue translucent crystal columns against flat deep blue.",
+    "designer_inspiration": "Not documented: no designer or artist statement about the probe's look appears in the sources found. The manual supplies the shark comparison for its behaviour [SC2 manual text, Slylandro page (SCWC)]. The Earth analogs below are our own design choice and are labelled as such.",
+    "earth_analogs": [
+      {
+        "creature": "Red spinel and pyrope garnet (mineral), step cut",
+        "borrow": "Deep transparent red with internal glow, sharp polished facets and a step-cut (emerald-cut) octagon outline. Own design choice for the main bodies.",
+        "reference": "https://en.wikipedia.org/wiki/Spinel"
+      },
+      {
+        "creature": "Aquamarine or celestine crystal columns (mineral)",
+        "borrow": "Pale blue translucent hexagonal columns with striations. Own design choice for the legs.",
+        "reference": "https://en.wikipedia.org/wiki/Aquamarine_(gem)"
+      },
+      {
+        "creature": "Great white shark (Carcharodon carcharias)",
+        "borrow": "Obligate swimmer that must keep moving. Own design choice for the sense of restless motion in pose and framing; the manual makes this comparison.",
+        "reference": "https://en.wikipedia.org/wiki/Great_white_shark"
+      }
+    ],
+    "material_brief": "Photoreal alien machine made of three octagonal step-cut gem bodies of deep transparent red like pigeon-blood spinel, with crisp polished facets, internal glow and pink-white refractions, one large central gem flanked by two smaller ones. Each gem stands on a short bundle of pale blue translucent crystal columns with fine striations like raw aquamarine, resting at slight angles. Flat saturated blue backdrop, studio jewelry lighting with sharp specular reflections and subtle caustics, faint blue electric arcs between the crystals.",
+    "features_to_keep": [
+      "Red octagonal faceted bodies",
+      "Pale blue crystal columns",
+      "Three-body arrangement of one large and two small",
+      "Machine nature, no face"
+    ],
+    "sources": [
+      "http://www.star-control.com/hosted/scwc/species/slylandr.htm",
+      "https://en.wikipedia.org/wiki/Spinel",
+      "https://en.wikipedia.org/wiki/Aquamarine_(gem)",
+      "https://en.wikipedia.org/wiki/Great_white_shark"
+    ]
+  },
+  "safeones": {
+    "name": "The Safe Ones (Spathi High Council)",
+    "lore_appearance": "The Safe Ones are the Spathi High Council: in their own words, 'We are The Safe Ones -- the Spathi High Council' [SCWC Safe Ones dialogue file]. The comm screen shows three green cone-bodied Spathi, each with one large eye in a pale ring, red jointed arms ending in pincers, flat white disc hats or a red pointed cap and bead necklaces, around a white round table lit by yellow lamps in a blue vaulted ice-like chamber.",
+    "designer_inspiration": "Documented: In the 1998 chat the handle Fwiffo said Paul Reiche's favourite race is the Spathi and that he says the Spathi prayer every morning [1998 IRC chat with Paul Reiche and Fred Ford (Ultronomicon, Wayback copy)]. Wikipedia reports that the Spathi were inspired by a running joke about Reiche's desire for self-preservation [Wikipedia, Star Control II] and that their cowardly personality came from their backward-shooting missiles [Wikipedia, Star Control]. George Barr says the Spathi concept had already been established by another artist before he painted, and that he was shown it for consistency [George Barr letter interview (2001)]. The manual calls them clam-like molluscs [SC2 manual text, Spathi page (SCWC)]. Not documented: the artist who painted this council screen.",
+    "earth_analogs": [
+      {
+        "creature": "Queen conch (Aliger gigas)",
+        "borrow": "A snail that carries large ringed eyes on stalks that peek out from a notch in the shell. Use for the single stalked eye with its pale ring.",
+        "reference": "https://en.wikipedia.org/wiki/Aliger_gigas"
+      },
+      {
+        "creature": "Sally Lightfoot crab (Grapsus grapsus)",
+        "borrow": "Orange-red glossy jointed legs with small claws. Use for the red jointed pincer arms.",
+        "reference": "https://en.wikipedia.org/wiki/Sally_Lightfoot_crab"
+      },
+      {
+        "creature": "Green abalone (Haliotis fulgens)",
+        "borrow": "Iridescent shell and a single muscular foot, which Fwiffo said the Spathi foot resembles. Use for the green pearly shell sheen.",
+        "reference": "https://en.wikipedia.org/wiki/Abalone"
+      },
+      {
+        "creature": "Sea hare (Aplysia)",
+        "borrow": "Soft body that releases ink and fluid when alarmed. Use for the glossy soft skin and the ooze.",
+        "reference": "https://en.wikipedia.org/wiki/Sea_hare"
+      }
+    ],
+    "material_brief": "Photoreal trio of cowardly molluscan aliens in council, each with a tall conical glossy green shell body, mottled and slightly iridescent like a green abalone, and a thick stalk neck topped by one huge eye. Each eye has a pale white-grey ring, a black pupil and a bright red iris with green highlights. Thin red-orange glossy jointed arms like a Sally Lightfoot crab's end in small pincers. They wear a wide white disc hat or a tall red pointed cap and orange bead necklaces. Round pale table with white notebooks, a red glass lamp with a glowing yellow bulb, in a blue vaulted ice-cave chamber with cool light and warm lamp glow.",
+    "features_to_keep": [
+      "Single huge eye per Spathi with a pale ring and red iris",
+      "Green conical shell body",
+      "Red jointed pincer arms",
+      "Three council members around a table",
+      "Blue vaulted chamber with yellow lamps"
+    ],
+    "sources": [
+      "https://www.star-control.com/hosted/scwc/quotes/safeones.txt",
+      "https://web.archive.org/web/2023/https://wiki.uqm.stack.nl/IRC_chat_Oct_1998_QA_trim",
+      "https://en.wikipedia.org/wiki/Star_Control_II",
+      "https://en.wikipedia.org/wiki/Star_Control",
+      "https://web.archive.org/web/20060313095138/starcontrol.classicgaming.gamespy.com/history/george_barr.shtml",
+      "http://www.star-control.com/hosted/scwc/species/spathi.htm",
+      "https://en.wikipedia.org/wiki/Aliger_gigas",
+      "https://en.wikipedia.org/wiki/Sally_Lightfoot_crab",
+      "https://en.wikipedia.org/wiki/Abalone",
+      "https://en.wikipedia.org/wiki/Sea_hare"
+    ]
+  },
+  "shofixti": {
+    "name": "Shofixti",
+    "lore_appearance": "The manual describes a Shofixti as a large marsupial carnivore, 'sort of a killer shrew', with furious aggression held within a strong ethical code, whom the Yehat found living in mud castles in a feudal society like medieval Japan [SC2 manual text, Shofixti page (SCWC)]. The comm screen shows a tan and grey furred wolf-raccoon face with dark eye patches, a pale muzzle and pointed ears, wearing red and gold armour in an orange cockpit with a hand on each joystick.",
+    "designer_inspiration": "Documented: according to Wikipedia, Reiche and Ford were inspired by character concepts in David Brin's The Uplift War, asked what kind of race the heroic Yehat would uplift, and created the Shofixti as a ferocious super rodent [Wikipedia, Star Control]. The Japanese naming of Shofixti captains is also noted by the fan page [SCWC SC Inspiration page (fan opinion)]. Not documented: who painted the Shofixti screen.",
+    "earth_analogs": [
+      {
+        "creature": "Tasmanian devil (Sarcophilus harrisii)",
+        "borrow": "A real marsupial carnivore with a thick neck, strong jaws and dark coarse fur. Use for jaw and skull structure.",
+        "reference": "https://en.wikipedia.org/wiki/Tasmanian_devil"
+      },
+      {
+        "creature": "Japanese raccoon dog (Nyctereutes procyonoides viverrinus)",
+        "borrow": "Dark eye mask, pale cheeks and dense two-tone fur, fitting the Japanese theme. Use for the face mask and fur layering.",
+        "reference": "https://en.wikipedia.org/wiki/Raccoon_dog"
+      },
+      {
+        "creature": "Eastern quoll (Dasyurus viverrinus)",
+        "borrow": "Small marsupial carnivore with pointed ears and a pink nose. Use for scale and ear shape.",
+        "reference": "https://en.wikipedia.org/wiki/Eastern_quoll"
+      },
+      {
+        "creature": "Common raccoon (Procyon lotor)",
+        "borrow": "Black mask and ringed fur. Use for the mask and eye shine.",
+        "reference": "https://en.wikipedia.org/wiki/Raccoon"
+      }
+    ],
+    "material_brief": "Photoreal small fierce marsupial warrior alien with a wolf-raccoon face, dense two-tone fur in tan and warm grey with a darker mask around amber eyes and a pale cream muzzle, pointed upright ears with thin inner fur, a dark wet nose and a snarling mouth with small sharp teeth like a Tasmanian devil. The fur is coarse and individual guard hairs catch the light. He wears red lacquered samurai-style armour with gold trim and a glowing red-gold chest emblem, seated at a spacecraft cockpit with a hand on each joystick. Warm orange cockpit light with green and red console glows, tiny starfield through the canopy.",
+    "features_to_keep": [
+      "Tan and grey fur with a dark eye mask",
+      "Pointed ears and pale muzzle",
+      "Fierce expression",
+      "Red and gold samurai-style armour",
+      "Hands on cockpit joysticks"
+    ],
+    "sources": [
+      "http://www.star-control.com/hosted/scwc/species/shofixti.htm",
+      "https://en.wikipedia.org/wiki/Star_Control",
+      "http://www.star-control.com/hosted/scwc/sc_inspiration.shtml",
+      "https://en.wikipedia.org/wiki/Tasmanian_devil",
+      "https://en.wikipedia.org/wiki/Raccoon_dog",
+      "https://en.wikipedia.org/wiki/Eastern_quoll",
+      "https://en.wikipedia.org/wiki/Raccoon"
+    ]
+  },
+  "slylandro": {
+    "name": "Slylandro",
+    "lore_appearance": "The manual describes the Slylandro as an ancient race of gasbag people living in the upper atmosphere of a gas giant, too insubstantial to build starships [SC2 manual text, Slylandro page (SCWC)]. The comm screen shows three delicate white glowing wisp-like figures drifting in swirling orange and red gas bands.",
+    "designer_inspiration": "Not documented: no designer or artist statement about the Slylandro look appears in the sources found. Fan opinion, unconfirmed: a fan page notes that Gregory Benford and Gordon Eklund's If Stars Are Gods describes giant silvery gasbags in gas giant clouds [SCWC SC Inspiration page (fan opinion)]. The Earth analogs below are our own design choice.",
+    "earth_analogs": [
+      {
+        "creature": "Siphonophores (Siphonophorae)",
+        "borrow": "Long transparent colonial animals with glowing lines and clustered bell-shaped parts. Own design choice for the delicate chain-like structure.",
+        "reference": "https://en.wikipedia.org/wiki/Siphonophorae"
+      },
+      {
+        "creature": "Comb jellies (Ctenophora)",
+        "borrow": "Transparent bodies with rows of beating cilia that scatter rainbow light. Own design choice for glowing edges and translucence.",
+        "reference": "https://en.wikipedia.org/wiki/Ctenophora"
+      },
+      {
+        "creature": "Jupiter's cloud bands (planetary reference)",
+        "borrow": "Orange, cream and rust bands with turbulent swirls. Own design choice for the background atmosphere.",
+        "reference": "https://en.wikipedia.org/wiki/Jupiter"
+      }
+    ],
+    "material_brief": "Photoreal ethereal gas-giant lifeforms, large translucent bodies like inflated glassy bags with fine glowing white filaments and tracery inside, edges lit with soft white-blue bioluminescence like comb jellies and siphonophores. Three of them drift apart in a swirling atmosphere of orange, rust and cream cloud bands with turbulent eddies. Soft volumetric light, depth haze, delicate rainbow scatter at the edges, entirely gaseous anatomy.",
+    "features_to_keep": [
+      "Soft glowing white translucent forms",
+      "Three drifting figures",
+      "Swirling orange and red gas atmosphere",
+      "Gasbag, non-solid anatomy"
+    ],
+    "sources": [
+      "http://www.star-control.com/hosted/scwc/species/slylandr.htm",
+      "http://www.star-control.com/hosted/scwc/sc_inspiration.shtml",
+      "https://en.wikipedia.org/wiki/Siphonophorae",
+      "https://en.wikipedia.org/wiki/Ctenophora",
+      "https://en.wikipedia.org/wiki/Jupiter"
+    ]
+  },
+  "spathi": {
+    "name": "Spathi",
+    "lore_appearance": "The manual calls the Spathi cowards with slight soft bodies whose vital organs sit under a hard shell, with large humanoid eyes on stiff stalks, and they ooze unpleasant fluid when alarmed [SC2 manual text, Spathi page (SCWC)]. In the comm screen a Spathi captain's thick green stalk body, hooded by a green shell, shows one big eye with a grey-white ring, black outline and red iris, among pink mechanical arms and glowing orbs in a blue vortex cockpit.",
+    "designer_inspiration": "Documented: Wikipedia reports that the Spathi were inspired by a running joke about Reiche's desire for self-preservation [Wikipedia, Star Control II] and that their cowardly personality came from their backward-shooting missiles [Wikipedia, Star Control]. In the 1998 chat the handle Fwiffo said Reiche's favourite race is the Spathi, that Spathi have a foot like an abalone, and that the shells may be a fashion adopted out of fear [1998 IRC chat with Paul Reiche and Fred Ford (Ultronomicon, Wayback copy)]. George Barr says the Spathi art was established by another artist before he painted [George Barr letter interview (2001)]. Fan opinion, unconfirmed: a fan page compares the Spathi to Larry Niven's cowardly Pierson's Puppeteers [SCWC SC Inspiration page (fan opinion)].",
+    "earth_analogs": [
+      {
+        "creature": "Queen conch (Aliger gigas)",
+        "borrow": "Large ringed eyes on stalks. Use for the one-eye stalk.",
+        "reference": "https://en.wikipedia.org/wiki/Aliger_gigas"
+      },
+      {
+        "creature": "Green abalone (Haliotis fulgens)",
+        "borrow": "Single muscular foot, iridescent green shell. Fwiffo says the foot resembles an abalone's.",
+        "reference": "https://en.wikipedia.org/wiki/Abalone"
+      },
+      {
+        "creature": "Sea hare (Aplysia)",
+        "borrow": "Soft body that releases fluid when alarmed. Use for the glossy ooze.",
+        "reference": "https://en.wikipedia.org/wiki/Sea_hare"
+      },
+      {
+        "creature": "Hermit crab (Paguroidea)",
+        "borrow": "Soft body inside a borrowed shell, retreating when threatened. Use for the fearful posture.",
+        "reference": "https://en.wikipedia.org/wiki/Hermit_crab"
+      }
+    ],
+    "material_brief": "Photoreal timid molluscan alien, a thick glossy green stalk-like body with a hood-shaped green shell over the head, slightly iridescent like a green abalone, damp skin with beaded moisture. One huge eye sits at the front, a grey-white ring around a black outline and a bright red iris with dark centre and green highlights, large wet cornea. Thin reflective magenta mechanical arms reach into view from a cockpit wall lined with glowing green and orange orbs against a deep blue swirling vortex. Cool blue ambient light with warm orb glow, shiny specular highlights.",
+    "features_to_keep": [
+      "One large eye with a red iris and pale ring",
+      "Green glossy shell and thick stalk body",
+      "Cowardly, shrinking posture",
+      "Damp skin that oozes when alarmed"
+    ],
+    "sources": [
+      "http://www.star-control.com/hosted/scwc/species/spathi.htm",
+      "https://en.wikipedia.org/wiki/Star_Control_II",
+      "https://en.wikipedia.org/wiki/Star_Control",
+      "https://web.archive.org/web/2023/https://wiki.uqm.stack.nl/IRC_chat_Oct_1998_QA_trim",
+      "https://web.archive.org/web/20060313095138/starcontrol.classicgaming.gamespy.com/history/george_barr.shtml",
+      "http://www.star-control.com/hosted/scwc/sc_inspiration.shtml",
+      "https://en.wikipedia.org/wiki/Aliger_gigas",
+      "https://en.wikipedia.org/wiki/Abalone",
+      "https://en.wikipedia.org/wiki/Sea_hare",
+      "https://en.wikipedia.org/wiki/Hermit_crab"
+    ]
+  },
+  "supox": {
+    "name": "Supox",
+    "lore_appearance": "The manual calls the Supox kind, sentient plant creatures that evolved from semi-mobile symbionts and now live in partnership with the Utwig [SC2 manual text, Supox page (SCWC)]. The comm screen shows a slender pale grey-green stalk-bodied figure with a snake-like head and two teal eyes, branching side arms and flower-like hands, against a pink petal-patterned background.",
+    "designer_inspiration": "Documented: George Barr says that, as he recalls, he painted the Supox, 'a flower-like alien' [George Barr letter interview (2001)]. Robert Leyland wrote the Supox dialogue [1998 IRC chat with Paul Reiche and Fred Ford (Ultronomicon, Wayback copy)]. Lauren Forcella voiced the Supox in the 3DO version [Star Control II 3DO credits]. Not documented: which plant or animal Barr or the designers used as a model.",
+    "earth_analogs": [
+      {
+        "creature": "Cobra lily (Darlingtonia californica)",
+        "borrow": "A carnivorous plant with a hooded, snake-head shape and green-pink veined tissue. Use for the snake-like head and the pale veined green.",
+        "reference": "https://en.wikipedia.org/wiki/Darlingtonia_californica"
+      },
+      {
+        "creature": "Orchid mantis (Hymenopus coronatus)",
+        "borrow": "An animal that mimics a flower with petal-shaped legs. Use for the petal-like arm shapes.",
+        "reference": "https://en.wikipedia.org/wiki/Orchid_mantis"
+      },
+      {
+        "creature": "Eastern emerald elysia (Elysia chlorotica)",
+        "borrow": "A sea slug that keeps algae chloroplasts in its tissue and lives on sunlight, a real plant-animal partnership. Use for the pale green translucent skin and the symbiosis idea.",
+        "reference": "https://en.wikipedia.org/wiki/Elysia_chlorotica"
+      },
+      {
+        "creature": "Sensitive plant (Mimosa pudica)",
+        "borrow": "Leaves that fold on touch. Use for the delicate leaf-like fingers.",
+        "reference": "https://en.wikipedia.org/wiki/Mimosa_pudica"
+      }
+    ],
+    "material_brief": "Photoreal gentle plant-animal alien with a slender upright body of pale grey-green stalk-like tissue with fine longitudinal veins and a waxy bloom. A small snake-shaped head with a smooth hood like a cobra lily rises from the top, with two glossy teal eyes set on the sides. Thin branching side arms end in delicate petal-like hands, a few small flowers bud at the joints. The figure stands in front of a soft pink, layered petal-like wall with fine veins, low warm light, gentle subsurface scattering in the translucent tissue, macro-photo depth of field.",
+    "features_to_keep": [
+      "Plant-like slender stalk body",
+      "Snake-like head with two teal eyes",
+      "Flower-like hands",
+      "Soft pastel pink petal environment"
+    ],
+    "sources": [
+      "http://www.star-control.com/hosted/scwc/species/supox.htm",
+      "https://web.archive.org/web/20060313095138/starcontrol.classicgaming.gamespy.com/history/george_barr.shtml",
+      "https://web.archive.org/web/2023/https://wiki.uqm.stack.nl/IRC_chat_Oct_1998_QA_trim",
+      "https://wiki.starcontrol.com/index.php/Star_Control_II_3DO_Credits",
+      "https://en.wikipedia.org/wiki/Darlingtonia_californica",
+      "https://en.wikipedia.org/wiki/Orchid_mantis",
+      "https://en.wikipedia.org/wiki/Elysia_chlorotica",
+      "https://en.wikipedia.org/wiki/Mimosa_pudica"
+    ]
+  },
+  "syreen": {
+    "name": "Syreen (Commander Talana)",
+    "lore_appearance": "The manual calls the Syreen humanoid females whose home world was destroyed in 2035 and who now live on garden-like starbases, using beauty and psionic hypnosis to gather crew [SC2 manual text, Syreen page (SCWC)]. The comm screen shows a blue-skinned woman with dark hair, gold jewelry and a gold-trimmed costume, reclining on a console in an orange-gold room under a glass dome.",
+    "designer_inspiration": "Documented: according to Wikipedia, Reiche and Ford wanted more humanoid characters and created the Syreen as a powerful and attractive humanoid female race [Wikipedia, Star Control]. Fwiffo confirmed that the name comes from the Sirens of Greek myth [1998 IRC chat with Paul Reiche and Fred Ford (Ultronomicon, Wayback copy)]. George Barr painted the Siren pilot as his test piece. He and Reiche discussed her skin colour and hair, and chose a bright, hard-edged, almost thirties-pulp look, with the costume and setting mostly his concepts [George Barr letter interview (2001)]. In the Ars Technica video a designer says they sought Barr out to help define a pulp look that hearkens back to 1930s and 1940s science fiction illustration [Ars Technica video transcript about the SC2 contributors].",
+    "earth_analogs": [
+      {
+        "creature": "Human (Homo sapiens), adult woman",
+        "borrow": "Anatomy, facial structure and hair. Use studio portraits for believable human skin and bare-shoulder lighting.",
+        "reference": "https://en.wikipedia.org/wiki/Human"
+      },
+      {
+        "creature": "Mandrill (Mandrillus sphinx)",
+        "borrow": "The blue facial skin of the mandrill comes from structural colour in the collagen of the skin. Use for a believable cool blue skin tone with a satin sheen.",
+        "reference": "https://en.wikipedia.org/wiki/Mandrill"
+      },
+      {
+        "creature": "Blue morpho butterfly (Morpho)",
+        "borrow": "Blue structural colour with changing sheen at angles. Use for a soft metallic blue shimmer on the shadows.",
+        "reference": "https://en.wikipedia.org/wiki/Morpho"
+      }
+    ],
+    "material_brief": "Photoreal portrait of a beautiful humanoid woman with soft blue skin, a satin blue like the structural colour of a mandrill's face with a faint violet shimmer in the shadows, realistic pores and fine peach-fuzz hairs, dark glossy hair swept back, sharp cheekbones and dark lined eyes with warm amber irises. She wears a gold-trimmed halter costume with gold armlets, rings and jewelled belt, reclining on one elbow beside a lit console under a glass observation dome, in a warm orange and gold room with a ringed planet visible overhead. 1930s pulp-poster composition with crisp hard-edged lighting and warm gold bounce.",
+    "features_to_keep": [
+      "Blue skin",
+      "Dark hair and gold jewelry",
+      "Reclining pose on a console",
+      "Pulp-style hard-edged look documented by Barr",
+      "Glass dome with planet behind"
+    ],
+    "sources": [
+      "http://www.star-control.com/hosted/scwc/species/syreen.htm",
+      "https://en.wikipedia.org/wiki/Star_Control",
+      "https://web.archive.org/web/2023/https://wiki.uqm.stack.nl/IRC_chat_Oct_1998_QA_trim",
+      "https://web.archive.org/web/20060313095138/starcontrol.classicgaming.gamespy.com/history/george_barr.shtml",
+      "https://cdn.arstechnica.net/wp-content/uploads/2018/10/1e42a2c2-df36-44c3-8c94-b8c7994f7954mezzanine.txt",
+      "https://en.wikipedia.org/wiki/Human",
+      "https://en.wikipedia.org/wiki/Mandrill",
+      "https://en.wikipedia.org/wiki/Morpho"
+    ]
+  },
+  "thraddash": {
+    "name": "Thraddash",
+    "lore_appearance": "The manual calls the Thraddash arrogant, stubborn, thick-skinned and respectful only of force, with a history of nineteen planetwide cultures, each rising by beating the last [SC2 manual text, Thraddash page (SCWC)]. The comm screen shows a bulky grey-green wrinkled creature with a rhino-like head and horns, glowing yellow-green eyes and a trunk-like tentacle hanging from the face, in a blue uniform with a yellow collar inside a cockpit.",
+    "designer_inspiration": "Documented: In the 1998 chat the handle Fwiffo said the Thraddash 'were on the wheel in SCI' and that their origins are 'clouded in mystery' [1998 IRC chat with Paul Reiche and Fred Ford (Ultronomicon, Wayback copy)]. George Barr says the Thraddash Captain art was established by another artist before he painted [George Barr letter interview (2001)]. Leonard Robel wrote some of the Thraddash dialogue [1998 IRC chat with Paul Reiche and Fred Ford (Ultronomicon, Wayback copy)]. Not documented: the animal source for the look.",
+    "earth_analogs": [
+      {
+        "creature": "Indian rhinoceros (Rhinoceros unicornis)",
+        "borrow": "Thick grey skin folded into armour-like plates with rivet-like bumps. Use for the plated hide and horn.",
+        "reference": "https://en.wikipedia.org/wiki/Indian_rhinoceros"
+      },
+      {
+        "creature": "African bush elephant (Loxodonta africana)",
+        "borrow": "Deeply wrinkled grey skin with sparse bristles and a flexible trunk. Use for the wrinkles and the facial tentacle.",
+        "reference": "https://en.wikipedia.org/wiki/African_bush_elephant"
+      },
+      {
+        "creature": "Cape buffalo (Syncerus caffer)",
+        "borrow": "Massive horn bosses and heavy brow. Use for the aggressive brow.",
+        "reference": "https://en.wikipedia.org/wiki/African_buffalo"
+      },
+      {
+        "creature": "Tapetum lucidum eyeshine (mammal eyes)",
+        "borrow": "Eyes that glow yellow-green in low light. Use for the glowing eyes.",
+        "reference": "https://en.wikipedia.org/wiki/Tapetum_lucidum"
+      }
+    ],
+    "material_brief": "Photoreal hulking rhino-like alien captain with thick grey-green skin folded into armour-like plates and deep wrinkles like an elephant, scattered stiff bristles, scars and rivet-like bumps. A heavy brow with two blunt horns, small deep-set eyes glowing yellow-green with eyeshine, and a thick flexible trunk-like tentacle hanging down the face with a tapering tip. He wears a blue uniform with a yellow high collar and shoulder tabs, leaning forward over a dark cockpit console lit by amber and green displays, harsh underlighting, heavy grain and gritty detail.",
+    "features_to_keep": [
+      "Rhino-like head with horns",
+      "Wrinkled grey-green skin",
+      "Trunk-like tentacle on the face",
+      "Glowing yellow-green eyes",
+      "Blue uniform with yellow collar"
+    ],
+    "sources": [
+      "http://www.star-control.com/hosted/scwc/species/thraddas.htm",
+      "https://web.archive.org/web/2023/https://wiki.uqm.stack.nl/IRC_chat_Oct_1998_QA_trim",
+      "https://web.archive.org/web/20060313095138/starcontrol.classicgaming.gamespy.com/history/george_barr.shtml",
+      "https://en.wikipedia.org/wiki/Indian_rhinoceros",
+      "https://en.wikipedia.org/wiki/African_bush_elephant",
+      "https://en.wikipedia.org/wiki/African_buffalo",
+      "https://en.wikipedia.org/wiki/Tapetum_lucidum"
+    ]
+  },
+  "umgah": {
+    "name": "Umgah",
+    "lore_appearance": "The manual calls the Umgah blobbish creatures made of eyes, mouths, tentacles and a strong sense of humour, who prefer warm moist subterranean homes, line their ships with thick wet skin and fear open spaces [SC2 manual text, Umgah page (SCWC)]. The comm screen shows a purple blob with several eyes on stalks, teethy mouths and curling tentacles, inside a moist, fleshy pink and orange organic ship interior.",
+    "designer_inspiration": "Documented: George Barr painted the Umgah and named it his favourite alien; he liked the concept of the living ship and says the suggestive, organ-like controls were his idea, which Fred and Paul let him keep [George Barr letter interview (2001)]. Ars Technica also published his source art [Ars Technica, War Stories article with Barr source art]. In 1998 the handle Fwiffo said that ship art and function sometimes inspired the races [1998 IRC chat with Paul Reiche and Fred Ford (Ultronomicon, Wayback copy)]. Fan opinion, unconfirmed: a fan wiki says the Umgah resemble the Spemin of Starflight [Star Control wiki, Influences and references (fan wiki)].",
+    "earth_analogs": [
+      {
+        "creature": "Great scallop (Pecten maximus)",
+        "borrow": "Dozens of small blue eyes line the mantle edge. Use for the multiple small eyes.",
+        "reference": "https://en.wikipedia.org/wiki/Pecten_maximus"
+      },
+      {
+        "creature": "Nudibranch (Nembrotha or Hypselodoris)",
+        "borrow": "Vivid purple soft bodies with warty tubercles. Use for the purple skin and bumps.",
+        "reference": "https://en.wikipedia.org/wiki/Nudibranch"
+      },
+      {
+        "creature": "Sea anemone (Actiniaria)",
+        "borrow": "Slick tentacles around a toothless mouth. Use for the curling tentacles.",
+        "reference": "https://en.wikipedia.org/wiki/Sea_anemone"
+      },
+      {
+        "creature": "Pitcher plant interior (Nepenthes)",
+        "borrow": "Slick wet inner walls with glands. Use for the wet organic ship interior.",
+        "reference": "https://en.wikipedia.org/wiki/Nepenthes"
+      }
+    ],
+    "material_brief": "Photoreal blobby purple alien prankster, a soft rounded body with wet glossy violet skin and warty tubercles like a nudibranch. Several round eyes of different sizes sit on short stalks and on the body, each with a dark pupil and a pink-orange iris like a scallop's mantle eyes. Two or three crooked mouths with small pointed teeth, and long curling tentacles with sucker tips. It sits in a living ship interior with dripping wet pink and orange flesh walls, fibrous ribs and glowing orange nodules. Warm humid light with sticky highlights.",
+    "features_to_keep": [
+      "Purple blob body",
+      "Multiple eyes",
+      "Teethy mouths",
+      "Tentacles",
+      "Fleshy living-ship interior in pink and orange"
+    ],
+    "sources": [
+      "http://www.star-control.com/hosted/scwc/species/umgah.htm",
+      "https://web.archive.org/web/20060313095138/starcontrol.classicgaming.gamespy.com/history/george_barr.shtml",
+      "https://arstechnica.com/gaming/2018/12/video-how-star-control-ii-was-almost-a-much-more-boring-game/",
+      "https://web.archive.org/web/2023/https://wiki.uqm.stack.nl/IRC_chat_Oct_1998_QA_trim",
+      "https://wiki.starcontrol.com/index.php/Influences_and_references",
+      "https://en.wikipedia.org/wiki/Pecten_maximus",
+      "https://en.wikipedia.org/wiki/Nudibranch",
+      "https://en.wikipedia.org/wiki/Sea_anemone",
+      "https://en.wikipedia.org/wiki/Nepenthes"
+    ]
+  },
+  "utwig": {
+    "name": "Utwig",
+    "lore_appearance": "The manual calls the Utwig sophisticated humanoids with an elaborate 'Mask Etiquette' that tells them which of 1,800 standard facial appliances to wear in each situation, and a culture centred on a broken artifact called the Ultron [SC2 manual text, Utwig page (SCWC)]. The comm screen shows a figure in a purple dome-shaped mask with deep vertical folds, two gold almond eye slits and a ridged lower face, a fibrous tan neck, a purple draped cape with a violet gem brooch, in front of a riveted round porthole showing stars.",
+    "designer_inspiration": "Documented: Mat Genser wrote the Utwig dialogue, and Greg Johnson voiced the Utwig in the 3DO version [1998 IRC chat with Paul Reiche and Fred Ford (Ultronomicon, Wayback copy)] [Star Control II 3DO credits]. Not documented: any artist, animal or mask tradition used as a model. Fan opinion, unconfirmed: a fan wiki says the Utwig resemble the Dweenle of Starflight 2 [Star Control wiki, Influences and references (fan wiki)]. The Earth analogs are our own design choice.",
+    "earth_analogs": [
+      {
+        "creature": "Spiny dye-murex (Bolinus brandaris)",
+        "borrow": "The sea snail that produced Tyrian purple dye for robes. Own design choice for the purple cloth and mask colour.",
+        "reference": "https://en.wikipedia.org/wiki/Bolinus_brandaris"
+      },
+      {
+        "creature": "Common cuttlefish (Sepia officinalis)",
+        "borrow": "Smooth muscular skin with ridges and sensitive arms. Own design choice for the ridged lower mask and the fibrous mouth.",
+        "reference": "https://en.wikipedia.org/wiki/Common_cuttlefish"
+      },
+      {
+        "creature": "Bull kelp (Nereocystis luetkeana)",
+        "borrow": "Fibrous tan rope-like stipe. Own design choice for the neck.",
+        "reference": "https://en.wikipedia.org/wiki/Nereocystis"
+      }
+    ],
+    "material_brief": "Photoreal humanoid alien dignitary wearing a ceremonial mask. The mask is a tall dome of deep purple glazed lacquer with deep vertical folds in the surface like draped fabric, two narrow almond eye slits lined in gold, and a ridged lower section that covers the mouth. A thick neck of fibrous tan rope-like material rises from a heavy purple draped cape with stiff shoulders and a round violet gem brooch on the chest. He stands in front of a thick round steel porthole with rows of rivets showing a dark green starfield, murky green-grey light, dust motes, matte velvet and glossy lacquer contrast.",
+    "features_to_keep": [
+      "Purple dome mask with vertical folds and gold slit eyes",
+      "Fibrous neck",
+      "Purple draped cape with a gem brooch",
+      "Mask as identity",
+      "Round riveted porthole behind"
+    ],
+    "sources": [
+      "http://www.star-control.com/hosted/scwc/species/utwig.htm",
+      "https://web.archive.org/web/2023/https://wiki.uqm.stack.nl/IRC_chat_Oct_1998_QA_trim",
+      "https://wiki.starcontrol.com/index.php/Star_Control_II_3DO_Credits",
+      "https://wiki.starcontrol.com/index.php/Influences_and_references",
+      "https://en.wikipedia.org/wiki/Bolinus_brandaris",
+      "https://en.wikipedia.org/wiki/Common_cuttlefish",
+      "https://en.wikipedia.org/wiki/Nereocystis"
+    ]
+  },
+  "vux": {
+    "name": "VUX",
+    "lore_appearance": "The manual calls the VUX bipedal, with heads that look like 'a tragic combination of a squid and a banana slug', one unblinking eye sensitive to wide-spectrum light, and an obsession with clothing and jewellery [SC2 manual text, Vux page (SCWC)]. The comm screen shows a green one-eyed tentacled figure in a dark robe with red and gold trim, seated behind a red-topped console, with a window onto space.",
+    "designer_inspiration": "Documented: according to Wikipedia, the first prototype Fred Ford built was a two-player game with VUX and Yehat ships blowing up asteroids [Wikipedia, Star Control]. Iain McCaig wrote much of the VUX dialogue [1998 IRC chat with Paul Reiche and Fred Ford (Ultronomicon, Wayback copy)] and no source says he contributed art. The manual supplies the squid and banana slug description [SC2 manual text, Vux page (SCWC)]. Not documented: the artist for this screen. Fan opinion, unconfirmed: a fan wiki says the VUX appear influenced by the Lieu Vadish of Starflight [Star Control wiki, Influences and references (fan wiki)].",
+    "earth_analogs": [
+      {
+        "creature": "Pacific banana slug (Ariolimax columbianus)",
+        "borrow": "Yellow-green slick mucus-covered skin with dark mottling. Use for the head skin and slime.",
+        "reference": "https://en.wikipedia.org/wiki/Banana_slug"
+      },
+      {
+        "creature": "Common octopus (Octopus vulgaris)",
+        "borrow": "Soft arms with suckers and texture-shifting skin. Use for the tentacle hair.",
+        "reference": "https://en.wikipedia.org/wiki/Common_octopus"
+      },
+      {
+        "creature": "Giant squid (Architeuthis dux)",
+        "borrow": "The largest eye of any animal, with a dark deep pupil. Use for the single large eye.",
+        "reference": "https://en.wikipedia.org/wiki/Giant_squid"
+      }
+    ],
+    "material_brief": "Photoreal humanoid alien with a bulbous head of olive and banana-yellow green skin, slick with mucus like a banana slug and mottled with darker green patches. One huge round unblinking eye with a glossy yellow-green iris and black pupil sits in the middle of the face, with a set of thick octopus-like tentacles draped down over the chest instead of hair, suckers visible on the undersides. He wears an elegant dark robe with red and gold sashes, jewellery at the collar, seated behind a red-topped bridge console with glowing panels and a wide window showing a blue starfield. Bright console light with specular wet highlights.",
+    "features_to_keep": [
+      "Single unblinking eye",
+      "Tentacles instead of hair or beard",
+      "Yellow-green slimy skin",
+      "Fine clothing and jewellery",
+      "Humanoid seated posture"
+    ],
+    "sources": [
+      "http://www.star-control.com/hosted/scwc/species/vux.htm",
+      "https://en.wikipedia.org/wiki/Star_Control",
+      "https://web.archive.org/web/2023/https://wiki.uqm.stack.nl/IRC_chat_Oct_1998_QA_trim",
+      "https://wiki.starcontrol.com/index.php/Influences_and_references",
+      "https://en.wikipedia.org/wiki/Banana_slug",
+      "https://en.wikipedia.org/wiki/Common_octopus",
+      "https://en.wikipedia.org/wiki/Giant_squid"
+    ]
+  },
+  "yehat": {
+    "name": "Yehat (including the Yehat rebels)",
+    "lore_appearance": "The manual describes the Yehat as avians about three meters tall that resemble 'a hybrid between an old Earth pterosaur and a bumblebee', organised around clan honour and a ruling Queen [SC2 manual text, Yehat page (SCWC)]. The comm screen shows two orange pterosaur-like figures with bat wings, long crested heads, dark beaks and glowing yellow eyes, standing on grey machinery against a dark field. The rebel contact in UQM reuses this art with different dialogue, as observed in the UQM content folder for the Yehat rebels, which holds only a script file.",
+    "designer_inspiration": "Documented: Wikipedia reports that Fred Ford designed the Yehat starship with a crescent shape [Wikipedia, Star Control]. According to Wikipedia, the designers asked what race the heroic Yehat would uplift, drawing on Brin's The Uplift War, and created the Shofixti [Wikipedia, Star Control]. The manual gives the pterosaur and bumblebee description [SC2 manual text, Yehat page (SCWC)]. Fan opinion, unconfirmed: a fan wiki says the Yehat are inspired in part by Scottish clans and that the rebel leader Cheep-Guava puns on Che Guevara [Star Control wiki, Influences and references (fan wiki)]. The rebel Yehat lines in the UQM script use Scots-style phrasing such as 'ye' and 'yer'. Not documented: which artist painted the Yehat screen.",
+    "earth_analogs": [
+      {
+        "creature": "Painted bat (Kerivoula picta)",
+        "borrow": "Bright orange fur with black wing membranes and orange wing veins. Use for the orange and black colour and veined wings.",
+        "reference": "https://en.wikipedia.org/wiki/Painted_bat"
+      },
+      {
+        "creature": "Indian flying fox (Pteropus giganteus)",
+        "borrow": "Large wings with a visible finger skeleton and a velvet membrane. Use for the wing structure.",
+        "reference": "https://en.wikipedia.org/wiki/Indian_flying_fox"
+      },
+      {
+        "creature": "Buff-tailed bumblebee (Bombus terrestris)",
+        "borrow": "Dense fuzzy hair on the thorax with bands of colour. Use for the fuzzy body texture the manual suggests.",
+        "reference": "https://en.wikipedia.org/wiki/Bombus_terrestris"
+      },
+      {
+        "creature": "Great horned owl (Bubo virginianus)",
+        "borrow": "Large yellow eyes with a fierce glow. Use for the eye colour.",
+        "reference": "https://en.wikipedia.org/wiki/Great_horned_owl"
+      },
+      {
+        "creature": "Pteranodon (extinct pterosaur)",
+        "borrow": "Long head crest, toothless beak and a leathery wing membrane based on fossil restorations. Use for the head silhouette.",
+        "reference": "https://en.wikipedia.org/wiki/Pteranodon"
+      }
+    ],
+    "material_brief": "Photoreal tall pterosaur-like alien warrior, standing about three meters tall, covered in dense orange velvety fuzz like a bumblebee's thorax, with long leathery bat-like wings in orange membranes with black veins like a painted bat's. A long swept-back head crest, a narrow dark toothless beak, and glowing yellow eyes with a fierce owl stare. Taloned hands rest on grey metal consoles. Matte orange fur against glossy black beak and claws, dark background with dramatic orange rim light and a subtle haze.",
+    "features_to_keep": [
+      "Orange colouring",
+      "Bat-like wings",
+      "Long crested head and dark beak",
+      "Glowing yellow eyes",
+      "Proud warrior stance"
+    ],
+    "sources": [
+      "http://www.star-control.com/hosted/scwc/species/yehat.htm",
+      "https://en.wikipedia.org/wiki/Star_Control",
+      "https://wiki.starcontrol.com/index.php/Influences_and_references",
+      "https://en.wikipedia.org/wiki/Painted_bat",
+      "https://en.wikipedia.org/wiki/Indian_flying_fox",
+      "https://en.wikipedia.org/wiki/Bombus_terrestris",
+      "https://en.wikipedia.org/wiki/Great_horned_owl",
+      "https://en.wikipedia.org/wiki/Pteranodon"
+    ]
+  },
+  "zoqfotpik": {
+    "name": "Zoq-Fot-Pik",
+    "lore_appearance": "The manual calls the Zoq-Fot-Pik a cooperative union of three intelligent species that evolved together on one world and wiped out a fourth, the Zebranky [SC2 manual text, Zfp page (SCWC)]. The comm screen shows a green coiled leaf-like Zoq, a bronze Fot with one large cream eye framed by a fan of ridges, and a blue ringed cylinder Pik with three small dark dots at the top, each on a golden-brown pedestal.",
+    "designer_inspiration": "Documented: Erol Otus painted the alien view screens in acrylic and digitally [Erol Otus interview with Paul Reiche (2017 transcript)], and one of the designers in the Ars Technica video calls the Zoq-Fot-Pik their favourite among Otus's Star Control illustrations [Ars Technica video transcript about the SC2 contributors]. Roy Blumenfeld and Madeleine Wild voiced the Zoq-Fot-Pik in the 3DO version [Star Control II 3DO credits]. Not documented: any animal or plant used as a model for the three forms.",
+    "earth_analogs": [
+      {
+        "creature": "Leafy sea dragon (Phycodurus eques)",
+        "borrow": "A real animal with leaf-like green appendages. Use for the Zoq's leaf-like coils.",
+        "reference": "https://en.wikipedia.org/wiki/Leafy_seadragon"
+      },
+      {
+        "creature": "Fern fiddlehead (Pteridophyta)",
+        "borrow": "Tightly coiled green fronds. Use for the Zoq's curled structure.",
+        "reference": "https://en.wikipedia.org/wiki/Fiddlehead_fern"
+      },
+      {
+        "creature": "Great scallop (Pecten maximus)",
+        "borrow": "Fan-ribbed shell with rows of small blue eyes. Use for the Fot's ribbed fan and its eye.",
+        "reference": "https://en.wikipedia.org/wiki/Pecten_maximus"
+      },
+      {
+        "creature": "Ocellated turkey (Meleagris ocellata)",
+        "borrow": "Bronze iridescent feathers with eye spots. Use for the Fot's bronze colour.",
+        "reference": "https://en.wikipedia.org/wiki/Ocellated_turkey"
+      },
+      {
+        "creature": "Blue tunicate (Rhopalaea crassa)",
+        "borrow": "A translucent blue barrel-shaped sea squirt with visible internal organs. Use for the Pik's blue barrel body.",
+        "reference": "https://en.wikipedia.org/wiki/Rhopalaea_crassa"
+      }
+    ],
+    "material_brief": "Photoreal trio of three alien creatures on golden-brown pedestals, lit by warm amber light. On the left the Zoq is a coiled green plant-animal with leaf-like glossy fronds curling like fiddleheads, olive and emerald with a small blue core beneath. In the centre the Fot is a bronze fan-shaped animal with a ribbed crest striped green and tan like a scallop shell, and a single large cream eye with a small green pupil, framed by finger-like brown ridges. On the right the Pik is a blue-grey cylinder of ringed segments like a stacked tunicate, smooth and slightly translucent, with three small dark spots near the top. Soft glow, shallow depth of field, deep gold bokeh background.",
+    "features_to_keep": [
+      "Three distinct forms: green coiled Zoq, bronze one-eyed Fot, blue ringed cylinder Pik",
+      "Fot's single cream eye with a fan of ridges",
+      "Pik's stacked rings and three dots",
+      "Golden-brown background and pedestals"
+    ],
+    "sources": [
+      "http://www.star-control.com/hosted/scwc/species/zfp.htm",
+      "https://pistolshrimpgames.com/wp-content/uploads/2022/11/Erol_Otus_18-NOV-2017_Interview_Transcript.txt",
+      "https://cdn.arstechnica.net/wp-content/uploads/2018/10/1e42a2c2-df36-44c3-8c94-b8c7994f7954mezzanine.txt",
+      "https://wiki.starcontrol.com/index.php/Star_Control_II_3DO_Credits",
+      "https://en.wikipedia.org/wiki/Leafy_seadragon",
+      "https://en.wikipedia.org/wiki/Fiddlehead_fern",
+      "https://en.wikipedia.org/wiki/Pecten_maximus",
+      "https://en.wikipedia.org/wiki/Ocellated_turkey",
+      "https://en.wikipedia.org/wiki/Rhopalaea_crassa"
+    ]
+  }
+}

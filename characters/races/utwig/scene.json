@@ -1,0 +1,14 @@
+{
+ "instances": [
+  {
+   "race": "utwig",
+   "speaker": true
+  }
+ ],
+ "camera": {
+  "fill": 2.1,
+  "lens": 45,
+  "elev": 0.05,
+  "aim_z": 0.38
+ }
+}

@@ -1,0 +1,165 @@
+{
+ "race": "mycon",
+ "voice": "/home/acoliver/projects/uqm/branch-1/sc2/content/addons/3dovoice/mycon/mycon-003.ogg",
+ "plate": "/home/acoliver/projects/uqm/branch-1/tmp/3d/races/mycon/plate.png",
+ "profile": "wet",
+ "camera": {
+  "fill": 0.8,
+  "lens": 35,
+  "elev": 0.1,
+  "fstop": 22,
+  "plate_fx": [
+   {
+    "type": "flow",
+    "dir": [
+     0.0,
+     -0.004
+    ],
+    "noise": 0.005,
+    "period": 2.5,
+    "mask": {
+     "hue": [
+      0.95,
+      0.14
+     ],
+     "sat": 0.5,
+     "val": 0.35,
+     "box": [
+      0.0,
+      0.0,
+      1.0,
+      0.36
+     ],
+     "blur": 12
+    }
+   },
+   {
+    "type": "flow",
+    "dir": [
+     0.0,
+     -0.008
+    ],
+    "noise": 0.003,
+    "period": 2.5,
+    "mask": {
+     "hue": [
+      0.95,
+      0.14
+     ],
+     "sat": 0.4,
+     "val": 0.45,
+     "box": [
+      0.0,
+      0.36,
+      0.3,
+      0.6
+     ],
+     "blur": 6
+    }
+   },
+   {
+    "type": "flow",
+    "dir": [
+     0.0,
+     -0.008
+    ],
+    "noise": 0.003,
+    "period": 2.5,
+    "mask": {
+     "hue": [
+      0.95,
+      0.14
+     ],
+     "sat": 0.4,
+     "val": 0.45,
+     "box": [
+      0.62,
+      0.36,
+      1.0,
+      0.6
+     ],
+     "blur": 6
+    }
+   },
+   {
+    "type": "flow",
+    "dir": [
+     0.0,
+     0.014
+    ],
+    "noise": 0.006,
+    "period": 2.5,
+    "mask": {
+     "hue": [
+      0.95,
+      0.14
+     ],
+     "sat": 0.4,
+     "val": 0.3,
+     "box": [
+      0.03,
+      0.63,
+      0.22,
+      1.0
+     ],
+     "blur": 20
+    }
+   },
+   {
+    "type": "flow",
+    "dir": [
+     0.0,
+     0.014
+    ],
+    "noise": 0.006,
+    "period": 2.5,
+    "mask": {
+     "hue": [
+      0.95,
+      0.14
+     ],
+     "sat": 0.4,
+     "val": 0.3,
+     "box": [
+      0.78,
+      0.6,
+      0.98,
+      1.0
+     ],
+     "blur": 20
+    }
+   },
+   {
+    "type": "pulse",
+    "mask": {
+     "hue": [
+      0.95,
+      0.14
+     ],
+     "sat": 0.5,
+     "val": 0.45,
+     "blur": 12
+    },
+    "amp": 0.35,
+    "period": 2.8,
+    "random_phase": true,
+    "phase_scale": 4.0
+   }
+  ]
+ },
+ "instances": [
+  {
+   "model": "/home/acoliver/projects/uqm/branch-1/tmp/3d/races/mycon/model.glb",
+   "anim": "/home/acoliver/projects/uqm/branch-1/tmp/3d/races/mycon/anim.json",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "width": 1.0,
+   "yaw": 0,
+   "speaker": true,
+   "seed": 7
+  }
+ ]
+}

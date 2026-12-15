@@ -1,0 +1,12 @@
+{
+ "race": "mycon",
+ "key": "RAMBLE_2",
+ "ogg": "/home/acoliver/projects/uqm/branch-1/sc2/content/addons/3dovoice/mycon/mycon-003.ogg",
+ "duration": 11.94,
+ "text": [
+  "Our bodies seethe with the passion of our genes.",
+  "A thousand of your species do not possess the richness in one of my cells."
+ ],
+ "txt": "/home/acoliver/projects/uqm/branch-1/sc2/content/base/comm/mycon/mycon.txt",
+ "ts": "/home/acoliver/projects/uqm/branch-1/sc2/content/addons/3dovoice/mycon/mycon.ts"
+}

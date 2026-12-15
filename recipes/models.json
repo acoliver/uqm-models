@@ -1,0 +1,67 @@
+{
+  "repositories": {
+    "hunyuan3d-2mini-turbo": {
+      "id": "tencent/Hunyuan3D-2mini",
+      "revision": "f90a0f7df7d5e6f71109cf333f6a95a0ae3194a6",
+      "files": [
+        {
+          "path": "config.json",
+          "size": 38,
+          "git_blob_id": "51910f2ab85038d984d1fd30ab965a063bf9c4d0"
+        },
+        {
+          "path": "hunyuan3d-dit-v2-mini-turbo/config.yaml",
+          "size": 1664,
+          "git_blob_id": "70a77756aaa5429626f4106e2cd882ca494221ab"
+        },
+        {
+          "path": "hunyuan3d-dit-v2-mini-turbo/model.fp16.safetensors",
+          "size": 3822584202,
+          "sha256": "bdbcef30dd0149a281e17d5b5b1fdad1122c904e098a42f3100e04e03c247bc4"
+        },
+        {
+          "path": "hunyuan3d-vae-v2-mini-turbo/config.yaml",
+          "size": 335,
+          "git_blob_id": "e27bf69954e893d82127624b2b646d73ee610c08"
+        },
+        {
+          "path": "hunyuan3d-vae-v2-mini-turbo/model.fp16.safetensors",
+          "size": 407410402,
+          "sha256": "5dcaca67a8da9e7079fb7b55714a572d0651ac95983bb43099913feaf6738f94"
+        }
+      ]
+    },
+    "hunyuan3d-2mv-turbo": {
+      "id": "tencent/Hunyuan3D-2mv",
+      "revision": "3a761b539b29fe4ff64714813aa9560fd66f5de0",
+      "files": [
+        {
+          "path": "hunyuan3d-dit-v2-mv-turbo/config.yaml",
+          "size": 1667,
+          "git_blob_id": "9d36691622a301b7962d11107e6e032ee411315d"
+        },
+        {
+          "path": "hunyuan3d-dit-v2-mv-turbo/model.fp16.safetensors",
+          "size": 4930777530,
+          "sha256": "172d7a989b99f66af760da0080d8c6f6350c72609536cf0c55b87a4afa574e45"
+        }
+      ]
+    },
+    "hunyuan3d-2-vae-turbo": {
+      "id": "tencent/Hunyuan3D-2",
+      "revision": "9cd649ba6913f7a852e3286bad86bfa9a2d83dcf",
+      "files": [
+        {
+          "path": "hunyuan3d-vae-v2-0-turbo/config.yaml",
+          "size": 336,
+          "git_blob_id": "d4bf4d5ee1874c8e828a5296ff5e44d4fcb5b349"
+        },
+        {
+          "path": "hunyuan3d-vae-v2-0-turbo/model.fp16.safetensors",
+          "size": 407410402,
+          "sha256": "66b7af697118db2de00c22f63a385c75f9049709739281971837af9e4ce31cb4"
+        }
+      ]
+    }
+  }
+}

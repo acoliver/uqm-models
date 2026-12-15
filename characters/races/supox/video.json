@@ -1,0 +1,27 @@
+{
+ "race": "supox",
+ "voice": "/home/acoliver/projects/uqm/branch-1/sc2/content/addons/3dovoice/supox/supox-006.ogg",
+ "plate": "/home/acoliver/projects/uqm/branch-1/tmp/3d/races/supox/plate.png",
+ "profile": "skin",
+ "camera": {
+  "fill": 0.85,
+  "lens": 35,
+  "elev": 0.1,
+  "aim_z": 0.02
+ },
+ "instances": [
+  {
+   "model": "/home/acoliver/projects/uqm/branch-1/tmp/3d/races/supox/model.glb",
+   "anim": "/home/acoliver/projects/uqm/branch-1/tmp/3d/races/supox/anim.json",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "width": 1.0,
+   "yaw": 10,
+   "speaker": true,
+   "seed": 7
+  }
+ ]
+}

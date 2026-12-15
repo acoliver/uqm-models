@@ -1,0 +1,13 @@
+{
+ "race": "safeones",
+ "key": "NOT_LIKELY",
+ "ogg": "/home/acoliver/projects/uqm/branch-1/sc2/content/addons/3dovoice/safeones/safeones-001.ogg",
+ "duration": 7.16,
+ "text": [
+  "Well then, surely you would have no trouble letting Fwiffo approach the viewscreen for a little chat",
+  "would you, Captain?",
+  "We thought not."
+ ],
+ "txt": "/home/acoliver/projects/uqm/branch-1/sc2/content/base/comm/safeones/safeones.txt",
+ "ts": "/home/acoliver/projects/uqm/branch-1/sc2/content/addons/3dovoice/safeones/safeones.ts"
+}

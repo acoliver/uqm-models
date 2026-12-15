@@ -1,0 +1,5 @@
+{
+  "prompts": {},
+  "profile": "skin",
+  "notes": "hero.png and plate.png kept after checking them against the sprite (blue-skinned woman reclining on a purple couch beside a jewelled console under a glass dome with a planet; plate has no person). No turnaround: she is a human-shaped figure built with the parametric human tool, see human.json. In hero.png the eyes read grey-amber while the sprite shows green eyes, so human.json follows the sprite."
+}

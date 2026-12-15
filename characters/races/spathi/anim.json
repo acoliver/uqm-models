@@ -1,0 +1,64 @@
+{
+ "eyes": [
+  {
+   "name": "central_eye",
+   "x": 0.5,
+   "z": 0.83,
+   "r": 0.19,
+   "ry": 0.12,
+   "lid_rgb": [
+    0.035,
+    0.065,
+    0.008
+   ]
+  }
+ ],
+ "blink": "independent",
+ "mouth": null,
+ "talk": [
+  "body",
+  "parts"
+ ],
+ "parts": [
+  {
+   "name": "image_left_pincer_arm",
+   "anchor": [
+    0.335,
+    0.625
+   ],
+   "tip": [
+    0.055,
+    0.235
+   ],
+   "r": 0.09,
+   "motion": "curl",
+   "amp": 13,
+   "period_s": 1.4,
+   "slot": 3,
+   "talk": true
+  },
+  {
+   "name": "image_right_pincer_arm",
+   "anchor": [
+    0.665,
+    0.625
+   ],
+   "tip": [
+    0.945,
+    0.235
+   ],
+   "r": 0.09,
+   "motion": "sway",
+   "amp": 13,
+   "period_s": 1.0,
+   "slot": 2,
+   "talk": true
+  }
+ ],
+ "glows": [],
+ "idle": {
+  "sway_deg": 1.5,
+  "breath": 0.008,
+  "pivot_z": 0
+ }
+}

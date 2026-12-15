@@ -1,0 +1,12 @@
+{
+ "race": "ilwrath",
+ "key": "OK_WARSHIP",
+ "ogg": "/home/acoliver/projects/uqm/branch-1/sc2/content/addons/3dovoice/ilwrath/ilwrath-001.ogg",
+ "duration": 13.97,
+ "text": [
+  "As You Wish, Glorious, Unmerciful Destructors!",
+  "In All Future Warship We Will Honor You In This Way!"
+ ],
+ "txt": "/home/acoliver/projects/uqm/branch-1/sc2/content/base/comm/ilwrath/ilwrath.txt",
+ "ts": "/home/acoliver/projects/uqm/branch-1/sc2/content/addons/3dovoice/ilwrath/ilwrath.ts"
+}

@@ -1,0 +1,11 @@
+{
+ "race": "supox",
+ "key": "ALLIED_HOMEWORLD_HELLO_1",
+ "ogg": "/home/acoliver/projects/uqm/branch-1/sc2/content/addons/3dovoice/supox/supox-006.ogg",
+ "duration": 7.34,
+ "text": [
+  "Hail Fellow and Well Met. We trust that your seed distributes widely."
+ ],
+ "txt": "/home/acoliver/projects/uqm/branch-1/sc2/content/base/comm/supox/supox.txt",
+ "ts": "/home/acoliver/projects/uqm/branch-1/sc2/content/addons/3dovoice/supox/supox.ts"
+}

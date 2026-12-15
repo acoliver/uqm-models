@@ -1,0 +1,246 @@
+{
+ "eyes": [
+  {
+   "name": "eye_left_outer",
+   "x": 0.455,
+   "z": 0.842,
+   "r": 0.018,
+   "lid_rgb": [
+    0.35,
+    0.05,
+    0.04
+   ]
+  },
+  {
+   "name": "eye_left_inner",
+   "x": 0.484,
+   "z": 0.84,
+   "r": 0.018,
+   "lid_rgb": [
+    0.35,
+    0.05,
+    0.04
+   ]
+  },
+  {
+   "name": "eye_right_inner",
+   "x": 0.52,
+   "z": 0.84,
+   "r": 0.018,
+   "lid_rgb": [
+    0.35,
+    0.05,
+    0.04
+   ]
+  },
+  {
+   "name": "eye_right_outer",
+   "x": 0.55,
+   "z": 0.842,
+   "r": 0.018,
+   "lid_rgb": [
+    0.35,
+    0.05,
+    0.04
+   ]
+  }
+ ],
+ "blink": "independent",
+ "mouth": null,
+ "talk": [
+  "parts"
+ ],
+ "parts": [
+  {
+   "name": "upper_left_foreleg",
+   "anchor": [
+    0.01,
+    0.705
+   ],
+   "tip": [
+    0.21,
+    0.855
+   ],
+   "r": 0.13,
+   "motion": "sway",
+   "amp": 8,
+   "period_s": 2.4,
+   "slot": null,
+   "talk": false
+  },
+  {
+   "name": "upper_right_foreleg",
+   "anchor": [
+    0.99,
+    0.705
+   ],
+   "tip": [
+    0.8,
+    0.855
+   ],
+   "r": 0.13,
+   "motion": "sway",
+   "amp": 8,
+   "period_s": 2.8,
+   "slot": null,
+   "talk": false
+  },
+  {
+   "name": "lower_left_foreleg",
+   "anchor": [
+    0.13,
+    0.378
+   ],
+   "tip": [
+    0.03,
+    0.06
+   ],
+   "r": 0.13,
+   "motion": "wave",
+   "amp": 6,
+   "period_s": 3.2,
+   "slot": 1,
+   "talk": false
+  },
+  {
+   "name": "lower_right_foreleg",
+   "anchor": [
+    0.875,
+    0.373
+   ],
+   "tip": [
+    0.98,
+    0.06
+   ],
+   "r": 0.13,
+   "motion": "wave",
+   "amp": 6,
+   "period_s": 3.6,
+   "slot": 2,
+   "talk": false
+  },
+  {
+   "name": "left_fang",
+   "anchor": [
+    0.478,
+    0.705
+   ],
+   "tip": [
+    0.478,
+    0.585
+   ],
+   "r": 0.04,
+   "motion": "curl",
+   "amp": 12,
+   "period_s": 0.5,
+   "slot": null,
+   "talk": true,
+   "gate": {
+    "front_of": 0.01,
+    "box": [
+     0.45,
+     0.575,
+     0.5,
+     0.715
+    ],
+    "ring": 0.03,
+    "soft": 0.01
+   }
+  },
+  {
+   "name": "right_fang",
+   "anchor": [
+    0.52,
+    0.705
+   ],
+   "tip": [
+    0.52,
+    0.585
+   ],
+   "r": 0.04,
+   "motion": "curl",
+   "amp": -12,
+   "period_s": 0.5,
+   "slot": null,
+   "talk": true,
+   "gate": {
+    "front_of": 0.01,
+    "box": [
+     0.5,
+     0.575,
+     0.55,
+     0.715
+    ],
+    "ring": 0.03,
+    "soft": 0.01
+   }
+  }
+ ],
+ "glows": [
+  {
+   "name": "web_sparkle_0",
+   "x": 0.3,
+   "z": 0.9,
+   "r": 0.025,
+   "rgb": [
+    1.0,
+    0.95,
+    0.8
+   ],
+   "slot": 0,
+   "talk": false,
+   "strength": 0.6,
+   "period_s": 1.7
+  },
+  {
+   "name": "web_sparkle_1",
+   "x": 0.15,
+   "z": 0.37,
+   "r": 0.025,
+   "rgb": [
+    1.0,
+    0.95,
+    0.8
+   ],
+   "slot": 1,
+   "talk": false,
+   "strength": 0.6,
+   "period_s": 2.3
+  },
+  {
+   "name": "web_sparkle_2",
+   "x": 0.87,
+   "z": 0.37,
+   "r": 0.025,
+   "rgb": [
+    1.0,
+    0.95,
+    0.8
+   ],
+   "slot": 2,
+   "talk": false,
+   "strength": 0.6,
+   "period_s": 2.9
+  },
+  {
+   "name": "web_sparkle_3",
+   "x": 0.7,
+   "z": 0.9,
+   "r": 0.025,
+   "rgb": [
+    1.0,
+    0.95,
+    0.8
+   ],
+   "slot": 3,
+   "talk": false,
+   "strength": 0.6,
+   "period_s": 2.0
+  }
+ ],
+ "idle": {
+  "sway_deg": 1.5,
+  "breath": 0.01,
+  "pivot_z": 0
+ }
+}

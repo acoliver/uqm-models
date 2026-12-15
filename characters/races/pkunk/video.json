@@ -1,0 +1,33 @@
+{
+ "race": "pkunk",
+ "voice": "/home/acoliver/projects/uqm/branch-1/sc2/content/addons/3dovoice/pkunk/pkunk-011.ogg",
+ "plate": "/home/acoliver/projects/uqm/branch-1/tmp/3d/races/pkunk/plate.png",
+ "profile": "fur",
+ "camera": {
+  "fill": 0.62,
+  "lens": 35,
+  "elev": 0.05,
+  "aim_z": 0.0,
+  "push": {
+   "to": 0.36,
+   "aim_z": 0.36,
+   "start_s": 0.8,
+   "end_s": 7.0
+  }
+ },
+ "instances": [
+  {
+   "model": "/home/acoliver/projects/uqm/branch-1/tmp/3d/races/pkunk/model.glb",
+   "anim": "/home/acoliver/projects/uqm/branch-1/tmp/3d/races/pkunk/anim.json",
+   "pos": [
+    0,
+    0,
+    0.12
+   ],
+   "width": 1.0,
+   "yaw": 75,
+   "speaker": true,
+   "seed": 7
+  }
+ ]
+}

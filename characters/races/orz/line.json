@@ -1,0 +1,11 @@
+{
+ "race": "orz",
+ "key": "NEUTRAL_SPACE_HELLO_3",
+ "ogg": "/home/acoliver/projects/uqm/branch-1/sc2/content/addons/3dovoice/orz/orz-031.ogg",
+ "duration": 7.25,
+ "text": [
+  "So much *juicy*! Let's have *party time* sooner."
+ ],
+ "txt": "/home/acoliver/projects/uqm/branch-1/sc2/content/base/comm/orz/orz.txt",
+ "ts": "/home/acoliver/projects/uqm/branch-1/sc2/content/addons/3dovoice/orz/orz.ts"
+}

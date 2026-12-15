@@ -1,0 +1,117 @@
+[
+  {
+    "commit": "4b4375f740a936bab02a3885298d78ff328ac97b",
+    "entries": [
+      {
+        "source": "races/_old/arilou/model.glb",
+        "path": "characters/races/arilou/model.glb",
+        "sha256": "7a2659170f5cc02c96db971bd806b3b7156a6bed8f1a0dd55f5d2d975b9dc1ee"
+      },
+      {
+        "source": "races/_old/chmmr/model.glb",
+        "path": "characters/races/chmmr/model.glb",
+        "sha256": "667c0d9203de1cc629e44f5bdfce6cb4ba7b71591fc0cc8dda05516bbc1ab2ea"
+      },
+      {
+        "source": "races/_old/commander_v1/human.blend",
+        "path": "characters/races/commander/human.blend",
+        "sha256": "6aea20dcc3a5b59c8aa93b1fe308a51188201b14b641e7dfde2cee6f4eebf3c0"
+      },
+      {
+        "source": "races/_old/commander_v1/model.glb",
+        "path": "characters/races/commander/model.glb",
+        "sha256": "1440fc852f48234312b804b4afdda976a25fe6787a0110cca86848b89815f2a5"
+      },
+      {
+        "source": "races/_old/druuge/model.glb",
+        "path": "characters/races/druuge/model.glb",
+        "sha256": "92dec1e088fd0b1ff2706889ad076c25862d62c81d69c19e54a68ca41d138ff2"
+      },
+      {
+        "source": "races/_old/kohrah_v1/model.glb",
+        "path": "characters/races/kohrah/model.glb",
+        "sha256": "bf30839daa571d474a42f4f2d8a2984cce05d94e3857bc2595579fd981f10bcb"
+      },
+      {
+        "source": "races/_old/spathi/model.glb",
+        "path": "characters/races/spathi/model.glb",
+        "sha256": "7b5cca43498ae3090b46c415d88ec9cd02362537b0f51fa3b2e787ea70b64c45"
+      },
+      {
+        "source": "races/_old/syreen_v1/human.blend",
+        "path": "characters/races/syreen/human.blend",
+        "sha256": "7df1efdf9e2df22288d5fcbbd3fd8b9bc4266ebaf722fe642be9d6d212e0ff42"
+      },
+      {
+        "source": "races/_old/syreen_v1/model.glb",
+        "path": "characters/races/syreen/model.glb",
+        "sha256": "8d0d7b577728dfbbc3d8e143ae0851b3259c78c86e0846477092f1efbfd97eb6"
+      },
+      {
+        "source": "races/_old/utwig/model.glb",
+        "path": "characters/races/utwig/model.glb",
+        "sha256": "762c3e4f53e8183d4d03836c7fe7d1a78693b2cc1780a217c468162f368e44d3"
+      },
+      {
+        "source": "races/_old/zoq/model.glb",
+        "path": "characters/races/zoqfotpik/zoq/model.glb",
+        "sha256": "1f8ed08e4f6ea3a8e10984603d62485a90ec65509fe3e4aa0ec48b1af7925e37"
+      },
+      {
+        "source": "out/urquan_textured.glb",
+        "path": "characters/races/urquan/model.glb",
+        "sha256": "d4a938c710918f167589a6140a5a0a13be2b0953da9df280994c92554bc6d29e"
+      }
+    ]
+  },
+  {
+    "commit": "9764fc25a249fb1005a106ae76c8c190ee00c355",
+    "entries": [
+      {
+        "source": "races/_old/commander_v2/human.blend",
+        "path": "characters/races/commander/human.blend",
+        "sha256": "71c875ba72569329bf2103828deaa0ebc257da278a4bb1d1c4e51a2b3b52566d"
+      },
+      {
+        "source": "races/_old/commander_v2/model.glb",
+        "path": "characters/races/commander/model.glb",
+        "sha256": "74295ef2a74ed5e0253151627152978633418285d61329f52858efcea93e6478"
+      },
+      {
+        "source": "races/_old/syreen_v2/human.blend",
+        "path": "characters/races/syreen/human.blend",
+        "sha256": "907b6b6034f47e0bb19a04bb046d4992469aa77b783ef9f4a4ca3fdf486c1ab2"
+      },
+      {
+        "source": "races/_old/syreen_v2/model.glb",
+        "path": "characters/races/syreen/model.glb",
+        "sha256": "54f42b77e83455914442199534394ea833afedd2a45b109862b4964c0cbd6b63"
+      },
+      {
+        "source": "races/_old/syreen_v2/props.glb",
+        "path": "characters/races/syreen/props.glb",
+        "sha256": "8d3a9371fde7abe3d984deb0b0062423756d6396964ee3dcef499bbdba70261a"
+      },
+      {
+        "source": "out/urquan_textured_384.glb",
+        "path": "characters/races/urquan/model.glb",
+        "sha256": "de7ffa5775d8610caa0fafa0716dac352e03a7d452b272dc1d348175d3dc7bad"
+      }
+    ]
+  },
+  {
+    "commit": "609275aee55e8809a17876defa2086a0e807c602",
+    "entries": [
+      {
+        "source": "races/_old/commander_v3/human.blend",
+        "path": "characters/races/commander/human.blend",
+        "sha256": "c72bfa8b017146f7e413dcb735e5d64744f0348d608e2de4407e09f7ba170443"
+      },
+      {
+        "source": "races/_old/commander_v3/model.glb",
+        "path": "characters/races/commander/model.glb",
+        "sha256": "6220a37dc0d4911a2de8711c54b519b3ed1747fbc26223650d5ee35d188ecff8"
+      }
+    ]
+  }
+]

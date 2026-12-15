@@ -1,0 +1,26 @@
+{
+ "race": "chmmr",
+ "voice": "/home/acoliver/projects/uqm/branch-1/sc2/content/addons/3dovoice/chmmr/chmmr-012.ogg",
+ "plate": "/home/acoliver/projects/uqm/branch-1/tmp/3d/races/chmmr/plate.png",
+ "profile": "hard",
+ "camera": {
+  "fill": 1.15,
+  "lens": 35,
+  "elev": 0.1
+ },
+ "instances": [
+  {
+   "model": "/home/acoliver/projects/uqm/branch-1/tmp/3d/races/chmmr/model.glb",
+   "anim": "/home/acoliver/projects/uqm/branch-1/tmp/3d/races/chmmr/anim.json",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "width": 1.0,
+   "yaw": 0,
+   "speaker": true,
+   "seed": 7
+  }
+ ]
+}

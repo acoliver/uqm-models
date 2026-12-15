@@ -1,0 +1,466 @@
+{
+ "ambient": [
+  {
+   "start": 1,
+   "frames": 6,
+   "flags": 2,
+   "flag_names": [
+    "circular"
+   ],
+   "frame_ticks": [
+    42,
+    0
+   ],
+   "restart_ticks": [
+    0,
+    840
+   ],
+   "slot": 0
+  },
+  {
+   "start": 7,
+   "frames": 9,
+   "flags": 2,
+   "flag_names": [
+    "circular"
+   ],
+   "frame_ticks": [
+    42,
+    0
+   ],
+   "restart_ticks": [
+    42,
+    0
+   ],
+   "slot": 1
+  },
+  {
+   "start": 16,
+   "frames": 4,
+   "flags": 2,
+   "flag_names": [
+    "circular"
+   ],
+   "frame_ticks": [
+    84,
+    56
+   ],
+   "restart_ticks": [
+    84,
+    56
+   ],
+   "slot": 2
+  },
+  {
+   "start": 20,
+   "frames": 4,
+   "flags": 4,
+   "flag_names": [
+    "yoyo"
+   ],
+   "frame_ticks": [
+    56,
+    56
+   ],
+   "restart_ticks": [
+    56,
+    56
+   ],
+   "slot": 3
+  },
+  {
+   "start": 24,
+   "frames": 5,
+   "flags": 4,
+   "flag_names": [
+    "yoyo"
+   ],
+   "frame_ticks": [
+    56,
+    0
+   ],
+   "restart_ticks": [
+    840,
+    2520
+   ],
+   "slot": 4
+  },
+  {
+   "start": 34,
+   "frames": 4,
+   "flags": 4,
+   "flag_names": [
+    "yoyo"
+   ],
+   "frame_ticks": [
+    56,
+    0
+   ],
+   "restart_ticks": [
+    840,
+    2520
+   ],
+   "slot": 5
+  },
+  {
+   "start": 38,
+   "frames": 3,
+   "flags": 4,
+   "flag_names": [
+    "yoyo"
+   ],
+   "frame_ticks": [
+    56,
+    0
+   ],
+   "restart_ticks": [
+    840,
+    2520
+   ],
+   "slot": 6
+  },
+  {
+   "start": 41,
+   "frames": 3,
+   "flags": 4,
+   "flag_names": [
+    "yoyo"
+   ],
+   "frame_ticks": [
+    56,
+    0
+   ],
+   "restart_ticks": [
+    840,
+    2520
+   ],
+   "slot": 7
+  }
+ ],
+ "num_animations": 8,
+ "talk": {
+  "start": 0,
+  "frames": 0,
+  "flags": 0,
+  "flag_names": [],
+  "frame_ticks": [
+   0,
+   0
+  ],
+  "restart_ticks": [
+   0,
+   0
+  ]
+ },
+ "module": "spathi.rs",
+ "frames": [
+  {
+   "file": "spathi-000.png",
+   "x": 0,
+   "y": 0,
+   "w": 243,
+   "h": 107
+  },
+  {
+   "file": "spathi-001.png",
+   "x": 99,
+   "y": 43,
+   "w": 54,
+   "h": 42
+  },
+  {
+   "file": "spathi-002.png",
+   "x": 99,
+   "y": 43,
+   "w": 54,
+   "h": 42
+  },
+  {
+   "file": "spathi-003.png",
+   "x": 99,
+   "y": 43,
+   "w": 54,
+   "h": 42
+  },
+  {
+   "file": "spathi-004.png",
+   "x": 99,
+   "y": 43,
+   "w": 54,
+   "h": 42
+  },
+  {
+   "file": "spathi-005.png",
+   "x": 99,
+   "y": 43,
+   "w": 54,
+   "h": 42
+  },
+  {
+   "file": "spathi-006.png",
+   "x": 99,
+   "y": 43,
+   "w": 54,
+   "h": 43
+  },
+  {
+   "file": "spathi-007.png",
+   "x": 108,
+   "y": 49,
+   "w": 33,
+   "h": 27
+  },
+  {
+   "file": "spathi-008.png",
+   "x": 108,
+   "y": 49,
+   "w": 33,
+   "h": 27
+  },
+  {
+   "file": "spathi-009.png",
+   "x": 108,
+   "y": 49,
+   "w": 33,
+   "h": 27
+  },
+  {
+   "file": "spathi-010.png",
+   "x": 108,
+   "y": 49,
+   "w": 33,
+   "h": 27
+  },
+  {
+   "file": "spathi-011.png",
+   "x": 108,
+   "y": 49,
+   "w": 33,
+   "h": 27
+  },
+  {
+   "file": "spathi-012.png",
+   "x": 108,
+   "y": 49,
+   "w": 33,
+   "h": 27
+  },
+  {
+   "file": "spathi-013.png",
+   "x": 108,
+   "y": 49,
+   "w": 33,
+   "h": 27
+  },
+  {
+   "file": "spathi-014.png",
+   "x": 108,
+   "y": 49,
+   "w": 33,
+   "h": 27
+  },
+  {
+   "file": "spathi-015.png",
+   "x": 108,
+   "y": 49,
+   "w": 33,
+   "h": 27
+  },
+  {
+   "file": "spathi-016.png",
+   "x": 200,
+   "y": 1,
+   "w": 41,
+   "h": 52
+  },
+  {
+   "file": "spathi-017.png",
+   "x": 200,
+   "y": 1,
+   "w": 41,
+   "h": 52
+  },
+  {
+   "file": "spathi-018.png",
+   "x": 200,
+   "y": 1,
+   "w": 41,
+   "h": 52
+  },
+  {
+   "file": "spathi-019.png",
+   "x": 200,
+   "y": 1,
+   "w": 41,
+   "h": 52
+  },
+  {
+   "file": "spathi-020.png",
+   "x": 15,
+   "y": 63,
+   "w": 45,
+   "h": 30
+  },
+  {
+   "file": "spathi-021.png",
+   "x": 15,
+   "y": 63,
+   "w": 45,
+   "h": 30
+  },
+  {
+   "file": "spathi-022.png",
+   "x": 15,
+   "y": 63,
+   "w": 45,
+   "h": 30
+  },
+  {
+   "file": "spathi-023.png",
+   "x": 15,
+   "y": 63,
+   "w": 45,
+   "h": 30
+  },
+  {
+   "file": "spathi-024.png",
+   "x": 201,
+   "y": 0,
+   "w": 28,
+   "h": 17
+  },
+  {
+   "file": "spathi-025.png",
+   "x": 201,
+   "y": 0,
+   "w": 28,
+   "h": 17
+  },
+  {
+   "file": "spathi-026.png",
+   "x": 201,
+   "y": 0,
+   "w": 28,
+   "h": 17
+  },
+  {
+   "file": "spathi-027.png",
+   "x": 201,
+   "y": 0,
+   "w": 28,
+   "h": 17
+  },
+  {
+   "file": "spathi-028.png",
+   "x": 201,
+   "y": 0,
+   "w": 28,
+   "h": 17
+  },
+  {
+   "file": "spathi-029.png",
+   "x": 130,
+   "y": 86,
+   "w": 18,
+   "h": 10
+  },
+  {
+   "file": "spathi-030.png",
+   "x": 130,
+   "y": 86,
+   "w": 18,
+   "h": 10
+  },
+  {
+   "file": "spathi-031.png",
+   "x": 130,
+   "y": 86,
+   "w": 18,
+   "h": 10
+  },
+  {
+   "file": "spathi-032.png",
+   "x": 130,
+   "y": 86,
+   "w": 18,
+   "h": 10
+  },
+  {
+   "file": "spathi-033.png",
+   "x": 130,
+   "y": 86,
+   "w": 18,
+   "h": 10
+  },
+  {
+   "file": "spathi-034.png",
+   "x": 11,
+   "y": 86,
+   "w": 19,
+   "h": 18
+  },
+  {
+   "file": "spathi-035.png",
+   "x": 11,
+   "y": 86,
+   "w": 19,
+   "h": 18
+  },
+  {
+   "file": "spathi-036.png",
+   "x": 11,
+   "y": 86,
+   "w": 19,
+   "h": 18
+  },
+  {
+   "file": "spathi-037.png",
+   "x": 11,
+   "y": 86,
+   "w": 19,
+   "h": 18
+  },
+  {
+   "file": "spathi-038.png",
+   "x": 157,
+   "y": 0,
+   "w": 17,
+   "h": 8
+  },
+  {
+   "file": "spathi-039.png",
+   "x": 157,
+   "y": 0,
+   "w": 17,
+   "h": 8
+  },
+  {
+   "file": "spathi-040.png",
+   "x": 157,
+   "y": 0,
+   "w": 17,
+   "h": 8
+  },
+  {
+   "file": "spathi-041.png",
+   "x": 46,
+   "y": 15,
+   "w": 12,
+   "h": 23
+  },
+  {
+   "file": "spathi-042.png",
+   "x": 46,
+   "y": 15,
+   "w": 12,
+   "h": 23
+  },
+  {
+   "file": "spathi-043.png",
+   "x": 46,
+   "y": 15,
+   "w": 12,
+   "h": 23
+  }
+ ]
+}

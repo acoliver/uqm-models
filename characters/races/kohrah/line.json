@@ -1,0 +1,14 @@
+{
+ "race": "kohrah",
+ "key": "HELLO_AND_DIE_1",
+ "ogg": "/home/acoliver/projects/uqm/branch-1/sc2/content/addons/3dovoice/kohrah/kohrah-001.ogg",
+ "duration": 10.42,
+ "text": [
+  "We are the Ur-Quan Kohr-Ah.",
+  "We cleanse our destiny.",
+  "You will soon die.",
+  "Make whatever rituals are necessary for your species."
+ ],
+ "txt": "/home/acoliver/projects/uqm/branch-1/sc2/content/base/comm/kohrah/kohrah.txt",
+ "ts": "/home/acoliver/projects/uqm/branch-1/sc2/content/addons/3dovoice/kohrah/kohrah.ts"
+}

@@ -1,0 +1,14 @@
+{
+ "instances": [
+  {
+   "race": "thraddash",
+   "speaker": true
+  }
+ ],
+ "camera": {
+  "fill": 1.8,
+  "lens": 45,
+  "elev": 0.03,
+  "aim_z": 0.3
+ }
+}

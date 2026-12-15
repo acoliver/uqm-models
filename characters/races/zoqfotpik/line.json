@@ -1,0 +1,17 @@
+{
+ "race": "zoqfotpik",
+ "key": "COMBO",
+ "ogg": "/home/acoliver/projects/uqm/branch-1/tmp/3d/races/zoqfotpik/combo.ogg",
+ "duration": 16.33,
+ "text": [
+  "We have travelled far",
+  "through hostile, uncharted space",
+  "to find you.",
+  "We hail from the green dwarf star at coordinates",
+  "ziggerfau-gerrrnuf, Ah-ah, Pahoy-hoy.",
+  "No, you idiot, in their coordinate system!"
+ ],
+ "txt": "/home/acoliver/projects/uqm/branch-1/tmp/3d/races/zoqfotpik/combo.txt",
+ "ts": "/home/acoliver/projects/uqm/branch-1/tmp/3d/races/zoqfotpik/combo.ts",
+ "note": "SCOUT_HELLO1 (Zoq, 0-12.44 s) + 0.5 s + SCOUT_HELLO2 (Pik, 12.94-16.33 s), so both speakers are seen talking"
+}

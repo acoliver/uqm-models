@@ -1,0 +1,13 @@
+{
+ "instances": [
+  {
+   "race": "chmmr",
+   "speaker": true
+  }
+ ],
+ "camera": {
+  "fill": 1.15,
+  "lens": 35,
+  "elev": 0.1
+ }
+}

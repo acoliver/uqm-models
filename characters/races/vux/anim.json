@@ -1,0 +1,171 @@
+{
+ "eyes": [
+  {
+   "name": "central_eye",
+   "x": 0.49,
+   "z": 0.832,
+   "r": 0.048,
+   "ry": 0.043,
+   "lid_rgb": [
+    0.22,
+    0.19,
+    0.07
+   ]
+  }
+ ],
+ "blink": "independent",
+ "mouth": null,
+ "talk": [
+  "parts"
+ ],
+ "parts": [
+  {
+   "name": "central_speech_tentacles",
+   "anchor": [
+    0.48,
+    0.74
+   ],
+   "tip": [
+    0.48,
+    0.52
+   ],
+   "r": 0.12,
+   "motion": "curl",
+   "amp": 20,
+   "period_s": 0.5,
+   "slot": null,
+   "talk": true,
+   "gate": {
+    "side_band": {
+     "lo": [
+      0.48,
+      0.0
+     ],
+     "hi": [
+      0.745,
+      0.0
+     ],
+     "d_max": 0.056,
+     "x": [
+      0.485,
+      0.1
+     ],
+     "soft": 0.004
+    }
+   },
+   "anchor_d": 0.05,
+   "tip_d": 0.02
+  },
+  {
+   "name": "image_left_crown_tentacle",
+   "anchor": [
+    0.472,
+    0.924
+   ],
+   "tip": [
+    0.415,
+    0.97
+   ],
+   "r": 0.04,
+   "motion": "curl",
+   "amp": 18,
+   "period_s": 0.8,
+   "slot": 12,
+   "talk": false
+  },
+  {
+   "name": "image_right_crown_tentacle",
+   "anchor": [
+    0.53,
+    0.935
+   ],
+   "tip": [
+    0.565,
+    0.98
+   ],
+   "r": 0.038,
+   "motion": "curl",
+   "amp": 18,
+   "period_s": 0.8,
+   "slot": 13,
+   "talk": false
+  },
+  {
+   "name": "image_left_face_tentacle",
+   "anchor": [
+    0.405,
+    0.87
+   ],
+   "tip": [
+    0.345,
+    0.84
+   ],
+   "r": 0.035,
+   "motion": "sway",
+   "amp": 10,
+   "period_s": 0.8,
+   "slot": 14,
+   "talk": false
+  }
+ ],
+ "glows": [],
+ "idle": {
+  "sway_deg": 1,
+  "breath": 0.006,
+  "pivot_z": 0
+ },
+ "chains": [
+  {
+   "name": "image_left_arm",
+   "root": [
+    0.31,
+    0.66
+   ],
+   "tip": [
+    0.06,
+    0.62
+   ],
+   "bones": 5,
+   "gate": {
+    "x_max": 0.295,
+    "soft": 0.015,
+    "z_max": 0.76
+   },
+   "reach": [
+    0.33,
+    0.44,
+    0.24
+   ],
+   "work": {
+    "amp": 0.025,
+    "period_s": 1.5
+   }
+  },
+  {
+   "name": "image_right_arm",
+   "root": [
+    0.69,
+    0.66
+   ],
+   "tip": [
+    0.94,
+    0.62
+   ],
+   "bones": 5,
+   "gate": {
+    "x_min": 0.705,
+    "soft": 0.015,
+    "z_max": 0.76
+   },
+   "reach": [
+    0.67,
+    0.44,
+    0.24
+   ],
+   "work": {
+    "amp": 0.025,
+    "period_s": 1.8
+   }
+  }
+ ]
+}

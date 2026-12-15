@@ -1,0 +1,12 @@
+{
+ "race": "syreen",
+ "key": "SO_AM_I_CAPTAIN",
+ "ogg": "/home/acoliver/projects/uqm/branch-1/sc2/content/addons/3dovoice/syreen/syreen-007.ogg",
+ "duration": 9.01,
+ "text": [
+  "So am I, Captain. So am I.",
+  "Earthlings are so... so... earthy!"
+ ],
+ "txt": "/home/acoliver/projects/uqm/branch-1/sc2/content/base/comm/syreen/syreen.txt",
+ "ts": "/home/acoliver/projects/uqm/branch-1/sc2/content/addons/3dovoice/syreen/syreen.ts"
+}

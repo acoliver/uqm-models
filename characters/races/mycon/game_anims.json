@@ -1,0 +1,380 @@
+{
+ "ambient": [
+  {
+   "start": 12,
+   "frames": 6,
+   "flags": 2,
+   "flag_names": [
+    "circular"
+   ],
+   "frame_ticks": [
+    63,
+    0
+   ],
+   "restart_ticks": [
+    63,
+    0
+   ],
+   "slot": 0
+  },
+  {
+   "start": 18,
+   "frames": 4,
+   "flags": 2,
+   "flag_names": [
+    "circular"
+   ],
+   "frame_ticks": [
+    63,
+    0
+   ],
+   "restart_ticks": [
+    63,
+    0
+   ],
+   "slot": 1
+  },
+  {
+   "start": 22,
+   "frames": 6,
+   "flags": 2,
+   "flag_names": [
+    "circular"
+   ],
+   "frame_ticks": [
+    63,
+    0
+   ],
+   "restart_ticks": [
+    63,
+    0
+   ],
+   "slot": 2
+  },
+  {
+   "start": 28,
+   "frames": 5,
+   "flags": 2,
+   "flag_names": [
+    "circular"
+   ],
+   "frame_ticks": [
+    63,
+    0
+   ],
+   "restart_ticks": [
+    63,
+    0
+   ],
+   "slot": 3
+  },
+  {
+   "start": 33,
+   "frames": 4,
+   "flags": 4,
+   "flag_names": [
+    "yoyo"
+   ],
+   "frame_ticks": [
+    63,
+    0
+   ],
+   "restart_ticks": [
+    63,
+    0
+   ],
+   "slot": 4
+  }
+ ],
+ "num_animations": 5,
+ "talk": {
+  "start": 1,
+  "frames": 11,
+  "flags": 0,
+  "flag_names": [],
+  "frame_ticks": [
+   56,
+   0
+  ],
+  "restart_ticks": [
+   70,
+   0
+  ]
+ },
+ "transition": {
+  "start": 0,
+  "frames": 0,
+  "flags": 0,
+  "flag_names": [],
+  "frame_ticks": [
+   0,
+   0
+  ],
+  "restart_ticks": [
+   0,
+   0
+  ]
+ },
+ "module": "mycon.rs",
+ "frames": [
+  {
+   "file": "mycon-000.png",
+   "x": 0,
+   "y": 0,
+   "w": 243,
+   "h": 107
+  },
+  {
+   "file": "mycon-001.png",
+   "x": 52,
+   "y": 24,
+   "w": 76,
+   "h": 32
+  },
+  {
+   "file": "mycon-002.png",
+   "x": 52,
+   "y": 28,
+   "w": 6,
+   "h": 9
+  },
+  {
+   "file": "mycon-003.png",
+   "x": 62,
+   "y": 27,
+   "w": 6,
+   "h": 13
+  },
+  {
+   "file": "mycon-004.png",
+   "x": 62,
+   "y": 27,
+   "w": 6,
+   "h": 13
+  },
+  {
+   "file": "mycon-005.png",
+   "x": 73,
+   "y": 24,
+   "w": 8,
+   "h": 14
+  },
+  {
+   "file": "mycon-006.png",
+   "x": 90,
+   "y": 26,
+   "w": 10,
+   "h": 21
+  },
+  {
+   "file": "mycon-007.png",
+   "x": 90,
+   "y": 26,
+   "w": 10,
+   "h": 21
+  },
+  {
+   "file": "mycon-008.png",
+   "x": 109,
+   "y": 40,
+   "w": 7,
+   "h": 12
+  },
+  {
+   "file": "mycon-009.png",
+   "x": 109,
+   "y": 40,
+   "w": 7,
+   "h": 12
+  },
+  {
+   "file": "mycon-010.png",
+   "x": 122,
+   "y": 47,
+   "w": 6,
+   "h": 9
+  },
+  {
+   "file": "mycon-011.png",
+   "x": 122,
+   "y": 47,
+   "w": 6,
+   "h": 9
+  },
+  {
+   "file": "mycon-012.png",
+   "x": 76,
+   "y": 65,
+   "w": 18,
+   "h": 19
+  },
+  {
+   "file": "mycon-013.png",
+   "x": 76,
+   "y": 65,
+   "w": 18,
+   "h": 19
+  },
+  {
+   "file": "mycon-014.png",
+   "x": 76,
+   "y": 65,
+   "w": 18,
+   "h": 19
+  },
+  {
+   "file": "mycon-015.png",
+   "x": 76,
+   "y": 65,
+   "w": 18,
+   "h": 19
+  },
+  {
+   "file": "mycon-016.png",
+   "x": 76,
+   "y": 65,
+   "w": 18,
+   "h": 19
+  },
+  {
+   "file": "mycon-017.png",
+   "x": 76,
+   "y": 65,
+   "w": 18,
+   "h": 19
+  },
+  {
+   "file": "mycon-018.png",
+   "x": 90,
+   "y": 71,
+   "w": 16,
+   "h": 25
+  },
+  {
+   "file": "mycon-019.png",
+   "x": 90,
+   "y": 71,
+   "w": 16,
+   "h": 25
+  },
+  {
+   "file": "mycon-020.png",
+   "x": 90,
+   "y": 71,
+   "w": 16,
+   "h": 25
+  },
+  {
+   "file": "mycon-021.png",
+   "x": 90,
+   "y": 71,
+   "w": 16,
+   "h": 25
+  },
+  {
+   "file": "mycon-022.png",
+   "x": 108,
+   "y": 74,
+   "w": 21,
+   "h": 24
+  },
+  {
+   "file": "mycon-023.png",
+   "x": 108,
+   "y": 74,
+   "w": 21,
+   "h": 24
+  },
+  {
+   "file": "mycon-024.png",
+   "x": 108,
+   "y": 74,
+   "w": 21,
+   "h": 24
+  },
+  {
+   "file": "mycon-025.png",
+   "x": 108,
+   "y": 74,
+   "w": 21,
+   "h": 24
+  },
+  {
+   "file": "mycon-026.png",
+   "x": 108,
+   "y": 74,
+   "w": 21,
+   "h": 24
+  },
+  {
+   "file": "mycon-027.png",
+   "x": 108,
+   "y": 74,
+   "w": 21,
+   "h": 24
+  },
+  {
+   "file": "mycon-028.png",
+   "x": 135,
+   "y": 78,
+   "w": 15,
+   "h": 19
+  },
+  {
+   "file": "mycon-029.png",
+   "x": 135,
+   "y": 78,
+   "w": 16,
+   "h": 19
+  },
+  {
+   "file": "mycon-030.png",
+   "x": 135,
+   "y": 78,
+   "w": 16,
+   "h": 19
+  },
+  {
+   "file": "mycon-031.png",
+   "x": 135,
+   "y": 78,
+   "w": 15,
+   "h": 19
+  },
+  {
+   "file": "mycon-032.png",
+   "x": 135,
+   "y": 78,
+   "w": 16,
+   "h": 19
+  },
+  {
+   "file": "mycon-033.png",
+   "x": 151,
+   "y": 66,
+   "w": 19,
+   "h": 20
+  },
+  {
+   "file": "mycon-034.png",
+   "x": 151,
+   "y": 66,
+   "w": 19,
+   "h": 20
+  },
+  {
+   "file": "mycon-035.png",
+   "x": 151,
+   "y": 66,
+   "w": 19,
+   "h": 20
+  },
+  {
+   "file": "mycon-036.png",
+   "x": 151,
+   "y": 66,
+   "w": 19,
+   "h": 20
+  }
+ ]
+}

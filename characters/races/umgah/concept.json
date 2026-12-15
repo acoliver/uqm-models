@@ -1,0 +1,9 @@
+{
+  "prompts": {
+    "hero": "Photorealistic creature-design concept, macro photography, warm humid cinematic light, shallow depth of field. Large lumpy purple blob alien with wet glossy violet warty nudibranch-like skin, five eyes with pale blue-grey irises, one crooked mouth with small blunt teeth, brow ridge, a stalk tentacle rising from the top, a hooked arching tentacle on the right and a trailing curled tentacle on the left; a smaller second purple blob behind it on the left; dripping pink, salmon and orange living-ship interior with orange nodules, sticky web strands and a three-spoke fleshy hatch. No text, no frame.",
+    "turnaround": "Character turnaround model sheet of the single large purple blob alien, front, left side profile facing image-left and back views side by side on pure white, same height, orthographic, flat even studio lighting, soft contact shadow, thick deep body with real volume, tentacles held away from the body, wet glossy warty violet skin, fully visible, no text.",
+    "plate": "Photoreal wide 16:9 background plate of the living-ship interior: dripping wet pink, salmon and orange flesh walls with fibrous ribs, orange nodule clusters, sticky web strands, a round fleshy three-spoke hatch upper right, empty fleshy floor, warm humid light, slightly soft focus. No creature, no text."
+  },
+  "profile": "wet",
+  "notes": "Hero keeps both blobs as in the sprite; the turnaround models only the large one and gives it short stubby underside feet so it can rest on the ground (the sprite hides them). The cluster of eyes on the front and sides follows the sprite roughly; the exact eye count and positions on the hidden back and left side are invented."
+}

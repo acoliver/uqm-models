@@ -1,0 +1,27 @@
+{
+ "race": "spathi",
+ "voice": "/home/acoliver/projects/uqm/branch-1/sc2/content/addons/3dovoice/spathi/spathi-024.ogg",
+ "plate": "/home/acoliver/projects/uqm/branch-1/tmp/3d/races/spathi/plate.png",
+ "profile": "wet",
+ "camera": {
+  "fill": 1.45,
+  "lens": 40,
+  "elev": 0.05,
+  "aim_z": 0.28
+ },
+ "instances": [
+  {
+   "model": "/home/acoliver/projects/uqm/branch-1/tmp/3d/races/spathi/model.glb",
+   "anim": "/home/acoliver/projects/uqm/branch-1/tmp/3d/races/spathi/anim.json",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "width": 1.0,
+   "yaw": 0,
+   "speaker": true,
+   "seed": 7
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "race": "spathi",
+ "key": "THEN_ILWRATH",
+ "ogg": "/home/acoliver/projects/uqm/branch-1/sc2/content/addons/3dovoice/spathi/spathi-024.ogg",
+ "duration": 11.55,
+ "text": [
+  "Well, when they were pushing up into HyperSpace 18 years ago, we asked them that very question",
+  "and I think they said something to the effect of",
+  "`Real Soon'."
+ ],
+ "txt": "/home/acoliver/projects/uqm/branch-1/sc2/content/base/comm/spathi/spathi.txt",
+ "ts": "/home/acoliver/projects/uqm/branch-1/sc2/content/addons/3dovoice/spathi/spathi.ts"
+}

@@ -1,0 +1,14 @@
+{
+ "instances": [
+  {
+   "race": "druuge",
+   "speaker": true
+  }
+ ],
+ "camera": {
+  "fill": 0.85,
+  "lens": 35,
+  "elev": 0.1,
+  "aim_z": 0.05
+ }
+}

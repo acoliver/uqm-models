@@ -1,0 +1,12 @@
+{
+ "race": "vux",
+ "key": "ZEX_HELLO_3",
+ "ogg": "/home/acoliver/projects/uqm/branch-1/sc2/content/addons/3dovoice/vux/vux-002.ogg",
+ "duration": 8.63,
+ "text": [
+  "Captain! You are back so soon!",
+  "We had better be discreet (hee! hee!), or my countrymen will begin whispering about us."
+ ],
+ "txt": "/home/acoliver/projects/uqm/branch-1/sc2/content/base/comm/vux/vux.txt",
+ "ts": "/home/acoliver/projects/uqm/branch-1/sc2/content/addons/3dovoice/vux/vux.ts"
+}

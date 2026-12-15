@@ -1,0 +1,13 @@
+{
+ "race": "shofixti",
+ "key": "HOSTILE_KATANA_1",
+ "ogg": "/home/acoliver/projects/uqm/branch-1/sc2/content/addons/3dovoice/shofixti/shofixti-002.ogg",
+ "duration": 12.82,
+ "text": [
+  "I, Katana the Warrior, have travelled for long years through space, finally to come home",
+  "only to witness you blasting my brother to atoms!",
+  "Now you die!"
+ ],
+ "txt": "/home/acoliver/projects/uqm/branch-1/sc2/content/base/comm/shofixti/shofixti.txt",
+ "ts": "/home/acoliver/projects/uqm/branch-1/sc2/content/addons/3dovoice/shofixti/shofixti.ts"
+}

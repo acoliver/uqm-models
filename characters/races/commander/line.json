@@ -1,0 +1,12 @@
+{
+ "race": "commander",
+ "key": "GIVE_FUEL",
+ "ogg": "/home/acoliver/projects/uqm/branch-1/sc2/content/addons/3dovoice/commander/commander-001.ogg",
+ "duration": 7.35,
+ "text": [
+  "We do have a small amount of Starship fuel which is of no use to our power systems.",
+  "We will now transport 5 units to your vessel."
+ ],
+ "txt": "/home/acoliver/projects/uqm/branch-1/sc2/content/base/comm/commander/commander.txt",
+ "ts": "/home/acoliver/projects/uqm/branch-1/sc2/content/addons/3dovoice/commander/commander.ts"
+}

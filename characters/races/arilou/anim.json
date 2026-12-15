@@ -1,0 +1,152 @@
+{
+ "eyes": [
+  {
+   "name": "image_left_eye",
+   "x": 0.42,
+   "z": 0.78,
+   "r": 0.045,
+   "ry": 0.035,
+   "lid_rgb": [
+    0.3,
+    0.34,
+    0.055
+   ]
+  },
+  {
+   "name": "image_right_eye",
+   "x": 0.58,
+   "z": 0.78,
+   "r": 0.045,
+   "ry": 0.035,
+   "lid_rgb": [
+    0.3,
+    0.34,
+    0.055
+   ]
+  }
+ ],
+ "blink": "together",
+ "mouth": null,
+ "talk": [
+  "glow",
+  "parts"
+ ],
+ "parts": [
+  {
+   "name": "image_left_forearm_and_hand",
+   "anchor": [
+    0.135,
+    0.31
+   ],
+   "tip": [
+    0.43,
+    0.53
+   ],
+   "r": 0.105,
+   "motion": "sway",
+   "amp": 5,
+   "period_s": 2.8,
+   "slot": 17,
+   "talk": false
+  },
+  {
+   "name": "image_right_forearm_and_hand",
+   "anchor": [
+    0.865,
+    0.31
+   ],
+   "tip": [
+    0.57,
+    0.53
+   ],
+   "r": 0.105,
+   "motion": "sway",
+   "amp": 5,
+   "period_s": 2.8,
+   "slot": 18,
+   "talk": false
+  }
+ ],
+ "glows": [
+  {
+   "name": "yellow_green_orb_between_hands",
+   "x": 0.5,
+   "z": 0.49,
+   "r": 0.075,
+   "rgb": [
+    0.8,
+    1.0,
+    0.04
+   ],
+   "period_s": 1.2,
+   "talk": true,
+   "strength": 0.45,
+   "burst": true,
+   "burst_gain": 1.4
+  },
+  {
+   "name": "image_left_eye_eye_glow",
+   "x": 0.42,
+   "z": 0.78,
+   "r": 0.042075,
+   "rgb": [
+    1.0,
+    0.8,
+    0.05
+   ],
+   "period_s": 2.0,
+   "talk": false,
+   "burst": true,
+   "base": 0.0,
+   "burst_gain": 1.0,
+   "strength": 0.15
+  },
+  {
+   "name": "image_right_eye_eye_glow",
+   "x": 0.58,
+   "z": 0.78,
+   "r": 0.042075,
+   "rgb": [
+    1.0,
+    0.8,
+    0.05
+   ],
+   "period_s": 2.0,
+   "talk": false,
+   "burst": true,
+   "base": 0.0,
+   "burst_gain": 1.0,
+   "strength": 0.15
+  }
+ ],
+ "idle": {
+  "sway_deg": 1,
+  "breath": 0.008,
+  "pivot_z": 0.5
+ },
+ "jaw": {
+  "line": [
+   [
+    0.455,
+    0.704
+   ],
+   [
+    0.5,
+    0.697
+   ],
+   [
+    0.548,
+    0.704
+   ]
+  ],
+  "slit": 0.001,
+  "cavity": 0.025,
+  "depth": 0.05,
+  "chin_z": 0.655,
+  "x_pad": 0.02,
+  "hinge_depth": 0.1,
+  "open_deg": 7,
+  "snap_edge": false,
+  "hard_edge": true
+ }
+}

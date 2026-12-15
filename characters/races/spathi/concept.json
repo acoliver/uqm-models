@@ -1,0 +1,9 @@
+{
+  "prompts": {
+    "hero": "kept from the previous run (cropped portrait of the Spathi eye, hood and stalk, unchanged)",
+    "turnaround": "Character turnaround model sheet of the full-body Spathi on pure white: front, left side profile facing image-left, back. Tall soft glossy green cone-shaped mollusc body, wide at the base, rising into a thick green stalk; one big eye (grey-white ring, black outline, red iris) under a green hood-like shell cap; two thin jointed magenta arms with orange joints attached to the upper body, ending in small pincers; one broad slug-like abalone foot at the base. No legs, no boots, no back shell, no props.",
+    "plate": "kept from the previous run (unchanged)"
+  },
+  "profile": "wet",
+  "notes": "The old turnaround became an upright turtle with a back shell and two booted legs. The new one follows the full-body Spathi seen in the Safe Ones portrait: a cone-shaped green mollusc body on a single broad slug foot, a stalk topped by one red-iris eye under a green hood cap, and two thin jointed magenta arms with orange joints and pincers attached to the upper body. The review asked to remove the arms as cockpit machinery, but the Safe Ones portrait shows Spathi with their own jointed pincer arms, so they are kept as part of the body. The pose is upright rather than the timid, retracted pose the review suggested."
+}

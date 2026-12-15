@@ -1,0 +1,624 @@
+{
+ "ambient": [
+  {
+   "start": 4,
+   "frames": 3,
+   "flags": 4,
+   "flag_names": [
+    "yoyo"
+   ],
+   "frame_ticks": [
+    56,
+    28
+   ],
+   "restart_ticks": [
+    840,
+    2520
+   ],
+   "slot": 0
+  },
+  {
+   "start": 7,
+   "frames": 4,
+   "flags": 4,
+   "flag_names": [
+    "yoyo"
+   ],
+   "frame_ticks": [
+    56,
+    28
+   ],
+   "restart_ticks": [
+    8400,
+    2520
+   ],
+   "slot": 1
+  },
+  {
+   "start": 11,
+   "frames": 2,
+   "flags": 12,
+   "flag_names": [
+    "yoyo",
+    "wait_talking"
+   ],
+   "frame_ticks": [
+    112,
+    28
+   ],
+   "restart_ticks": [
+    8400,
+    2520
+   ],
+   "slot": 2
+  },
+  {
+   "start": 13,
+   "frames": 5,
+   "flags": 2,
+   "flag_names": [
+    "circular"
+   ],
+   "frame_ticks": [
+    70,
+    0
+   ],
+   "restart_ticks": [
+    70,
+    0
+   ],
+   "slot": 3
+  },
+  {
+   "start": 18,
+   "frames": 2,
+   "flags": 1,
+   "flag_names": [
+    "random"
+   ],
+   "frame_ticks": [
+    112,
+    28
+   ],
+   "restart_ticks": [
+    8400,
+    2520
+   ],
+   "slot": 4
+  },
+  {
+   "start": 20,
+   "frames": 2,
+   "flags": 1,
+   "flag_names": [
+    "random"
+   ],
+   "frame_ticks": [
+    112,
+    28
+   ],
+   "restart_ticks": [
+    8400,
+    2520
+   ],
+   "slot": 5
+  },
+  {
+   "start": 22,
+   "frames": 3,
+   "flags": 1,
+   "flag_names": [
+    "random"
+   ],
+   "frame_ticks": [
+    112,
+    28
+   ],
+   "restart_ticks": [
+    8400,
+    2520
+   ],
+   "slot": 6
+  },
+  {
+   "start": 25,
+   "frames": 2,
+   "flags": 1,
+   "flag_names": [
+    "random"
+   ],
+   "frame_ticks": [
+    112,
+    28
+   ],
+   "restart_ticks": [
+    8400,
+    2520
+   ],
+   "slot": 7
+  },
+  {
+   "start": 27,
+   "frames": 3,
+   "flags": 4,
+   "flag_names": [
+    "yoyo"
+   ],
+   "frame_ticks": [
+    112,
+    28
+   ],
+   "restart_ticks": [
+    8400,
+    2520
+   ],
+   "slot": 8
+  },
+  {
+   "start": 30,
+   "frames": 2,
+   "flags": 1,
+   "flag_names": [
+    "random"
+   ],
+   "frame_ticks": [
+    112,
+    28
+   ],
+   "restart_ticks": [
+    8400,
+    2520
+   ],
+   "slot": 9
+  },
+  {
+   "start": 32,
+   "frames": 2,
+   "flags": 1,
+   "flag_names": [
+    "random"
+   ],
+   "frame_ticks": [
+    112,
+    28
+   ],
+   "restart_ticks": [
+    8400,
+    2520
+   ],
+   "slot": 10
+  },
+  {
+   "start": 34,
+   "frames": 2,
+   "flags": 1,
+   "flag_names": [
+    "random"
+   ],
+   "frame_ticks": [
+    112,
+    28
+   ],
+   "restart_ticks": [
+    8400,
+    2520
+   ],
+   "slot": 11
+  },
+  {
+   "start": 36,
+   "frames": 2,
+   "flags": 1,
+   "flag_names": [
+    "random"
+   ],
+   "frame_ticks": [
+    112,
+    28
+   ],
+   "restart_ticks": [
+    8400,
+    2520
+   ],
+   "slot": 12
+  },
+  {
+   "start": 38,
+   "frames": 2,
+   "flags": 1,
+   "flag_names": [
+    "random"
+   ],
+   "frame_ticks": [
+    112,
+    28
+   ],
+   "restart_ticks": [
+    8400,
+    2520
+   ],
+   "slot": 13
+  },
+  {
+   "start": 40,
+   "frames": 2,
+   "flags": 1,
+   "flag_names": [
+    "random"
+   ],
+   "frame_ticks": [
+    112,
+    28
+   ],
+   "restart_ticks": [
+    8400,
+    2520
+   ],
+   "slot": 14
+  },
+  {
+   "start": 42,
+   "frames": 3,
+   "flags": 4,
+   "flag_names": [
+    "yoyo"
+   ],
+   "frame_ticks": [
+    112,
+    28
+   ],
+   "restart_ticks": [
+    8400,
+    2520
+   ],
+   "slot": 15
+  }
+ ],
+ "num_animations": 16,
+ "talk": {
+  "start": 1,
+  "frames": 3,
+  "flags": 0,
+  "flag_names": [],
+  "frame_ticks": [
+   42,
+   42
+  ],
+  "restart_ticks": [
+   98,
+   420
+  ]
+ },
+ "transition": {
+  "start": 0,
+  "frames": 0,
+  "flags": 0,
+  "flag_names": [],
+  "frame_ticks": [
+   0,
+   0
+  ],
+  "restart_ticks": [
+   0,
+   0
+  ]
+ },
+ "module": "utwig.rs",
+ "frames": [
+  {
+   "file": "utwig-000.png",
+   "x": 0,
+   "y": 0,
+   "w": 243,
+   "h": 107
+  },
+  {
+   "file": "utwig-001.png",
+   "x": 88,
+   "y": 28,
+   "w": 65,
+   "h": 28
+  },
+  {
+   "file": "utwig-002.png",
+   "x": 88,
+   "y": 28,
+   "w": 65,
+   "h": 28
+  },
+  {
+   "file": "utwig-003.png",
+   "x": 88,
+   "y": 28,
+   "w": 65,
+   "h": 28
+  },
+  {
+   "file": "utwig-004.png",
+   "x": 116,
+   "y": 76,
+   "w": 13,
+   "h": 8
+  },
+  {
+   "file": "utwig-005.png",
+   "x": 116,
+   "y": 76,
+   "w": 13,
+   "h": 8
+  },
+  {
+   "file": "utwig-006.png",
+   "x": 116,
+   "y": 76,
+   "w": 13,
+   "h": 8
+  },
+  {
+   "file": "utwig-007.png",
+   "x": 106,
+   "y": 26,
+   "w": 31,
+   "h": 7
+  },
+  {
+   "file": "utwig-008.png",
+   "x": 106,
+   "y": 26,
+   "w": 31,
+   "h": 7
+  },
+  {
+   "file": "utwig-009.png",
+   "x": 106,
+   "y": 26,
+   "w": 31,
+   "h": 7
+  },
+  {
+   "file": "utwig-010.png",
+   "x": 106,
+   "y": 26,
+   "w": 31,
+   "h": 7
+  },
+  {
+   "file": "utwig-011.png",
+   "x": 101,
+   "y": 17,
+   "w": 42,
+   "h": 24
+  },
+  {
+   "file": "utwig-012.png",
+   "x": 101,
+   "y": 17,
+   "w": 42,
+   "h": 24
+  },
+  {
+   "file": "utwig-013.png",
+   "x": 0,
+   "y": 64,
+   "w": 243,
+   "h": 43
+  },
+  {
+   "file": "utwig-014.png",
+   "x": 0,
+   "y": 64,
+   "w": 243,
+   "h": 43
+  },
+  {
+   "file": "utwig-015.png",
+   "x": 0,
+   "y": 64,
+   "w": 243,
+   "h": 43
+  },
+  {
+   "file": "utwig-016.png",
+   "x": 0,
+   "y": 64,
+   "w": 243,
+   "h": 43
+  },
+  {
+   "file": "utwig-017.png",
+   "x": 0,
+   "y": 64,
+   "w": 243,
+   "h": 43
+  },
+  {
+   "file": "utwig-018.png",
+   "x": 142,
+   "y": 1,
+   "w": 5,
+   "h": 4
+  },
+  {
+   "file": "utwig-019.png",
+   "x": 142,
+   "y": 1,
+   "w": 5,
+   "h": 4
+  },
+  {
+   "file": "utwig-020.png",
+   "x": 157,
+   "y": 11,
+   "w": 6,
+   "h": 4
+  },
+  {
+   "file": "utwig-021.png",
+   "x": 157,
+   "y": 11,
+   "w": 6,
+   "h": 4
+  },
+  {
+   "file": "utwig-022.png",
+   "x": 152,
+   "y": 22,
+   "w": 7,
+   "h": 11
+  },
+  {
+   "file": "utwig-023.png",
+   "x": 152,
+   "y": 22,
+   "w": 7,
+   "h": 11
+  },
+  {
+   "file": "utwig-024.png",
+   "x": 152,
+   "y": 22,
+   "w": 7,
+   "h": 11
+  },
+  {
+   "file": "utwig-025.png",
+   "x": 173,
+   "y": 31,
+   "w": 7,
+   "h": 4
+  },
+  {
+   "file": "utwig-026.png",
+   "x": 173,
+   "y": 31,
+   "w": 7,
+   "h": 4
+  },
+  {
+   "file": "utwig-027.png",
+   "x": 169,
+   "y": 34,
+   "w": 7,
+   "h": 5
+  },
+  {
+   "file": "utwig-028.png",
+   "x": 169,
+   "y": 34,
+   "w": 7,
+   "h": 5
+  },
+  {
+   "file": "utwig-029.png",
+   "x": 169,
+   "y": 34,
+   "w": 7,
+   "h": 5
+  },
+  {
+   "file": "utwig-030.png",
+   "x": 155,
+   "y": 51,
+   "w": 13,
+   "h": 7
+  },
+  {
+   "file": "utwig-031.png",
+   "x": 155,
+   "y": 51,
+   "w": 13,
+   "h": 7
+  },
+  {
+   "file": "utwig-032.png",
+   "x": 95,
+   "y": 8,
+   "w": 9,
+   "h": 8
+  },
+  {
+   "file": "utwig-033.png",
+   "x": 95,
+   "y": 8,
+   "w": 9,
+   "h": 8
+  },
+  {
+   "file": "utwig-034.png",
+   "x": 82,
+   "y": 58,
+   "w": 12,
+   "h": 7
+  },
+  {
+   "file": "utwig-035.png",
+   "x": 82,
+   "y": 58,
+   "w": 12,
+   "h": 7
+  },
+  {
+   "file": "utwig-036.png",
+   "x": 61,
+   "y": 22,
+   "w": 8,
+   "h": 6
+  },
+  {
+   "file": "utwig-037.png",
+   "x": 61,
+   "y": 22,
+   "w": 8,
+   "h": 6
+  },
+  {
+   "file": "utwig-038.png",
+   "x": 90,
+   "y": 55,
+   "w": 10,
+   "h": 5
+  },
+  {
+   "file": "utwig-039.png",
+   "x": 90,
+   "y": 55,
+   "w": 10,
+   "h": 5
+  },
+  {
+   "file": "utwig-040.png",
+   "x": 76,
+   "y": 26,
+   "w": 17,
+   "h": 5
+  },
+  {
+   "file": "utwig-041.png",
+   "x": 76,
+   "y": 26,
+   "w": 17,
+   "h": 5
+  },
+  {
+   "file": "utwig-042.png",
+   "x": 76,
+   "y": 10,
+   "w": 9,
+   "h": 6
+  },
+  {
+   "file": "utwig-043.png",
+   "x": 76,
+   "y": 10,
+   "w": 9,
+   "h": 6
+  },
+  {
+   "file": "utwig-044.png",
+   "x": 76,
+   "y": 10,
+   "w": 9,
+   "h": 6
+  }
+ ]
+}

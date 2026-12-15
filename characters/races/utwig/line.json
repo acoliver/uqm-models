@@ -1,0 +1,12 @@
+{
+ "race": "utwig",
+ "key": "HOSTILE_SPACE_HELLO_2",
+ "ogg": "/home/acoliver/projects/uqm/branch-1/sc2/content/addons/3dovoice/utwig/utwig-003.ogg",
+ "duration": 12.95,
+ "text": [
+  "You have caught us in a private, dark moment.",
+  "We must guarantee your silence with your complete and total destruction."
+ ],
+ "txt": "/home/acoliver/projects/uqm/branch-1/sc2/content/base/comm/utwig/utwig.txt",
+ "ts": "/home/acoliver/projects/uqm/branch-1/sc2/content/addons/3dovoice/utwig/utwig.ts"
+}

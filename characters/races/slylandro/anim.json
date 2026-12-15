@@ -1,0 +1,240 @@
+{
+ "eyes": [],
+ "blink": "none",
+ "mouth": null,
+ "talk": [
+  "glow",
+  "parts"
+ ],
+ "parts": [
+  {
+   "name": "image_left_upper_lobe",
+   "anchor": [
+    0.285,
+    0.675
+   ],
+   "tip": [
+    0.345,
+    0.565
+   ],
+   "r": 0.08,
+   "motion": "sway",
+   "amp": 3,
+   "period_s": 3.84,
+   "slot": 12,
+   "talk": true
+  },
+  {
+   "name": "image_right_upper_lobe",
+   "anchor": [
+    0.715,
+    0.675
+   ],
+   "tip": [
+    0.665,
+    0.565
+   ],
+   "r": 0.08,
+   "motion": "sway",
+   "amp": 3,
+   "period_s": 4.32,
+   "slot": 12,
+   "talk": true
+  },
+  {
+   "name": "image_left_lower_lobe",
+   "anchor": [
+    0.335,
+    0.405
+   ],
+   "tip": [
+    0.245,
+    0.285
+   ],
+   "r": 0.09,
+   "motion": "sway",
+   "amp": 3,
+   "period_s": 4.64,
+   "slot": 12,
+   "talk": true
+  },
+  {
+   "name": "image_right_lower_lobe",
+   "anchor": [
+    0.665,
+    0.405
+   ],
+   "tip": [
+    0.755,
+    0.285
+   ],
+   "r": 0.09,
+   "motion": "sway",
+   "amp": 3,
+   "period_s": 4.960000000000001,
+   "slot": 12,
+   "talk": true
+  },
+  {
+   "name": "central_lower_lobe",
+   "anchor": [
+    0.5,
+    0.3
+   ],
+   "tip": [
+    0.5,
+    0.205
+   ],
+   "r": 0.07,
+   "motion": "sway",
+   "amp": 3,
+   "period_s": 4.16,
+   "slot": 12,
+   "talk": true
+  },
+  {
+   "name": "lowest_lobe",
+   "anchor": [
+    0.49,
+    0.14
+   ],
+   "tip": [
+    0.49,
+    0.095
+   ],
+   "r": 0.045,
+   "motion": "sway",
+   "amp": 3,
+   "period_s": 5.28,
+   "slot": 12,
+   "talk": true
+  }
+ ],
+ "glows": [
+  {
+   "name": "central_white_core",
+   "x": 0.5,
+   "z": 0.445,
+   "r": 0.1,
+   "rgb": [
+    0.82,
+    0.92,
+    1.0
+   ],
+   "period_s": 2.6,
+   "talk": true,
+   "strength": 0.7
+  },
+  {
+   "name": "upper_internal_light",
+   "x": 0.5,
+   "z": 0.7,
+   "r": 0.05,
+   "rgb": [
+    1.0,
+    0.84,
+    0.48
+   ],
+   "period_s": 2.3,
+   "talk": true,
+   "strength": 0.7
+  },
+  {
+   "name": "image_left_upper_lobe_light",
+   "x": 0.335,
+   "z": 0.575,
+   "r": 0.035,
+   "rgb": [
+    1.0,
+    0.86,
+    0.54
+   ],
+   "period_s": 2.4,
+   "talk": true,
+   "strength": 0.7
+  },
+  {
+   "name": "image_right_upper_lobe_light",
+   "x": 0.665,
+   "z": 0.575,
+   "r": 0.035,
+   "rgb": [
+    1.0,
+    0.86,
+    0.54
+   ],
+   "period_s": 2.7,
+   "talk": true,
+   "strength": 0.7
+  },
+  {
+   "name": "image_left_lower_lobe_light",
+   "x": 0.245,
+   "z": 0.315,
+   "r": 0.045,
+   "rgb": [
+    1.0,
+    0.78,
+    0.4
+   ],
+   "period_s": 2.9,
+   "talk": true,
+   "strength": 0.7
+  },
+  {
+   "name": "image_right_lower_lobe_light",
+   "x": 0.755,
+   "z": 0.315,
+   "r": 0.045,
+   "rgb": [
+    1.0,
+    0.78,
+    0.4
+   ],
+   "period_s": 3.1,
+   "talk": true,
+   "strength": 0.7
+  },
+  {
+   "name": "central_lower_lobe_light",
+   "x": 0.5,
+   "z": 0.215,
+   "r": 0.04,
+   "rgb": [
+    1.0,
+    0.84,
+    0.48
+   ],
+   "period_s": 2.6,
+   "talk": true,
+   "strength": 0.7
+  }
+ ],
+ "idle": {
+  "sway_deg": 1.0,
+  "breath": 0.004,
+  "pivot_z": 0.5,
+  "float": 0.01,
+  "float_period_s": 5.0
+ },
+ "material": {
+  "crystal": {
+   "all": true,
+   "rgb": [
+    0.95,
+    0.93,
+    0.9
+   ],
+   "glow_rgb": [
+    1.0,
+    0.9,
+    0.75
+   ],
+   "inner_glow": 0.15,
+   "roughness": 0.0,
+   "ior": 1.45,
+   "coat": 0.5,
+   "specular": 0.5
+  }
+ }
+}

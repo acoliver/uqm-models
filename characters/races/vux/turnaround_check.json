@@ -1,0 +1,7 @@
+{
+  "verdict": "fix",
+  "problems": [
+    "The tentacle arms hang down beside a narrow standing body, losing the sprite's defining broad silhouette with arms extended sideways and bent into large curls."
+  ],
+  "fix_instructions": "Regenerate exactly three complete views ordered front, image-left-facing profile, back on pure white. Match the sprite's tentacle-arm pose: extend the upper arms outward near shoulder height, with large bent and curled distal tentacles rather than both arms dangling beside the robe. Preserve the single large forward-visible eye, head tendrils, and hanging facial appendages. Show the same pose consistently in all three views, with every tentacle tip inside the frame. Keep the creature alone without its console, chair, floor, or other props."
+}

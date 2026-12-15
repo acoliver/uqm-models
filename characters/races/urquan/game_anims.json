@@ -1,0 +1,412 @@
+{
+ "ambient": [
+  {
+   "start": 7,
+   "frames": 6,
+   "flags": 2,
+   "flag_names": [
+    "circular"
+   ],
+   "frame_ticks": [
+    84,
+    0
+   ],
+   "restart_ticks": [
+    84,
+    0
+   ],
+   "slot": 0
+  },
+  {
+   "start": 13,
+   "frames": 3,
+   "flags": 4,
+   "flag_names": [
+    "yoyo"
+   ],
+   "frame_ticks": [
+    42,
+    0
+   ],
+   "restart_ticks": [
+    840,
+    2520
+   ],
+   "slot": 1
+  },
+  {
+   "start": 16,
+   "frames": 3,
+   "flags": 4,
+   "flag_names": [
+    "yoyo"
+   ],
+   "frame_ticks": [
+    42,
+    0
+   ],
+   "restart_ticks": [
+    840,
+    2520
+   ],
+   "slot": 2
+  },
+  {
+   "start": 19,
+   "frames": 3,
+   "flags": 4,
+   "flag_names": [
+    "yoyo"
+   ],
+   "frame_ticks": [
+    42,
+    0
+   ],
+   "restart_ticks": [
+    840,
+    2520
+   ],
+   "slot": 3
+  }
+ ],
+ "num_animations": 7,
+ "talk": {
+  "start": 2,
+  "frames": 5,
+  "flags": 0,
+  "flag_names": [],
+  "frame_ticks": [
+   56,
+   0
+  ],
+  "restart_ticks": [
+   70,
+   0
+  ]
+ },
+ "transition": {
+  "start": 1,
+  "frames": 2,
+  "flags": 0,
+  "flag_names": [],
+  "frame_ticks": [
+   140,
+   0
+  ],
+  "restart_ticks": [
+   0,
+   0
+  ]
+ },
+ "module": "urquan.rs",
+ "frames": [
+  {
+   "file": "urquan-000.png",
+   "x": 0,
+   "y": 0,
+   "w": 243,
+   "h": 107
+  },
+  {
+   "file": "urquan-001.png",
+   "x": 175,
+   "y": 70,
+   "w": 67,
+   "h": 36
+  },
+  {
+   "file": "urquan-002.png",
+   "x": 175,
+   "y": 70,
+   "w": 67,
+   "h": 36
+  },
+  {
+   "file": "urquan-003.png",
+   "x": 175,
+   "y": 70,
+   "w": 67,
+   "h": 36
+  },
+  {
+   "file": "urquan-004.png",
+   "x": 175,
+   "y": 70,
+   "w": 67,
+   "h": 36
+  },
+  {
+   "file": "urquan-005.png",
+   "x": 175,
+   "y": 70,
+   "w": 67,
+   "h": 36
+  },
+  {
+   "file": "urquan-006.png",
+   "x": 175,
+   "y": 70,
+   "w": 67,
+   "h": 36
+  },
+  {
+   "file": "urquan-007.png",
+   "x": 100,
+   "y": 74,
+   "w": 39,
+   "h": 29
+  },
+  {
+   "file": "urquan-008.png",
+   "x": 100,
+   "y": 74,
+   "w": 39,
+   "h": 29
+  },
+  {
+   "file": "urquan-009.png",
+   "x": 100,
+   "y": 74,
+   "w": 39,
+   "h": 29
+  },
+  {
+   "file": "urquan-010.png",
+   "x": 100,
+   "y": 74,
+   "w": 39,
+   "h": 29
+  },
+  {
+   "file": "urquan-011.png",
+   "x": 100,
+   "y": 74,
+   "w": 39,
+   "h": 29
+  },
+  {
+   "file": "urquan-012.png",
+   "x": 100,
+   "y": 74,
+   "w": 39,
+   "h": 29
+  },
+  {
+   "file": "urquan-013.png",
+   "x": 92,
+   "y": 50,
+   "w": 11,
+   "h": 8
+  },
+  {
+   "file": "urquan-014.png",
+   "x": 92,
+   "y": 50,
+   "w": 11,
+   "h": 8
+  },
+  {
+   "file": "urquan-015.png",
+   "x": 92,
+   "y": 50,
+   "w": 11,
+   "h": 8
+  },
+  {
+   "file": "urquan-016.png",
+   "x": 116,
+   "y": 24,
+   "w": 10,
+   "h": 8
+  },
+  {
+   "file": "urquan-017.png",
+   "x": 116,
+   "y": 24,
+   "w": 10,
+   "h": 8
+  },
+  {
+   "file": "urquan-018.png",
+   "x": 116,
+   "y": 24,
+   "w": 10,
+   "h": 8
+  },
+  {
+   "file": "urquan-019.png",
+   "x": 138,
+   "y": 50,
+   "w": 10,
+   "h": 9
+  },
+  {
+   "file": "urquan-020.png",
+   "x": 138,
+   "y": 50,
+   "w": 10,
+   "h": 9
+  },
+  {
+   "file": "urquan-021.png",
+   "x": 138,
+   "y": 50,
+   "w": 10,
+   "h": 9
+  },
+  {
+   "file": "urquan-022.png",
+   "x": 86,
+   "y": 22,
+   "w": 24,
+   "h": 21
+  },
+  {
+   "file": "urquan-023.png",
+   "x": 86,
+   "y": 22,
+   "w": 24,
+   "h": 21
+  },
+  {
+   "file": "urquan-024.png",
+   "x": 86,
+   "y": 22,
+   "w": 24,
+   "h": 21
+  },
+  {
+   "file": "urquan-025.png",
+   "x": 86,
+   "y": 22,
+   "w": 24,
+   "h": 21
+  },
+  {
+   "file": "urquan-026.png",
+   "x": 86,
+   "y": 22,
+   "w": 24,
+   "h": 21
+  },
+  {
+   "file": "urquan-027.png",
+   "x": 86,
+   "y": 22,
+   "w": 24,
+   "h": 21
+  },
+  {
+   "file": "urquan-028.png",
+   "x": 86,
+   "y": 22,
+   "w": 24,
+   "h": 21
+  },
+  {
+   "file": "urquan-029.png",
+   "x": 131,
+   "y": 22,
+   "w": 24,
+   "h": 21
+  },
+  {
+   "file": "urquan-030.png",
+   "x": 131,
+   "y": 22,
+   "w": 24,
+   "h": 21
+  },
+  {
+   "file": "urquan-031.png",
+   "x": 131,
+   "y": 22,
+   "w": 24,
+   "h": 21
+  },
+  {
+   "file": "urquan-032.png",
+   "x": 131,
+   "y": 22,
+   "w": 24,
+   "h": 21
+  },
+  {
+   "file": "urquan-033.png",
+   "x": 131,
+   "y": 22,
+   "w": 24,
+   "h": 21
+  },
+  {
+   "file": "urquan-034.png",
+   "x": 131,
+   "y": 22,
+   "w": 24,
+   "h": 21
+  },
+  {
+   "file": "urquan-035.png",
+   "x": 131,
+   "y": 22,
+   "w": 24,
+   "h": 21
+  },
+  {
+   "file": "urquan-036.png",
+   "x": 108,
+   "y": 43,
+   "w": 25,
+   "h": 20
+  },
+  {
+   "file": "urquan-037.png",
+   "x": 108,
+   "y": 43,
+   "w": 25,
+   "h": 20
+  },
+  {
+   "file": "urquan-038.png",
+   "x": 108,
+   "y": 43,
+   "w": 25,
+   "h": 20
+  },
+  {
+   "file": "urquan-039.png",
+   "x": 108,
+   "y": 43,
+   "w": 25,
+   "h": 20
+  },
+  {
+   "file": "urquan-040.png",
+   "x": 108,
+   "y": 43,
+   "w": 25,
+   "h": 20
+  },
+  {
+   "file": "urquan-041.png",
+   "x": 108,
+   "y": 43,
+   "w": 25,
+   "h": 20
+  },
+  {
+   "file": "urquan-042.png",
+   "x": 108,
+   "y": 43,
+   "w": 25,
+   "h": 20
+  },
+  {
+   "file": "urquan-043.png",
+   "x": 108,
+   "y": 43,
+   "w": 25,
+   "h": 20
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "instances": [
+  {
+   "race": "vux",
+   "speaker": true
+  }
+ ],
+ "camera": {
+  "fill": 1.25,
+  "lens": 35,
+  "elev": 0.25,
+  "plate_strength": 0.4,
+  "table": {
+   "width": 0.85,
+   "height": 0.38,
+   "rgb": [
+    0.45,
+    0.03,
+    0.03
+   ],
+   "rim_rgb": [
+    0.85,
+    0.6,
+    0.22
+   ],
+   "roughness": 0.5
+  },
+  "aim_z": 0.12
+ }
+}

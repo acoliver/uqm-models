@@ -1,0 +1,12 @@
+{
+ "race": "pkunk",
+ "key": "FRIENDLY_SPACE_HELLO_7",
+ "ogg": "/home/acoliver/projects/uqm/branch-1/sc2/content/addons/3dovoice/pkunk/pkunk-011.ogg",
+ "duration": 8.34,
+ "text": [
+  "Hello human! We are warm and fuzzy with the news of your return.",
+  "What wisdom do you seek today?"
+ ],
+ "txt": "/home/acoliver/projects/uqm/branch-1/sc2/content/base/comm/pkunk/pkunk.txt",
+ "ts": "/home/acoliver/projects/uqm/branch-1/sc2/content/addons/3dovoice/pkunk/pkunk.ts"
+}

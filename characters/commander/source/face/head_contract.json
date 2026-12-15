@@ -1,0 +1,421 @@
+{
+ "status": "NOT_DELIVERABLE",
+ "target": "t6 (ictf/cmd/t6_*.png) recipe from tools/ict_face.py cmd_show",
+ "source_blend": "/home/acoliver/projects/uqm/branch-1/tmp/3d/scratch/ictf/cmd/head.blend",
+ "source_texture": "/home/acoliver/projects/uqm/branch-1/tmp/3d/races/commander/fit/hero_face.png",
+ "texture_packed_sha256": "a8d9757c0ac3d9de85d1f86f6c2f89d41a2c1c5a82c2f16b68e3343ed512092a",
+ "head_object": "ICT.head",
+ "root_empty": "T6_HEAD_ROOT",
+ "mesh_vertices": 23823,
+ "shape_key_blocks": [
+  "Basis",
+  "browDown_L",
+  "browDown_R",
+  "browInnerUp_L",
+  "browInnerUp_R",
+  "browOuterUp_L",
+  "browOuterUp_R",
+  "cheekPuff_L",
+  "cheekPuff_R",
+  "cheekSquint_L",
+  "cheekSquint_R",
+  "eyeBlink_L",
+  "eyeBlink_R",
+  "eyeLookDown_L",
+  "eyeLookDown_R",
+  "eyeLookIn_L",
+  "eyeLookIn_R",
+  "eyeLookOut_L",
+  "eyeLookOut_R",
+  "eyeLookUp_L",
+  "eyeLookUp_R",
+  "eyeSquint_L",
+  "eyeSquint_R",
+  "eyeWide_L",
+  "eyeWide_R",
+  "jawForward",
+  "jawLeft",
+  "jawOpen",
+  "jawRight",
+  "mouthClose",
+  "mouthDimple_L",
+  "mouthDimple_R",
+  "mouthFrown_L",
+  "mouthFrown_R",
+  "mouthFunnel",
+  "mouthLeft",
+  "mouthLowerDown_L",
+  "mouthLowerDown_R",
+  "mouthPress_L",
+  "mouthPress_R",
+  "mouthPucker",
+  "mouthRight",
+  "mouthRollLower",
+  "mouthRollUpper",
+  "mouthShrugLower",
+  "mouthShrugUpper",
+  "mouthSmile_L",
+  "mouthSmile_R",
+  "mouthStretch_L",
+  "mouthStretch_R",
+  "mouthUpperUp_L",
+  "mouthUpperUp_R",
+  "noseSneer_L",
+  "noseSneer_R"
+ ],
+ "neutral": "all 53 expression key values 0.0 (Basis only); verified equal to source saved state",
+ "materials": [
+  "skin",
+  "socket",
+  "gums",
+  "teeth",
+  "eye",
+  "lash"
+ ],
+ "uv_layers": [
+  "UVMap",
+  "photo"
+ ],
+ "hair": "none as geometry: scalp hair is painted in hero_face.png; no hair object exists in the source",
+ "landmarks": {
+  "units": "metres, head-local (ICT.head local == T6_HEAD_ROOT local at identity), +Z up, subject faces -Y",
+  "eyeball_center_L_key_side": [
+   0.03220694548491934,
+   -0.0814208572077903,
+   0.03580682990111553
+  ],
+  "eyeball_center_R_key_side": [
+   -0.031959739106760664,
+   -0.0815354671281804,
+   0.03551654310624121
+  ],
+  "eye_ball_center_x_negative": [
+   -0.031959739106760664,
+   -0.0815354671281804,
+   0.03551654310624121
+  ],
+  "eye_ball_center_x_positive": [
+   0.03220694548491934,
+   -0.0814208572077903,
+   0.03580682990111553
+  ],
+  "iris_center_x_negative": [
+   -0.03198664871044457,
+   -0.0816399495722726,
+   0.03549981279298663
+  ],
+  "iris_center_x_positive": [
+   0.03223476612009108,
+   -0.0815256951469928,
+   0.03579138702712953
+  ],
+  "eye_midpoint": [
+   0.0001236031890793389,
+   -0.08147816216798534,
+   0.03566168650367837
+  ],
+  "interocular_distance": 0.0641674435624895,
+  "nose_tip": [
+   5.957722351013217e-06,
+   -0.13661585748195648,
+   -0.0036966518964618444
+  ],
+  "mouth_socket_center": [
+   8.263118262573765e-05,
+   -0.08246400470040623,
+   -0.027743036141474206
+  ],
+  "teeth_bbox": [
+   [
+    -0.034382209181785583,
+    -0.10800446569919586,
+    -0.05978116765618324
+   ],
+   [
+    0.03435752913355827,
+    -0.04811030626296997,
+    -0.003739014035090804
+   ]
+  ],
+  "chin_lowest_z_midline": -0.04760435223579407,
+  "face_bbox": [
+   [
+    -0.09329073876142502,
+    -0.13661585748195648,
+    -0.15659277141094208
+   ],
+   [
+    0.09353376924991608,
+    0.03915315493941307,
+    0.12054883688688278
+   ]
+  ],
+  "whole_mesh_bbox": [
+   [
+    -0.12770521640777588,
+    -0.13661585748195648,
+    -0.19045023620128632
+   ],
+   [
+    0.12675544619560242,
+    0.1076127141714096,
+    0.1481088250875473
+   ]
+  ],
+  "narrowest_neck_slice_within_20cm_below_chin": {
+   "z": -0.0576,
+   "midline_front_back_y": [
+    -0.1088,
+    0.0708
+   ],
+   "x_center": -0.0002,
+   "y_center": -0.019,
+   "half_width_x": 0.0641,
+   "half_depth_y": 0.0898,
+   "nverts": 226
+  },
+  "head_neck_slices_below_chin": [
+   {
+    "z": -0.0476,
+    "midline_front_back_y": [
+     -0.1165,
+     0.0704
+    ],
+    "x_center": -0.0003,
+    "y_center": -0.023,
+    "half_width_x": 0.0646,
+    "half_depth_y": 0.0934,
+    "nverts": 270
+   },
+   {
+    "z": -0.0576,
+    "midline_front_back_y": [
+     -0.1088,
+     0.0708
+    ],
+    "x_center": -0.0002,
+    "y_center": -0.019,
+    "half_width_x": 0.0641,
+    "half_depth_y": 0.0898,
+    "nverts": 226
+   },
+   {
+    "z": -0.0676,
+    "midline_front_back_y": [
+     -0.109,
+     0.073
+    ],
+    "x_center": -0.0011,
+    "y_center": -0.018,
+    "half_width_x": 0.065,
+    "half_depth_y": 0.091,
+    "nverts": 210
+   },
+   {
+    "z": -0.0776,
+    "midline_front_back_y": [
+     -0.1036,
+     0.0768
+    ],
+    "x_center": -0.0009,
+    "y_center": -0.0134,
+    "half_width_x": 0.0766,
+    "half_depth_y": 0.0902,
+    "nverts": 248
+   },
+   {
+    "z": -0.0876,
+    "midline_front_back_y": [
+     -0.0602,
+     0.0816
+    ],
+    "x_center": -0.0004,
+    "y_center": 0.012,
+    "half_width_x": 0.0939,
+    "half_depth_y": 0.0722,
+    "nverts": 126
+   },
+   {
+    "z": -0.0976,
+    "midline_front_back_y": [
+     -0.0556,
+     0.0868
+    ],
+    "x_center": -0.0005,
+    "y_center": 0.018,
+    "half_width_x": 0.1145,
+    "half_depth_y": 0.0736,
+    "nverts": 100
+   },
+   {
+    "z": -0.1076,
+    "midline_front_back_y": [
+     -0.0473,
+     0.0926
+    ],
+    "x_center": -0.0005,
+    "y_center": 0.0271,
+    "half_width_x": 0.1272,
+    "half_depth_y": 0.0744,
+    "nverts": 85
+   },
+   {
+    "z": -0.1176,
+    "midline_front_back_y": [
+     -0.0405,
+     0.0983
+    ],
+    "x_center": -0.0004,
+    "y_center": 0.0328,
+    "half_width_x": 0.1272,
+    "half_depth_y": 0.0733,
+    "nverts": 68
+   },
+   {
+    "z": -0.1276,
+    "midline_front_back_y": [
+     -0.0338,
+     -0.0305
+    ],
+    "x_center": -0.0004,
+    "y_center": 0.0369,
+    "half_width_x": 0.1253,
+    "half_depth_y": 0.0707,
+    "nverts": 68
+   },
+   {
+    "z": -0.1376,
+    "midline_front_back_y": [
+     -0.0282,
+     0.1052
+    ],
+    "x_center": -0.0004,
+    "y_center": 0.0377,
+    "half_width_x": 0.1223,
+    "half_depth_y": 0.0675,
+    "nverts": 87
+   },
+   {
+    "z": -0.1476,
+    "midline_front_back_y": [
+     -0.0298,
+     -0.0263
+    ],
+    "x_center": 0.002,
+    "y_center": -0.0145,
+    "half_width_x": 0.1165,
+    "half_depth_y": 0.0165,
+    "nverts": 99
+   },
+   {
+    "z": -0.1576,
+    "midline_front_back_y": [
+     -0.0329,
+     -0.0293
+    ],
+    "x_center": -0.0001,
+    "y_center": -0.0226,
+    "half_width_x": 0.1092,
+    "half_depth_y": 0.0118,
+    "nverts": 76
+   },
+   {
+    "z": -0.1676,
+    "midline_front_back_y": [
+     -0.0367,
+     -0.034
+    ],
+    "x_center": -0.0001,
+    "y_center": -0.0275,
+    "half_width_x": 0.1032,
+    "half_depth_y": 0.0118,
+    "nverts": 57
+   },
+   {
+    "z": -0.1776,
+    "midline_front_back_y": [
+     -0.0408,
+     -0.0377
+    ],
+    "x_center": -0.0001,
+    "y_center": -0.0317,
+    "half_width_x": 0.0968,
+    "half_depth_y": 0.0115,
+    "nverts": 46
+   },
+   {
+    "z": -0.1876,
+    "midline_front_back_y": [
+     -0.0437,
+     -0.0404
+    ],
+    "x_center": -0.0003,
+    "y_center": -0.0374,
+    "half_width_x": 0.0784,
+    "half_depth_y": 0.0073,
+    "nverts": 25
+   }
+  ],
+  "eyeBlink_L_side_is_world_x_sign": "+"
+ },
+ "t6_camera": {
+  "lens_mm": 85.0,
+  "sensor_mm": 36.0,
+  "type": "PERSP",
+  "clip_start": 0.10000000149011612,
+  "clip_end": 1000.0,
+  "face_bbox_center": [
+   0.00012151524424552917,
+   -0.048731351271271706,
+   -0.018021967262029648
+  ],
+  "bbox_ortho_size": 0.3741411712020636,
+  "radius": 0.9,
+  "front": "location=(cx, cy-0.9, cz), rotation_euler=(pi/2,0,0)",
+  "q35": "yaw 30deg: location=(cx+0.9*sin(30), cy-0.9*cos(30), cz), rotation_euler=(pi/2,0,radians(30))",
+  "recovered_center_error_vs_geometry": 4.651029672508855e-09
+ },
+ "t6_look": {
+  "engine": "BLENDER_EEVEE_NEXT",
+  "taa_render_samples": 64,
+  "view_transform": "AgX",
+  "look": "None",
+  "exposure": 0.0,
+  "gamma": 1.0,
+  "display": "sRGB",
+  "resolution": [
+   768,
+   768
+  ],
+  "world_color": [
+   0.25,
+   0.25,
+   0.27000001072883606,
+   1.0
+  ],
+  "world_strength": 1.0,
+  "lights": {
+   "key": {
+    "type": "SUN",
+    "energy": 1.600000023841858,
+    "rotation_euler_deg": [
+     60.0,
+     0.0,
+     -30.0
+    ]
+   },
+   "fill": {
+    "type": "SUN",
+    "energy": 0.6000000238418579,
+    "rotation_euler_deg": [
+     70.0,
+     0.0,
+     40.0
+    ]
+   }
+  },
+  "materials": "skin/eye: Principled, Base Color+Emission Color = Mix(photo_w; fallback skin median, hero_face.png via UV 'photo'), Emission 0.55, Roughness 0.55 (eye 0.10); socket/gums/teeth/lash plain colours",
+  "note": "The source lighting and AgX are part of the look (emission 0.55 assumes them); the common-neutral render is a second, non-target check."
+ },
+ "uniform_transform": "move only T6_HEAD_ROOT: translation, Z rotation, ONE uniform scale (t6_head_interface.place_uniform)"
+}

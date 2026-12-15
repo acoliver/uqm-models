@@ -1,0 +1,43 @@
+{
+ "instances": [
+  {
+   "race": "probe",
+   "pos": [
+    0,
+    0,
+    0.1
+   ],
+   "width": 1.0,
+   "speaker": true
+  },
+  {
+   "race": "probe",
+   "pos": [
+    -1.3,
+    0.7,
+    0.3
+   ],
+   "width": 0.45,
+   "yaw": 15,
+   "speaker": false,
+   "seed": 21
+  },
+  {
+   "race": "probe",
+   "pos": [
+    1.3,
+    0.7,
+    0.3
+   ],
+   "width": 0.45,
+   "yaw": -15,
+   "speaker": false,
+   "seed": 34
+  }
+ ],
+ "camera": {
+  "fill": 0.8,
+  "lens": 35,
+  "elev": 0.1
+ }
+}

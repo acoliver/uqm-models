@@ -1,0 +1,163 @@
+{
+ "eyes": [
+  {
+   "name": "large_front_eye",
+   "x": 0.457,
+   "z": 0.382,
+   "r": 0.035,
+   "ry": 0.032,
+   "lid_rgb": [
+    0.22,
+    0.055,
+    0.17
+   ]
+  },
+  {
+   "name": "lower_right_eye",
+   "x": 0.663,
+   "z": 0.192,
+   "r": 0.029,
+   "ry": 0.021,
+   "lid_rgb": [
+    0.19,
+    0.045,
+    0.14
+   ]
+  },
+  {
+   "name": "upper_left_eye",
+   "x": 0.327,
+   "z": 0.55,
+   "r": 0.013,
+   "ry": 0.021,
+   "lid_rgb": [
+    0.2,
+    0.05,
+    0.16
+   ]
+  },
+  {
+   "name": "upper_front_eye",
+   "x": 0.55,
+   "z": 0.52,
+   "r": 0.025,
+   "ry": 0.014,
+   "lid_rgb": [
+    0.23,
+    0.065,
+    0.18
+   ]
+  },
+  {
+   "name": "right_tentacle_eye",
+   "x": 0.755,
+   "z": 0.302,
+   "r": 0.021,
+   "ry": 0.024,
+   "lid_rgb": [
+    0.18,
+    0.045,
+    0.14
+   ]
+  },
+  {
+   "name": "lower_left_eye",
+   "x": 0.281,
+   "z": 0.275,
+   "r": 0.012,
+   "ry": 0.018,
+   "lid_rgb": [
+    0.18,
+    0.04,
+    0.13
+   ]
+  }
+ ],
+ "blink": "independent",
+ "mouth": null,
+ "talk": [
+  "parts"
+ ],
+ "parts": [
+  {
+   "name": "upper_left_stalk",
+   "anchor": [
+    0.377,
+    0.571
+   ],
+   "tip": [
+    0.27,
+    0.956
+   ],
+   "r": 0.145,
+   "motion": "sway",
+   "amp": 12,
+   "period_s": 3.4,
+   "slot": 11,
+   "talk": false
+  },
+  {
+   "name": "left_tentacle",
+   "anchor": [
+    0.295,
+    0.16
+   ],
+   "tip": [
+    0.078,
+    0.075
+   ],
+   "r": 0.155,
+   "motion": "curl",
+   "amp": 14,
+   "period_s": 3.8,
+   "slot": 12,
+   "talk": false
+  },
+  {
+   "name": "right_tentacle",
+   "anchor": [
+    0.775,
+    0.276
+   ],
+   "tip": [
+    0.861,
+    0.058
+   ],
+   "r": 0.145,
+   "motion": "wave",
+   "amp": 13,
+   "period_s": 2.0,
+   "slot": 13,
+   "talk": false
+  }
+ ],
+ "glows": [],
+ "idle": {
+  "sway_deg": 1.5,
+  "breath": 0.012,
+  "pivot_z": 0
+ },
+ "jaw": {
+  "line": [
+   [
+    0.45,
+    0.195
+   ],
+   [
+    0.51,
+    0.18
+   ],
+   [
+    0.575,
+    0.19
+   ]
+  ],
+  "slit": 0.004,
+  "cavity": 0.05,
+  "depth": 0.08,
+  "chin_z": 0.09,
+  "x_pad": 0.03,
+  "hinge_depth": 0.1,
+  "open_deg": 10
+ }
+}

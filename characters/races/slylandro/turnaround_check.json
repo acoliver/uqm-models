@@ -1,0 +1,8 @@
+{
+  "verdict": "fix",
+  "problems": [
+    "The background appears black instead of pure white, with ragged white/gray remnants around the creature.",
+    "Broad flattened gray floor/base shapes spread beneath all three views and could be reconstructed as part of the model."
+  ],
+  "fix_instructions": "Regenerate exactly three complete views of the same single floating Slylandro, ordered front, image-left-facing profile, back, on a solid pure white background. Preserve the sprite's translucent luminous body, central glow, and droplet-like appendages. Remove all flattened gray floor/base shapes, pedestals, ground surfaces, and ragged background remnants. The creature must float freely with clean white space beneath and around it; do not add support geometry."
+}

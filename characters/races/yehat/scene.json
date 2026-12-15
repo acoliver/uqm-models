@@ -1,0 +1,32 @@
+{
+ "instances": [
+  {
+   "race": "yehat",
+   "pos": [
+    -0.62,
+    0,
+    0
+   ],
+   "width": 1.0,
+   "yaw": 25,
+   "speaker": true
+  },
+  {
+   "race": "yehat",
+   "pos": [
+    0.62,
+    0.15,
+    0
+   ],
+   "width": 1.0,
+   "yaw": -25,
+   "speaker": false,
+   "seed": 99
+  }
+ ],
+ "camera": {
+  "fill": 0.8,
+  "lens": 42,
+  "elev": 0.05
+ }
+}

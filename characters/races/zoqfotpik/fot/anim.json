@@ -1,0 +1,95 @@
+{
+ "eyes": [
+  {
+   "name": "central_eye",
+   "x": 0.595,
+   "z": 0.4,
+   "r": 0.045,
+   "ry": 0.04,
+   "lid_rgb": [
+    0.12,
+    0.045,
+    0.015
+   ]
+  }
+ ],
+ "blink": "independent",
+ "mouth": null,
+ "talk": [],
+ "parts": [
+  {
+   "name": "left_frond",
+   "anchor": [
+    0.27,
+    0.66
+   ],
+   "tip": [
+    0.25,
+    0.97
+   ],
+   "r": 0.09,
+   "motion": "wave",
+   "amp": 9,
+   "period_s": 2.6,
+   "slot": null,
+   "talk": false
+  },
+  {
+   "name": "centre_frond",
+   "anchor": [
+    0.5,
+    0.66
+   ],
+   "tip": [
+    0.5,
+    0.97
+   ],
+   "r": 0.09,
+   "motion": "sway",
+   "amp": 8,
+   "period_s": 3.2,
+   "slot": null,
+   "talk": false
+  },
+  {
+   "name": "right_frond",
+   "anchor": [
+    0.76,
+    0.68
+   ],
+   "tip": [
+    0.81,
+    0.97
+   ],
+   "r": 0.09,
+   "motion": "wave",
+   "amp": 9,
+   "period_s": 2.9,
+   "slot": null,
+   "talk": false
+  },
+  {
+   "name": "eye_cup_shell",
+   "anchor": [
+    0.59,
+    0.45
+   ],
+   "tip": [
+    0.59,
+    0.62
+   ],
+   "r": 0.24,
+   "motion": "pulse",
+   "amp": 3,
+   "period_s": 3.2,
+   "slot": 0,
+   "talk": false
+  }
+ ],
+ "glows": [],
+ "idle": {
+  "sway_deg": 1.5,
+  "breath": 0.01,
+  "pivot_z": 0
+ }
+}

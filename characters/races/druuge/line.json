@@ -1,0 +1,11 @@
+{
+ "race": "druuge",
+ "key": "GOODBYE_FROM_BOMB_PLANET",
+ "ogg": "/home/acoliver/projects/uqm/branch-1/sc2/content/addons/3dovoice/druuge/druuge-006.ogg",
+ "duration": 7.12,
+ "text": [
+  "Your appreciation of this difficult situation does you credit."
+ ],
+ "txt": "/home/acoliver/projects/uqm/branch-1/sc2/content/base/comm/druuge/druuge.txt",
+ "ts": "/home/acoliver/projects/uqm/branch-1/sc2/content/addons/3dovoice/druuge/druuge.ts"
+}

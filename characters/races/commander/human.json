@@ -1,0 +1,50 @@
+{
+  "sex": "male",
+  "age_years": 42,
+  "height_cm": 185,
+  "build": "muscular",
+  "skin": "tanned, warm sun-weathered caucasian with a reddish-bronze tone on the forearms and fine pores",
+  "hair": {
+    "style": "short, neat, slightly tousled on top, no beard",
+    "colour": "dark brown"
+  },
+  "eyes": "grey",
+  "face_notes": "square firm jaw, light stubble shadow, calm direct gaze, faint laugh lines, straight nose, strong brow; broad shoulders and thick neck; composite face with a long-serving service officer's steady expression",
+  "clothing": "close-fitting dark grey heather short-sleeved cotton crew shirt with a fabric weave, tight at the chest and biceps, with a small round green emblem on the left chest; a dark charcoal utility belt with a square buckle and loops at the waist; dark grey trousers",
+  "pose": "standing upright facing camera, arms crossed over the chest with the forearms stacked and the hands tucked under the biceps, upper body visible down to the thighs",
+  "framing": "medium shot from mid-thigh up, eye-level camera, figure on the left third of a wide frame, head near the top; behind him a blue-grid starbase window with a red planet or nebula on the left and starfield on the right; red light on one side of his face, cool blue fill on the other",
+  "rest_expression": {
+    "mouthSmileLeft": 0.14,
+    "mouthSmileRight": 0.14,
+    "eyeSquintLeft": 0.25,
+    "eyeSquintRight": 0.25,
+    "browInnerUp": 0.0,
+    "mouthClose": 0.0,
+    "eyeBlinkLeft": 0.22,
+    "eyeBlinkRight": 0.22,
+    "browDownLeft": 0.18,
+    "browDownRight": 0.18
+  },
+  "body_fit": "fit/fit_ict.json",
+  "makeup": false,
+  "face_texture": "fit/face_skin_v5.png",
+  "hair_strands": {
+    "on_shell": true,
+    "count": 30000,
+    "top_cm": 3.0,
+    "side_cm": 1.2,
+    "comb": [
+      0,
+      0.7,
+      0.7
+    ],
+    "mess": 0.35,
+    "lift": 0.25,
+    "frizz_mm": 1.5,
+    "radius_mm": 0.05,
+    "melanin": 0.78,
+    "redness": 0.45,
+    "roughness": 0.4,
+    "seed": 1
+  }
+}

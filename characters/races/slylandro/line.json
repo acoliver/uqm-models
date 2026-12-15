@@ -1,0 +1,14 @@
+{
+ "race": "slylandro",
+ "key": "HELLO_2",
+ "ogg": "/home/acoliver/projects/uqm/branch-1/sc2/content/addons/3dovoice/slylandro/slylandro-001.ogg",
+ "duration": 11.97,
+ "text": [
+  "You return with great speed.",
+  "In the last five Drahn, we have had only one visitor.",
+  "and now you have come twice in but a single Drahnasa.",
+  "How wonderful!"
+ ],
+ "txt": "/home/acoliver/projects/uqm/branch-1/sc2/content/base/comm/slylandro/slylandro.txt",
+ "ts": "/home/acoliver/projects/uqm/branch-1/sc2/content/addons/3dovoice/slylandro/slylandro.ts"
+}

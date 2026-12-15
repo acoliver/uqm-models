@@ -1,0 +1,39 @@
+{
+ "race": "yehat",
+ "voice": "/home/acoliver/projects/uqm/branch-1/sc2/content/addons/3dovoice/yehat/yehat-000.ogg",
+ "plate": "/home/acoliver/projects/uqm/branch-1/tmp/3d/races/yehat/plate.png",
+ "profile": "fur",
+ "camera": {
+  "fill": 0.8,
+  "lens": 42,
+  "elev": 0.05
+ },
+ "instances": [
+  {
+   "model": "/home/acoliver/projects/uqm/branch-1/tmp/3d/races/yehat/model.glb",
+   "anim": "/home/acoliver/projects/uqm/branch-1/tmp/3d/races/yehat/anim.json",
+   "pos": [
+    -0.62,
+    0,
+    0
+   ],
+   "width": 1.0,
+   "yaw": 25,
+   "speaker": true,
+   "seed": 7
+  },
+  {
+   "model": "/home/acoliver/projects/uqm/branch-1/tmp/3d/races/yehat/model.glb",
+   "anim": "/home/acoliver/projects/uqm/branch-1/tmp/3d/races/yehat/anim.json",
+   "pos": [
+    0.62,
+    0.15,
+    0
+   ],
+   "width": 1.0,
+   "yaw": -25,
+   "speaker": false,
+   "seed": 99
+  }
+ ]
+}

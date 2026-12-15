@@ -1,0 +1,144 @@
+{
+ "eyes": [],
+ "blink": "none",
+ "mouth": null,
+ "talk": [
+  "glow"
+ ],
+ "parts": [
+  {
+   "name": "red_gem_body",
+   "anchor": [
+    0.5,
+    0.55
+   ],
+   "tip": [
+    0.5,
+    0.95
+   ],
+   "r": 0.4,
+   "motion": "pulse",
+   "amp": 4,
+   "period_s": 2.4,
+   "slot": 2,
+   "talk": false
+  },
+  {
+   "name": "crystal_cluster",
+   "anchor": [
+    0.5,
+    0.45
+   ],
+   "tip": [
+    0.48,
+    0.02
+   ],
+   "r": 0.17,
+   "motion": "sway",
+   "amp": 2,
+   "period_s": 3.0,
+   "slot": null,
+   "talk": false
+  }
+ ],
+ "glows": [
+  {
+   "name": "gem_core_light",
+   "x": 0.5,
+   "z": 0.74,
+   "r": 0.12,
+   "rgb": [
+    0.9,
+    0.08,
+    0.04
+   ],
+   "period_s": 1.2,
+   "talk": true,
+   "strength": 0.5
+  },
+  {
+   "name": "gem_lower_facet_light",
+   "x": 0.5,
+   "z": 0.58,
+   "r": 0.05,
+   "rgb": [
+    0.9,
+    0.08,
+    0.04
+   ],
+   "period_s": 1.8,
+   "talk": true,
+   "strength": 0.5
+  },
+  {
+   "name": "gem_upper_facet_light",
+   "x": 0.5,
+   "z": 0.9,
+   "r": 0.05,
+   "rgb": [
+    0.9,
+    0.08,
+    0.04
+   ],
+   "period_s": 2.1,
+   "talk": false,
+   "strength": 0.5
+  }
+ ],
+ "idle": {
+  "sway_deg": 1.5,
+  "breath": 0.01,
+  "pivot_z": 0.5
+ },
+ "material": {
+  "crystal": {
+   "all": true,
+   "tint": 0.85,
+   "inner_glow": 0.2,
+   "roughness": 0.0,
+   "specular": 0.9,
+   "recolour": {
+    "z_min": 0.5,
+    "rgb": [
+     0.55,
+     0.015,
+     0.02
+    ],
+    "blend": 0.04
+   },
+   "hulls": {
+    "min_verts": 300,
+    "planar_deg": 9,
+    "voxel": 0.02,
+    "colours": [
+     {
+      "z": 0.8,
+      "rgb": [
+       0.75,
+       0.03,
+       0.05
+      ]
+     },
+     {
+      "z": 0.25,
+      "rgb": [
+       0.85,
+       0.93,
+       1.0
+      ]
+     }
+    ],
+    "split": {
+     "z": 0.47,
+     "k": 0
+    },
+    "inner": true,
+    "depth_shade": true,
+    "deep": 0.55,
+    "edge": 1.9
+   },
+   "ior": 1.77,
+   "coat": 0.8
+  }
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "race": "thraddash",
+ "key": "WE_GO_TO_IMPRESS_URQUAN_1",
+ "ogg": "/home/acoliver/projects/uqm/branch-1/sc2/content/addons/3dovoice/thraddash/thraddash-017.ogg",
+ "duration": 11.63,
+ "text": [
+  "The Ur-Quan will be mightily impressed by our combat prowess",
+  "when we blast their enemies from space!",
+  "We build up a charging fury! Stay out of our path!"
+ ],
+ "txt": "/home/acoliver/projects/uqm/branch-1/sc2/content/base/comm/thraddash/thraddash.txt",
+ "ts": "/home/acoliver/projects/uqm/branch-1/sc2/content/addons/3dovoice/thraddash/thraddash.ts"
+}

@@ -1,0 +1,27 @@
+{
+ "race": "shofixti",
+ "voice": "/home/acoliver/projects/uqm/branch-1/sc2/content/addons/3dovoice/shofixti/shofixti-002.ogg",
+ "plate": "/home/acoliver/projects/uqm/branch-1/tmp/3d/races/shofixti/plate.png",
+ "profile": "fur",
+ "camera": {
+  "fill": 1.6,
+  "lens": 45,
+  "elev": 0.05,
+  "aim_z": 0.3
+ },
+ "instances": [
+  {
+   "model": "/home/acoliver/projects/uqm/branch-1/tmp/3d/races/shofixti/model.glb",
+   "anim": "/home/acoliver/projects/uqm/branch-1/tmp/3d/races/shofixti/anim.json",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "width": 1.0,
+   "yaw": 0,
+   "speaker": true,
+   "seed": 7
+  }
+ ]
+}

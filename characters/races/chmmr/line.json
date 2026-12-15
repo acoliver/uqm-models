@@ -1,0 +1,12 @@
+{
+ "race": "chmmr",
+ "key": "ABOUT_SUN_DEVICE",
+ "ogg": "/home/acoliver/projects/uqm/branch-1/sc2/content/addons/3dovoice/chmmr/chmmr-012.ogg",
+ "duration": 10.48,
+ "text": [
+  "we do not recognize this device",
+  "but it appears to be a precursor tool which can radiate a great amount of energy."
+ ],
+ "txt": "/home/acoliver/projects/uqm/branch-1/sc2/content/base/comm/chmmr/chmmr.txt",
+ "ts": "/home/acoliver/projects/uqm/branch-1/sc2/content/addons/3dovoice/chmmr/chmmr.ts"
+}

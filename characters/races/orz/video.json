@@ -1,0 +1,41 @@
+{
+ "race": "orz",
+ "voice": "/home/acoliver/projects/uqm/branch-1/sc2/content/addons/3dovoice/orz/orz-031.ogg",
+ "plate": "/home/acoliver/projects/uqm/branch-1/tmp/3d/races/orz/plate.png",
+ "profile": "wet",
+ "camera": {
+  "fill": 0.8,
+  "lens": 35,
+  "elev": 0.1
+ },
+ "instances": [
+  {
+   "model": "/home/acoliver/projects/uqm/branch-1/tmp/3d/races/orz/model.glb",
+   "anim": "/home/acoliver/projects/uqm/branch-1/tmp/3d/races/orz/anim.json",
+   "pos": [
+    -0.8,
+    0.9,
+    0.15
+   ],
+   "width": 0.65,
+   "yaw": 20,
+   "speaker": false,
+   "seed": 7,
+   "props": "/home/acoliver/projects/uqm/branch-1/tmp/3d/races/orz/props.glb"
+  },
+  {
+   "model": "/home/acoliver/projects/uqm/branch-1/tmp/3d/races/orz/model.glb",
+   "anim": "/home/acoliver/projects/uqm/branch-1/tmp/3d/races/orz/anim.json",
+   "pos": [
+    0.35,
+    0,
+    0
+   ],
+   "width": 1.0,
+   "yaw": -12,
+   "speaker": true,
+   "seed": 20,
+   "props": "/home/acoliver/projects/uqm/branch-1/tmp/3d/races/orz/props.glb"
+  }
+ ]
+}

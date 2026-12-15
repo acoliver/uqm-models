@@ -1,0 +1,646 @@
+{
+ "ambient": [
+  {
+   "start": 4,
+   "frames": 3,
+   "flags": 12,
+   "flag_names": [
+    "yoyo",
+    "wait_talking"
+   ],
+   "frame_ticks": [
+    84,
+    84
+   ],
+   "restart_ticks": [
+    210,
+    420
+   ],
+   "slot": 0
+  },
+  {
+   "start": 7,
+   "frames": 3,
+   "flags": 12,
+   "flag_names": [
+    "yoyo",
+    "wait_talking"
+   ],
+   "frame_ticks": [
+    84,
+    84
+   ],
+   "restart_ticks": [
+    210,
+    420
+   ],
+   "slot": 1
+  },
+  {
+   "start": 10,
+   "frames": 3,
+   "flags": 4,
+   "flag_names": [
+    "yoyo"
+   ],
+   "frame_ticks": [
+    42,
+    0
+   ],
+   "restart_ticks": [
+    840,
+    2520
+   ],
+   "slot": 2
+  },
+  {
+   "start": 13,
+   "frames": 3,
+   "flags": 4,
+   "flag_names": [
+    "yoyo"
+   ],
+   "frame_ticks": [
+    42,
+    0
+   ],
+   "restart_ticks": [
+    840,
+    2520
+   ],
+   "slot": 3
+  },
+  {
+   "start": 16,
+   "frames": 5,
+   "flags": 4,
+   "flag_names": [
+    "yoyo"
+   ],
+   "frame_ticks": [
+    56,
+    56
+   ],
+   "restart_ticks": [
+    5040,
+    2520
+   ],
+   "slot": 4
+  },
+  {
+   "start": 21,
+   "frames": 5,
+   "flags": 4,
+   "flag_names": [
+    "yoyo"
+   ],
+   "frame_ticks": [
+    56,
+    56
+   ],
+   "restart_ticks": [
+    5040,
+    2520
+   ],
+   "slot": 5
+  },
+  {
+   "start": 26,
+   "frames": 2,
+   "flags": 12,
+   "flag_names": [
+    "yoyo",
+    "wait_talking"
+   ],
+   "frame_ticks": [
+    56,
+    56
+   ],
+   "restart_ticks": [
+    5040,
+    2520
+   ],
+   "slot": 6
+  },
+  {
+   "start": 28,
+   "frames": 2,
+   "flags": 12,
+   "flag_names": [
+    "yoyo",
+    "wait_talking"
+   ],
+   "frame_ticks": [
+    56,
+    56
+   ],
+   "restart_ticks": [
+    5040,
+    2520
+   ],
+   "slot": 7
+  },
+  {
+   "start": 30,
+   "frames": 3,
+   "flags": 4,
+   "flag_names": [
+    "yoyo"
+   ],
+   "frame_ticks": [
+    28,
+    28
+   ],
+   "restart_ticks": [
+    28,
+    28
+   ],
+   "slot": 8
+  },
+  {
+   "start": 33,
+   "frames": 3,
+   "flags": 4,
+   "flag_names": [
+    "yoyo"
+   ],
+   "frame_ticks": [
+    28,
+    28
+   ],
+   "restart_ticks": [
+    28,
+    28
+   ],
+   "slot": 9
+  },
+  {
+   "start": 36,
+   "frames": 3,
+   "flags": 4,
+   "flag_names": [
+    "yoyo"
+   ],
+   "frame_ticks": [
+    28,
+    28
+   ],
+   "restart_ticks": [
+    28,
+    28
+   ],
+   "slot": 10
+  },
+  {
+   "start": 39,
+   "frames": 3,
+   "flags": 4,
+   "flag_names": [
+    "yoyo"
+   ],
+   "frame_ticks": [
+    28,
+    28
+   ],
+   "restart_ticks": [
+    28,
+    28
+   ],
+   "slot": 11
+  },
+  {
+   "start": 42,
+   "frames": 3,
+   "flags": 4,
+   "flag_names": [
+    "yoyo"
+   ],
+   "frame_ticks": [
+    28,
+    28
+   ],
+   "restart_ticks": [
+    28,
+    28
+   ],
+   "slot": 12
+  },
+  {
+   "start": 45,
+   "frames": 3,
+   "flags": 4,
+   "flag_names": [
+    "yoyo"
+   ],
+   "frame_ticks": [
+    28,
+    28
+   ],
+   "restart_ticks": [
+    28,
+    28
+   ],
+   "slot": 13
+  },
+  {
+   "start": 48,
+   "frames": 4,
+   "flags": 12,
+   "flag_names": [
+    "yoyo",
+    "wait_talking"
+   ],
+   "frame_ticks": [
+    28,
+    0
+   ],
+   "restart_ticks": [
+    840,
+    2520
+   ],
+   "slot": 14
+  }
+ ],
+ "num_animations": 15,
+ "talk": {
+  "start": 1,
+  "frames": 3,
+  "flags": 0,
+  "flag_names": [],
+  "frame_ticks": [
+   56,
+   0
+  ],
+  "restart_ticks": [
+   70,
+   0
+  ]
+ },
+ "module": "yehat.rs",
+ "frames": [
+  {
+   "file": "yehat-000.png",
+   "x": 0,
+   "y": 0,
+   "w": 243,
+   "h": 107
+  },
+  {
+   "file": "yehat-001.png",
+   "x": 64,
+   "y": 32,
+   "w": 21,
+   "h": 47
+  },
+  {
+   "file": "yehat-002.png",
+   "x": 64,
+   "y": 32,
+   "w": 21,
+   "h": 47
+  },
+  {
+   "file": "yehat-003.png",
+   "x": 64,
+   "y": 32,
+   "w": 21,
+   "h": 47
+  },
+  {
+   "file": "yehat-004.png",
+   "x": 52,
+   "y": 68,
+   "w": 19,
+   "h": 15
+  },
+  {
+   "file": "yehat-005.png",
+   "x": 52,
+   "y": 68,
+   "w": 19,
+   "h": 15
+  },
+  {
+   "file": "yehat-006.png",
+   "x": 52,
+   "y": 68,
+   "w": 19,
+   "h": 15
+  },
+  {
+   "file": "yehat-007.png",
+   "x": 77,
+   "y": 68,
+   "w": 24,
+   "h": 14
+  },
+  {
+   "file": "yehat-008.png",
+   "x": 77,
+   "y": 68,
+   "w": 24,
+   "h": 14
+  },
+  {
+   "file": "yehat-009.png",
+   "x": 77,
+   "y": 68,
+   "w": 24,
+   "h": 14
+  },
+  {
+   "file": "yehat-010.png",
+   "x": 61,
+   "y": 26,
+   "w": 28,
+   "h": 12
+  },
+  {
+   "file": "yehat-011.png",
+   "x": 61,
+   "y": 26,
+   "w": 28,
+   "h": 12
+  },
+  {
+   "file": "yehat-012.png",
+   "x": 61,
+   "y": 26,
+   "w": 28,
+   "h": 12
+  },
+  {
+   "file": "yehat-013.png",
+   "x": 158,
+   "y": 14,
+   "w": 19,
+   "h": 10
+  },
+  {
+   "file": "yehat-014.png",
+   "x": 158,
+   "y": 14,
+   "w": 19,
+   "h": 10
+  },
+  {
+   "file": "yehat-015.png",
+   "x": 158,
+   "y": 14,
+   "w": 19,
+   "h": 10
+  },
+  {
+   "file": "yehat-016.png",
+   "x": 186,
+   "y": 2,
+   "w": 57,
+   "h": 81
+  },
+  {
+   "file": "yehat-017.png",
+   "x": 184,
+   "y": 2,
+   "w": 59,
+   "h": 81
+  },
+  {
+   "file": "yehat-018.png",
+   "x": 183,
+   "y": 6,
+   "w": 60,
+   "h": 82
+  },
+  {
+   "file": "yehat-019.png",
+   "x": 180,
+   "y": 17,
+   "w": 63,
+   "h": 74
+  },
+  {
+   "file": "yehat-020.png",
+   "x": 180,
+   "y": 27,
+   "w": 63,
+   "h": 64
+  },
+  {
+   "file": "yehat-021.png",
+   "x": 83,
+   "y": 5,
+   "w": 55,
+   "h": 39
+  },
+  {
+   "file": "yehat-022.png",
+   "x": 83,
+   "y": 5,
+   "w": 63,
+   "h": 42
+  },
+  {
+   "file": "yehat-023.png",
+   "x": 91,
+   "y": 12,
+   "w": 69,
+   "h": 43
+  },
+  {
+   "file": "yehat-024.png",
+   "x": 97,
+   "y": 19,
+   "w": 75,
+   "h": 45
+  },
+  {
+   "file": "yehat-025.png",
+   "x": 108,
+   "y": 22,
+   "w": 64,
+   "h": 42
+  },
+  {
+   "file": "yehat-026.png",
+   "x": 0,
+   "y": 54,
+   "w": 71,
+   "h": 53
+  },
+  {
+   "file": "yehat-027.png",
+   "x": 0,
+   "y": 54,
+   "w": 71,
+   "h": 53
+  },
+  {
+   "file": "yehat-028.png",
+   "x": 75,
+   "y": 57,
+   "w": 73,
+   "h": 50
+  },
+  {
+   "file": "yehat-029.png",
+   "x": 75,
+   "y": 57,
+   "w": 73,
+   "h": 50
+  },
+  {
+   "file": "yehat-030.png",
+   "x": 76,
+   "y": 104,
+   "w": 4,
+   "h": 3
+  },
+  {
+   "file": "yehat-031.png",
+   "x": 76,
+   "y": 104,
+   "w": 4,
+   "h": 3
+  },
+  {
+   "file": "yehat-032.png",
+   "x": 76,
+   "y": 104,
+   "w": 4,
+   "h": 3
+  },
+  {
+   "file": "yehat-033.png",
+   "x": 76,
+   "y": 104,
+   "w": 4,
+   "h": 3
+  },
+  {
+   "file": "yehat-034.png",
+   "x": 76,
+   "y": 104,
+   "w": 4,
+   "h": 3
+  },
+  {
+   "file": "yehat-035.png",
+   "x": 76,
+   "y": 104,
+   "w": 4,
+   "h": 3
+  },
+  {
+   "file": "yehat-036.png",
+   "x": 76,
+   "y": 104,
+   "w": 4,
+   "h": 3
+  },
+  {
+   "file": "yehat-037.png",
+   "x": 76,
+   "y": 104,
+   "w": 4,
+   "h": 3
+  },
+  {
+   "file": "yehat-038.png",
+   "x": 76,
+   "y": 104,
+   "w": 4,
+   "h": 3
+  },
+  {
+   "file": "yehat-039.png",
+   "x": 196,
+   "y": 82,
+   "w": 4,
+   "h": 4
+  },
+  {
+   "file": "yehat-040.png",
+   "x": 196,
+   "y": 82,
+   "w": 4,
+   "h": 4
+  },
+  {
+   "file": "yehat-041.png",
+   "x": 196,
+   "y": 82,
+   "w": 4,
+   "h": 4
+  },
+  {
+   "file": "yehat-042.png",
+   "x": 196,
+   "y": 82,
+   "w": 4,
+   "h": 4
+  },
+  {
+   "file": "yehat-043.png",
+   "x": 196,
+   "y": 82,
+   "w": 4,
+   "h": 4
+  },
+  {
+   "file": "yehat-044.png",
+   "x": 196,
+   "y": 82,
+   "w": 4,
+   "h": 4
+  },
+  {
+   "file": "yehat-045.png",
+   "x": 196,
+   "y": 82,
+   "w": 4,
+   "h": 4
+  },
+  {
+   "file": "yehat-046.png",
+   "x": 196,
+   "y": 82,
+   "w": 4,
+   "h": 4
+  },
+  {
+   "file": "yehat-047.png",
+   "x": 196,
+   "y": 82,
+   "w": 4,
+   "h": 4
+  },
+  {
+   "file": "yehat-048.png",
+   "x": 61,
+   "y": 26,
+   "w": 28,
+   "h": 12
+  },
+  {
+   "file": "yehat-049.png",
+   "x": 61,
+   "y": 26,
+   "w": 28,
+   "h": 12
+  },
+  {
+   "file": "yehat-050.png",
+   "x": 61,
+   "y": 26,
+   "w": 28,
+   "h": 12
+  },
+  {
+   "file": "yehat-051.png",
+   "x": 61,
+   "y": 26,
+   "w": 28,
+   "h": 12
+  }
+ ]
+}

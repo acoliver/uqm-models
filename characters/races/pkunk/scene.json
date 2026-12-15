@@ -1,0 +1,26 @@
+{
+ "instances": [
+  {
+   "race": "pkunk",
+   "speaker": true,
+   "yaw": 75,
+   "pos": [
+    0,
+    0,
+    0.12
+   ]
+  }
+ ],
+ "camera": {
+  "fill": 0.62,
+  "lens": 35,
+  "elev": 0.05,
+  "aim_z": 0.0,
+  "push": {
+   "to": 0.36,
+   "aim_z": 0.36,
+   "start_s": 0.8,
+   "end_s": 7.0
+  }
+ }
+}

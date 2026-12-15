@@ -1,0 +1,1229 @@
+{
+  "hand_visibility": {
+    "L": {
+      "whole_hand_vertices": 6413,
+      "visible_vertices": 1587,
+      "visible_vertex_fraction": 0.24746608451582722,
+      "occluders": {
+        "f_index.L": 1137,
+        "thumb.L": 1828,
+        "hand.L": 871,
+        "f_middle.L": 157,
+        "f_ring.L": 136,
+        "f_pinky.L": 106,
+        "forearm.R": 591
+      },
+      "metric": "Uniform evaluated vertex visibility from orthographic anterior rays, 1.5mm self-hit tolerance. This is not projected area."
+    },
+    "R": {
+      "whole_hand_vertices": 6413,
+      "visible_vertices": 2415,
+      "visible_vertex_fraction": 0.3765788242632153,
+      "occluders": {
+        "f_ring.R": 1609,
+        "f_pinky.R": 900,
+        "upper.L": 270,
+        "f_middle.R": 390,
+        "forearm.L": 137,
+        "thumb.R": 274,
+        "hand.R": 390,
+        "forearm.R": 28
+      },
+      "metric": "Uniform evaluated vertex visibility from orthographic anterior rays, 1.5mm self-hit tolerance. This is not projected area."
+    }
+  },
+  "forearm_order": {
+    "overlap_rays": 43,
+    "fraction_left_front": 0.046511627906976744,
+    "min_left_front_clearance_mm": -73.3027458190918,
+    "median_left_front_clearance_mm": -19.913196563720703,
+    "definition": "Actual anterior final-skin ray hits on both forearms in central x +/-120mm, z1.18..1.43m; positive means left anterior surface in front. Overlap required."
+  },
+  "blend": "/home/acoliver/projects/uqm/branch-1/tmp/3d/scratch/commander_wrap/under_biceps_contract/work/commander_human_rebuild_20261111/body/commander_buff_body_NOT_DELIVERABLE.blend",
+  "blend_sha256": "bdb83ee7086cffc38d37585f3d371fecb05d226755037a998e6bb7d9960fca17",
+  "final_surface": "Actual armature + visible-body mask + subdivision level 1, render and viewport both 1",
+  "topology": {
+    "vertices": 36571,
+    "triangles": 73040,
+    "source_faces": 18486,
+    "mapped_triangles": 73040,
+    "label_counts": {
+      "torso": 39184,
+      "upper.R": 2248,
+      "f_index.R": 2320,
+      "f_middle.R": 2264,
+      "f_ring.R": 2280,
+      "f_pinky.R": 2336,
+      "thumb.R": 1640,
+      "hand.R": 1936,
+      "forearm.R": 1904,
+      "upper.L": 2248,
+      "f_index.L": 2320,
+      "f_middle.L": 2264,
+      "f_ring.L": 2280,
+      "f_pinky.L": 2336,
+      "thumb.L": 1640,
+      "hand.L": 1936,
+      "forearm.L": 1904
+    }
+  },
+  "analytic_triangle_controls": "PASS separated/transverse",
+  "neutral_bound_vs_rest_max_m": 1.1336491283454064e-06,
+  "root_exclusion": "Only shared final vertices and pairs within 25mm of actual shoulder/elbow/wrist root in neutral; no broad neighboring-region waiver",
+  "rows": [
+    {
+      "frame": 1.0,
+      "triangle_pairs": 0,
+      "by_regions": {},
+      "excluded": {},
+      "contacts": {
+        "hand.L": {
+          "vertices": 1061,
+          "min_mm": 715.5621647834778,
+          "median_mm": 788.5003685951233,
+          "within_5mm": 0,
+          "fraction_within_5mm": 0.0
+        },
+        "f_index.L": {
+          "vertices": 1181,
+          "min_mm": 790.5731797218323,
+          "median_mm": 822.969913482666,
+          "within_5mm": 0,
+          "fraction_within_5mm": 0.0
+        },
+        "f_middle.L": {
+          "vertices": 1153,
+          "min_mm": 805.264949798584,
+          "median_mm": 853.603184223175,
+          "within_5mm": 0,
+          "fraction_within_5mm": 0.0
+        },
+        "f_ring.L": {
+          "vertices": 1161,
+          "min_mm": 813.5111927986145,
+          "median_mm": 859.3280911445618,
+          "within_5mm": 0,
+          "fraction_within_5mm": 0.0
+        },
+        "f_pinky.L": {
+          "vertices": 1187,
+          "min_mm": 818.733274936676,
+          "median_mm": 849.6082425117493,
+          "within_5mm": 0,
+          "fraction_within_5mm": 0.0
+        },
+        "thumb.L": {
+          "vertices": 845,
+          "min_mm": 723.2243418693542,
+          "median_mm": 744.4836497306824,
+          "within_5mm": 0,
+          "fraction_within_5mm": 0.0
+        },
+        "hand.R": {
+          "vertices": 1061,
+          "min_mm": 715.5620455741882,
+          "median_mm": 788.5003685951233,
+          "within_5mm": 0,
+          "fraction_within_5mm": 0.0
+        },
+        "f_index.R": {
+          "vertices": 1181,
+          "min_mm": 790.5731797218323,
+          "median_mm": 822.969913482666,
+          "within_5mm": 0,
+          "fraction_within_5mm": 0.0
+        },
+        "f_middle.R": {
+          "vertices": 1153,
+          "min_mm": 805.264949798584,
+          "median_mm": 853.6028861999512,
+          "within_5mm": 0,
+          "fraction_within_5mm": 0.0
+        },
+        "f_ring.R": {
+          "vertices": 1161,
+          "min_mm": 813.5111331939697,
+          "median_mm": 859.3279123306274,
+          "within_5mm": 0,
+          "fraction_within_5mm": 0.0
+        },
+        "f_pinky.R": {
+          "vertices": 1187,
+          "min_mm": 818.7331557273865,
+          "median_mm": 849.6082425117493,
+          "within_5mm": 0,
+          "fraction_within_5mm": 0.0
+        },
+        "thumb.R": {
+          "vertices": 845,
+          "min_mm": 723.2241034507751,
+          "median_mm": 744.4835901260376,
+          "within_5mm": 0,
+          "fraction_within_5mm": 0.0
+        }
+      },
+      "lengths": {
+        "upper_arm.L": {
+          "current_m": 0.2729138433933258,
+          "rest_m": 0.2729138731956482,
+          "error_m": 2.9802322387695312e-08
+        },
+        "forearm.L": {
+          "current_m": 0.2671973407268524,
+          "rest_m": 0.26719725131988525,
+          "error_m": 8.940696716308594e-08
+        },
+        "upper_arm.R": {
+          "current_m": 0.2729138433933258,
+          "rest_m": 0.2729138731956482,
+          "error_m": 2.9802322387695312e-08
+        },
+        "forearm.R": {
+          "current_m": 0.26719731092453003,
+          "rest_m": 0.26719725131988525,
+          "error_m": 5.960464477539063e-08
+        }
+      },
+      "wrist_axis_angle_degrees": {
+        "L": 5.417973707692214,
+        "R": 5.417973707692214
+      },
+      "examples": []
+    },
+    {
+      "frame": 25.0,
+      "triangle_pairs": 0,
+      "by_regions": {},
+      "excluded": {},
+      "contacts": {
+        "hand.L": {
+          "vertices": 1061,
+          "min_mm": 386.8209719657898,
+          "median_mm": 430.4178059101105,
+          "within_5mm": 0,
+          "fraction_within_5mm": 0.0
+        },
+        "f_index.L": {
+          "vertices": 1181,
+          "min_mm": 449.5323598384857,
+          "median_mm": 478.4162640571594,
+          "within_5mm": 0,
+          "fraction_within_5mm": 0.0
+        },
+        "f_middle.L": {
+          "vertices": 1153,
+          "min_mm": 427.2235631942749,
+          "median_mm": 447.6240873336792,
+          "within_5mm": 0,
+          "fraction_within_5mm": 0.0
+        },
+        "f_ring.L": {
+          "vertices": 1161,
+          "min_mm": 404.7505259513855,
+          "median_mm": 416.30634665489197,
+          "within_5mm": 0,
+          "fraction_within_5mm": 0.0
+        },
+        "f_pinky.L": {
+          "vertices": 1187,
+          "min_mm": 378.25649976730347,
+          "median_mm": 388.47073912620544,
+          "within_5mm": 0,
+          "fraction_within_5mm": 0.0
+        },
+        "thumb.L": {
+          "vertices": 845,
+          "min_mm": 434.6868693828583,
+          "median_mm": 483.75776410102844,
+          "within_5mm": 0,
+          "fraction_within_5mm": 0.0
+        },
+        "hand.R": {
+          "vertices": 1061,
+          "min_mm": 386.82085275650024,
+          "median_mm": 430.4176867008209,
+          "within_5mm": 0,
+          "fraction_within_5mm": 0.0
+        },
+        "f_index.R": {
+          "vertices": 1181,
+          "min_mm": 449.5323598384857,
+          "median_mm": 478.41623425483704,
+          "within_5mm": 0,
+          "fraction_within_5mm": 0.0
+        },
+        "f_middle.R": {
+          "vertices": 1153,
+          "min_mm": 427.22347378730774,
+          "median_mm": 447.6238191127777,
+          "within_5mm": 0,
+          "fraction_within_5mm": 0.0
+        },
+        "f_ring.R": {
+          "vertices": 1161,
+          "min_mm": 404.75043654441833,
+          "median_mm": 416.3065254688263,
+          "within_5mm": 0,
+          "fraction_within_5mm": 0.0
+        },
+        "f_pinky.R": {
+          "vertices": 1187,
+          "min_mm": 378.25626134872437,
+          "median_mm": 388.47070932388306,
+          "within_5mm": 0,
+          "fraction_within_5mm": 0.0
+        },
+        "thumb.R": {
+          "vertices": 845,
+          "min_mm": 434.6868097782135,
+          "median_mm": 483.75770449638367,
+          "within_5mm": 0,
+          "fraction_within_5mm": 0.0
+        }
+      },
+      "lengths": {
+        "upper_arm.L": {
+          "current_m": 0.27003708481788635,
+          "rest_m": 0.2729138731956482,
+          "error_m": 0.002876788377761841
+        },
+        "forearm.L": {
+          "current_m": 0.2638930678367615,
+          "rest_m": 0.26719725131988525,
+          "error_m": 0.0033041834831237793
+        },
+        "upper_arm.R": {
+          "current_m": 0.27003708481788635,
+          "rest_m": 0.2729138731956482,
+          "error_m": 0.002876788377761841
+        },
+        "forearm.R": {
+          "current_m": 0.2638930678367615,
+          "rest_m": 0.26719725131988525,
+          "error_m": 0.0033041834831237793
+        }
+      },
+      "wrist_axis_angle_degrees": {
+        "L": 0.0,
+        "R": 0.0
+      },
+      "examples": []
+    },
+    {
+      "frame": 49.0,
+      "triangle_pairs": 594,
+      "by_regions": {
+        "torso | torso": 10,
+        "forearm.L | upper.L": 37,
+        "torso | upper.L": 3,
+        "forearm.L | torso": 14,
+        "forearm.L | forearm.R": 99,
+        "forearm.R | hand.L": 129,
+        "forearm.R | thumb.L": 38,
+        "f_middle.L | upper.R": 115,
+        "f_index.R | upper.L": 87,
+        "torso | upper.R": 20,
+        "f_ring.L | upper.R": 42
+      },
+      "excluded": {
+        "shared_final_vertex": 2
+      },
+      "contacts": {
+        "hand.L": {
+          "vertices": 1061,
+          "min_mm": 2.9887675773352385,
+          "median_mm": 51.782023161649704,
+          "within_5mm": 4,
+          "fraction_within_5mm": 0.003770028275212064
+        },
+        "f_index.L": {
+          "vertices": 1181,
+          "min_mm": 2.4103308096528053,
+          "median_mm": 23.794671520590782,
+          "within_5mm": 35,
+          "fraction_within_5mm": 0.029635901778154106
+        },
+        "f_middle.L": {
+          "vertices": 1153,
+          "min_mm": 0.03070008460781537,
+          "median_mm": 17.065199092030525,
+          "within_5mm": 200,
+          "fraction_within_5mm": 0.17346053772766695
+        },
+        "f_ring.L": {
+          "vertices": 1161,
+          "min_mm": 0.01000364136416465,
+          "median_mm": 21.02987840771675,
+          "within_5mm": 102,
+          "fraction_within_5mm": 0.08785529715762273
+        },
+        "f_pinky.L": {
+          "vertices": 1187,
+          "min_mm": 21.92549780011177,
+          "median_mm": 38.19006681442261,
+          "within_5mm": 0,
+          "fraction_within_5mm": 0.0
+        },
+        "thumb.L": {
+          "vertices": 845,
+          "min_mm": 49.96495693922043,
+          "median_mm": 75.36791265010834,
+          "within_5mm": 0,
+          "fraction_within_5mm": 0.0
+        },
+        "hand.R": {
+          "vertices": 1061,
+          "min_mm": 6.058230996131897,
+          "median_mm": 69.82560455799103,
+          "within_5mm": 0,
+          "fraction_within_5mm": 0.0
+        },
+        "f_index.R": {
+          "vertices": 1181,
+          "min_mm": 0.08065265865297988,
+          "median_mm": 15.464126132428646,
+          "within_5mm": 166,
+          "fraction_within_5mm": 0.14055884843353092
+        },
+        "f_middle.R": {
+          "vertices": 1153,
+          "min_mm": 5.1915510557591915,
+          "median_mm": 16.7227815836668,
+          "within_5mm": 0,
+          "fraction_within_5mm": 0.0
+        },
+        "f_ring.R": {
+          "vertices": 1161,
+          "min_mm": 28.764721006155014,
+          "median_mm": 44.99739408493042,
+          "within_5mm": 0,
+          "fraction_within_5mm": 0.0
+        },
+        "f_pinky.R": {
+          "vertices": 1187,
+          "min_mm": 49.9078705906868,
+          "median_mm": 65.74241071939468,
+          "within_5mm": 0,
+          "fraction_within_5mm": 0.0
+        },
+        "thumb.R": {
+          "vertices": 845,
+          "min_mm": 5.329231731593609,
+          "median_mm": 26.283444836735725,
+          "within_5mm": 0,
+          "fraction_within_5mm": 0.0
+        }
+      },
+      "lengths": {
+        "upper_arm.L": {
+          "current_m": 0.26978999376296997,
+          "rest_m": 0.2729138731956482,
+          "error_m": 0.0031238794326782227
+        },
+        "forearm.L": {
+          "current_m": 0.2634795606136322,
+          "rest_m": 0.26719725131988525,
+          "error_m": 0.0037176907062530518
+        },
+        "upper_arm.R": {
+          "current_m": 0.269819438457489,
+          "rest_m": 0.2729138731956482,
+          "error_m": 0.0030944347381591797
+        },
+        "forearm.R": {
+          "current_m": 0.2635425627231598,
+          "rest_m": 0.26719725131988525,
+          "error_m": 0.003654688596725464
+        }
+      },
+      "wrist_axis_angle_degrees": {
+        "L": 0.0,
+        "R": 0.0
+      },
+      "examples": [
+        {
+          "triangles": [
+            50953,
+            51209
+          ],
+          "source_polygons": [
+            9536,
+            9568
+          ],
+          "regions": [
+            "torso",
+            "torso"
+          ],
+          "point": [
+            0.2088748812675476,
+            -0.22645387053489685,
+            1.3021190166473389
+          ]
+        },
+        {
+          "triangles": [
+            50953,
+            51214
+          ],
+          "source_polygons": [
+            9536,
+            9568
+          ],
+          "regions": [
+            "torso",
+            "torso"
+          ],
+          "point": [
+            0.2088748812675476,
+            -0.22645387053489685,
+            1.3021190166473389
+          ]
+        },
+        {
+          "triangles": [
+            50952,
+            51214
+          ],
+          "source_polygons": [
+            9536,
+            9568
+          ],
+          "regions": [
+            "torso",
+            "torso"
+          ],
+          "point": [
+            0.20878779888153076,
+            -0.2252480387687683,
+            1.3013089895248413
+          ]
+        },
+        {
+          "triangles": [
+            50958,
+            51209
+          ],
+          "source_polygons": [
+            9536,
+            9568
+          ],
+          "regions": [
+            "torso",
+            "torso"
+          ],
+          "point": [
+            0.21103350818157196,
+            -0.22588013112545013,
+            1.2991403341293335
+          ]
+        },
+        {
+          "triangles": [
+            50958,
+            51208
+          ],
+          "source_polygons": [
+            9536,
+            9568
+          ],
+          "regions": [
+            "torso",
+            "torso"
+          ],
+          "point": [
+            0.21103350818157196,
+            -0.22588013112545013,
+            1.2991403341293335
+          ]
+        },
+        {
+          "triangles": [
+            50959,
+            51111
+          ],
+          "source_polygons": [
+            9536,
+            9555
+          ],
+          "regions": [
+            "torso",
+            "torso"
+          ],
+          "point": [
+            0.21089565753936768,
+            -0.22691528499126434,
+            1.3003380298614502
+          ]
+        },
+        {
+          "triangles": [
+            50959,
+            51208
+          ],
+          "source_polygons": [
+            9536,
+            9568
+          ],
+          "regions": [
+            "torso",
+            "torso"
+          ],
+          "point": [
+            0.21089565753936768,
+            -0.22691528499126434,
+            1.3003380298614502
+          ]
+        },
+        {
+          "triangles": [
+            51104,
+            51111
+          ],
+          "source_polygons": [
+            9555,
+            9555
+          ],
+          "regions": [
+            "torso",
+            "torso"
+          ],
+          "point": [
+            0.21224944293498993,
+            -0.22620217502117157,
+            1.297792673110962
+          ]
+        },
+        {
+          "triangles": [
+            51425,
+            53852
+          ],
+          "source_polygons": [
+            9595,
+            9950
+          ],
+          "regions": [
+            "forearm.L",
+            "upper.L"
+          ],
+          "point": [
+            0.18062087893486023,
+            -0.2232729196548462,
+            1.326996088027954
+          ]
+        },
+        {
+          "triangles": [
+            51425,
+            53851
+          ],
+          "source_polygons": [
+            9595,
+            9950
+          ],
+          "regions": [
+            "forearm.L",
+            "upper.L"
+          ],
+          "point": [
+            0.18062087893486023,
+            -0.2232729196548462,
+            1.326996088027954
+          ]
+        },
+        {
+          "triangles": [
+            51430,
+            53851
+          ],
+          "source_polygons": [
+            9595,
+            9950
+          ],
+          "regions": [
+            "forearm.L",
+            "upper.L"
+          ],
+          "point": [
+            0.1722421944141388,
+            -0.22148507833480835,
+            1.331528663635254
+          ]
+        },
+        {
+          "triangles": [
+            51430,
+            53848
+          ],
+          "source_polygons": [
+            9595,
+            9950
+          ],
+          "regions": [
+            "forearm.L",
+            "upper.L"
+          ],
+          "point": [
+            0.1722421944141388,
+            -0.22148507833480835,
+            1.331528663635254
+          ]
+        },
+        {
+          "triangles": [
+            53849,
+            55476
+          ],
+          "source_polygons": [
+            9950,
+            10211
+          ],
+          "regions": [
+            "forearm.L",
+            "upper.L"
+          ],
+          "point": [
+            0.17299257218837738,
+            -0.22659394145011902,
+            1.335268259048462
+          ]
+        },
+        {
+          "triangles": [
+            53848,
+            55476
+          ],
+          "source_polygons": [
+            9950,
+            10211
+          ],
+          "regions": [
+            "forearm.L",
+            "upper.L"
+          ],
+          "point": [
+            0.17145860195159912,
+            -0.22418266534805298,
+            1.3360247611999512
+          ]
+        },
+        {
+          "triangles": [
+            51431,
+            53848
+          ],
+          "source_polygons": [
+            9595,
+            9950
+          ],
+          "regions": [
+            "forearm.L",
+            "upper.L"
+          ],
+          "point": [
+            0.16738012433052063,
+            -0.22336100041866302,
+            1.3360941410064697
+          ]
+        },
+        {
+          "triangles": [
+            54034,
+            55476
+          ],
+          "source_polygons": [
+            10031,
+            10211
+          ],
+          "regions": [
+            "forearm.L",
+            "upper.L"
+          ],
+          "point": [
+            0.17017754912376404,
+            -0.2293235957622528,
+            1.3414252996444702
+          ]
+        },
+        {
+          "triangles": [
+            50848,
+            51313
+          ],
+          "source_polygons": [
+            9523,
+            9581
+          ],
+          "regions": [
+            "forearm.L",
+            "upper.L"
+          ],
+          "point": [
+            0.2020283043384552,
+            -0.2227930724620819,
+            1.3072887659072876
+          ]
+        },
+        {
+          "triangles": [
+            50848,
+            51312
+          ],
+          "source_polygons": [
+            9523,
+            9581
+          ],
+          "regions": [
+            "forearm.L",
+            "upper.L"
+          ],
+          "point": [
+            0.2020283043384552,
+            -0.2227930724620819,
+            1.3072887659072876
+          ]
+        },
+        {
+          "triangles": [
+            50742,
+            51318
+          ],
+          "source_polygons": [
+            9509,
+            9581
+          ],
+          "regions": [
+            "forearm.L",
+            "upper.L"
+          ],
+          "point": [
+            0.1974591314792633,
+            -0.2209443897008896,
+            1.3110092878341675
+          ]
+        },
+        {
+          "triangles": [
+            51319,
+            55602
+          ],
+          "source_polygons": [
+            9581,
+            10227
+          ],
+          "regions": [
+            "forearm.L",
+            "upper.L"
+          ],
+          "point": [
+            0.19166889786720276,
+            -0.22433774173259735,
+            1.3183811902999878
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 61.0,
+      "triangle_pairs": 594,
+      "by_regions": {
+        "torso | torso": 10,
+        "forearm.L | upper.L": 37,
+        "torso | upper.L": 3,
+        "forearm.L | torso": 14,
+        "forearm.L | forearm.R": 99,
+        "forearm.R | hand.L": 129,
+        "forearm.R | thumb.L": 38,
+        "f_middle.L | upper.R": 115,
+        "f_index.R | upper.L": 87,
+        "torso | upper.R": 20,
+        "f_ring.L | upper.R": 42
+      },
+      "excluded": {
+        "shared_final_vertex": 2
+      },
+      "contacts": {
+        "hand.L": {
+          "vertices": 1061,
+          "min_mm": 2.9887675773352385,
+          "median_mm": 51.782023161649704,
+          "within_5mm": 4,
+          "fraction_within_5mm": 0.003770028275212064
+        },
+        "f_index.L": {
+          "vertices": 1181,
+          "min_mm": 2.4103308096528053,
+          "median_mm": 23.794671520590782,
+          "within_5mm": 35,
+          "fraction_within_5mm": 0.029635901778154106
+        },
+        "f_middle.L": {
+          "vertices": 1153,
+          "min_mm": 0.03070008460781537,
+          "median_mm": 17.065199092030525,
+          "within_5mm": 200,
+          "fraction_within_5mm": 0.17346053772766695
+        },
+        "f_ring.L": {
+          "vertices": 1161,
+          "min_mm": 0.01000364136416465,
+          "median_mm": 21.02987840771675,
+          "within_5mm": 102,
+          "fraction_within_5mm": 0.08785529715762273
+        },
+        "f_pinky.L": {
+          "vertices": 1187,
+          "min_mm": 21.92549780011177,
+          "median_mm": 38.19006681442261,
+          "within_5mm": 0,
+          "fraction_within_5mm": 0.0
+        },
+        "thumb.L": {
+          "vertices": 845,
+          "min_mm": 49.96495693922043,
+          "median_mm": 75.36791265010834,
+          "within_5mm": 0,
+          "fraction_within_5mm": 0.0
+        },
+        "hand.R": {
+          "vertices": 1061,
+          "min_mm": 6.058230996131897,
+          "median_mm": 69.82560455799103,
+          "within_5mm": 0,
+          "fraction_within_5mm": 0.0
+        },
+        "f_index.R": {
+          "vertices": 1181,
+          "min_mm": 0.08065265865297988,
+          "median_mm": 15.464126132428646,
+          "within_5mm": 166,
+          "fraction_within_5mm": 0.14055884843353092
+        },
+        "f_middle.R": {
+          "vertices": 1153,
+          "min_mm": 5.1915510557591915,
+          "median_mm": 16.7227815836668,
+          "within_5mm": 0,
+          "fraction_within_5mm": 0.0
+        },
+        "f_ring.R": {
+          "vertices": 1161,
+          "min_mm": 28.764721006155014,
+          "median_mm": 44.99739408493042,
+          "within_5mm": 0,
+          "fraction_within_5mm": 0.0
+        },
+        "f_pinky.R": {
+          "vertices": 1187,
+          "min_mm": 49.9078705906868,
+          "median_mm": 65.74241071939468,
+          "within_5mm": 0,
+          "fraction_within_5mm": 0.0
+        },
+        "thumb.R": {
+          "vertices": 845,
+          "min_mm": 5.329231731593609,
+          "median_mm": 26.283444836735725,
+          "within_5mm": 0,
+          "fraction_within_5mm": 0.0
+        }
+      },
+      "lengths": {
+        "upper_arm.L": {
+          "current_m": 0.26978999376296997,
+          "rest_m": 0.2729138731956482,
+          "error_m": 0.0031238794326782227
+        },
+        "forearm.L": {
+          "current_m": 0.2634795606136322,
+          "rest_m": 0.26719725131988525,
+          "error_m": 0.0037176907062530518
+        },
+        "upper_arm.R": {
+          "current_m": 0.269819438457489,
+          "rest_m": 0.2729138731956482,
+          "error_m": 0.0030944347381591797
+        },
+        "forearm.R": {
+          "current_m": 0.2635425627231598,
+          "rest_m": 0.26719725131988525,
+          "error_m": 0.003654688596725464
+        }
+      },
+      "wrist_axis_angle_degrees": {
+        "L": 0.0,
+        "R": 0.0
+      },
+      "examples": []
+    },
+    {
+      "frame": 73.0,
+      "triangle_pairs": 0,
+      "by_regions": {},
+      "excluded": {},
+      "contacts": {
+        "hand.L": {
+          "vertices": 1061,
+          "min_mm": 386.8209719657898,
+          "median_mm": 430.4178059101105,
+          "within_5mm": 0,
+          "fraction_within_5mm": 0.0
+        },
+        "f_index.L": {
+          "vertices": 1181,
+          "min_mm": 449.5323598384857,
+          "median_mm": 478.4162640571594,
+          "within_5mm": 0,
+          "fraction_within_5mm": 0.0
+        },
+        "f_middle.L": {
+          "vertices": 1153,
+          "min_mm": 427.2235631942749,
+          "median_mm": 447.6240873336792,
+          "within_5mm": 0,
+          "fraction_within_5mm": 0.0
+        },
+        "f_ring.L": {
+          "vertices": 1161,
+          "min_mm": 404.7505259513855,
+          "median_mm": 416.30634665489197,
+          "within_5mm": 0,
+          "fraction_within_5mm": 0.0
+        },
+        "f_pinky.L": {
+          "vertices": 1187,
+          "min_mm": 378.25649976730347,
+          "median_mm": 388.47073912620544,
+          "within_5mm": 0,
+          "fraction_within_5mm": 0.0
+        },
+        "thumb.L": {
+          "vertices": 845,
+          "min_mm": 434.6868693828583,
+          "median_mm": 483.75776410102844,
+          "within_5mm": 0,
+          "fraction_within_5mm": 0.0
+        },
+        "hand.R": {
+          "vertices": 1061,
+          "min_mm": 386.82085275650024,
+          "median_mm": 430.4176867008209,
+          "within_5mm": 0,
+          "fraction_within_5mm": 0.0
+        },
+        "f_index.R": {
+          "vertices": 1181,
+          "min_mm": 449.5323598384857,
+          "median_mm": 478.41623425483704,
+          "within_5mm": 0,
+          "fraction_within_5mm": 0.0
+        },
+        "f_middle.R": {
+          "vertices": 1153,
+          "min_mm": 427.22347378730774,
+          "median_mm": 447.6238191127777,
+          "within_5mm": 0,
+          "fraction_within_5mm": 0.0
+        },
+        "f_ring.R": {
+          "vertices": 1161,
+          "min_mm": 404.75043654441833,
+          "median_mm": 416.3065254688263,
+          "within_5mm": 0,
+          "fraction_within_5mm": 0.0
+        },
+        "f_pinky.R": {
+          "vertices": 1187,
+          "min_mm": 378.25626134872437,
+          "median_mm": 388.47070932388306,
+          "within_5mm": 0,
+          "fraction_within_5mm": 0.0
+        },
+        "thumb.R": {
+          "vertices": 845,
+          "min_mm": 434.6868097782135,
+          "median_mm": 483.75770449638367,
+          "within_5mm": 0,
+          "fraction_within_5mm": 0.0
+        }
+      },
+      "lengths": {
+        "upper_arm.L": {
+          "current_m": 0.27003708481788635,
+          "rest_m": 0.2729138731956482,
+          "error_m": 0.002876788377761841
+        },
+        "forearm.L": {
+          "current_m": 0.2638930678367615,
+          "rest_m": 0.26719725131988525,
+          "error_m": 0.0033041834831237793
+        },
+        "upper_arm.R": {
+          "current_m": 0.27003708481788635,
+          "rest_m": 0.2729138731956482,
+          "error_m": 0.002876788377761841
+        },
+        "forearm.R": {
+          "current_m": 0.2638930678367615,
+          "rest_m": 0.26719725131988525,
+          "error_m": 0.0033041834831237793
+        }
+      },
+      "wrist_axis_angle_degrees": {
+        "L": 0.0,
+        "R": 0.0
+      },
+      "examples": []
+    },
+    {
+      "frame": 97.0,
+      "triangle_pairs": 0,
+      "by_regions": {},
+      "excluded": {},
+      "contacts": {
+        "hand.L": {
+          "vertices": 1061,
+          "min_mm": 715.5621647834778,
+          "median_mm": 788.5003685951233,
+          "within_5mm": 0,
+          "fraction_within_5mm": 0.0
+        },
+        "f_index.L": {
+          "vertices": 1181,
+          "min_mm": 790.5731797218323,
+          "median_mm": 822.969913482666,
+          "within_5mm": 0,
+          "fraction_within_5mm": 0.0
+        },
+        "f_middle.L": {
+          "vertices": 1153,
+          "min_mm": 805.264949798584,
+          "median_mm": 853.603184223175,
+          "within_5mm": 0,
+          "fraction_within_5mm": 0.0
+        },
+        "f_ring.L": {
+          "vertices": 1161,
+          "min_mm": 813.5111927986145,
+          "median_mm": 859.3280911445618,
+          "within_5mm": 0,
+          "fraction_within_5mm": 0.0
+        },
+        "f_pinky.L": {
+          "vertices": 1187,
+          "min_mm": 818.733274936676,
+          "median_mm": 849.6082425117493,
+          "within_5mm": 0,
+          "fraction_within_5mm": 0.0
+        },
+        "thumb.L": {
+          "vertices": 845,
+          "min_mm": 723.2243418693542,
+          "median_mm": 744.4836497306824,
+          "within_5mm": 0,
+          "fraction_within_5mm": 0.0
+        },
+        "hand.R": {
+          "vertices": 1061,
+          "min_mm": 715.5620455741882,
+          "median_mm": 788.5003685951233,
+          "within_5mm": 0,
+          "fraction_within_5mm": 0.0
+        },
+        "f_index.R": {
+          "vertices": 1181,
+          "min_mm": 790.5731797218323,
+          "median_mm": 822.969913482666,
+          "within_5mm": 0,
+          "fraction_within_5mm": 0.0
+        },
+        "f_middle.R": {
+          "vertices": 1153,
+          "min_mm": 805.264949798584,
+          "median_mm": 853.6028861999512,
+          "within_5mm": 0,
+          "fraction_within_5mm": 0.0
+        },
+        "f_ring.R": {
+          "vertices": 1161,
+          "min_mm": 813.5111331939697,
+          "median_mm": 859.3279123306274,
+          "within_5mm": 0,
+          "fraction_within_5mm": 0.0
+        },
+        "f_pinky.R": {
+          "vertices": 1187,
+          "min_mm": 818.7331557273865,
+          "median_mm": 849.6082425117493,
+          "within_5mm": 0,
+          "fraction_within_5mm": 0.0
+        },
+        "thumb.R": {
+          "vertices": 845,
+          "min_mm": 723.2241034507751,
+          "median_mm": 744.4835901260376,
+          "within_5mm": 0,
+          "fraction_within_5mm": 0.0
+        }
+      },
+      "lengths": {
+        "upper_arm.L": {
+          "current_m": 0.2729138433933258,
+          "rest_m": 0.2729138731956482,
+          "error_m": 2.9802322387695312e-08
+        },
+        "forearm.L": {
+          "current_m": 0.2671973407268524,
+          "rest_m": 0.26719725131988525,
+          "error_m": 8.940696716308594e-08
+        },
+        "upper_arm.R": {
+          "current_m": 0.2729138433933258,
+          "rest_m": 0.2729138731956482,
+          "error_m": 2.9802322387695312e-08
+        },
+        "forearm.R": {
+          "current_m": 0.26719731092453003,
+          "rest_m": 0.26719725131988525,
+          "error_m": 5.960464477539063e-08
+        }
+      },
+      "wrist_axis_angle_degrees": {
+        "L": 5.417973707692214,
+        "R": 5.417973707692214
+      },
+      "examples": []
+    }
+  ],
+  "adaptive_extra_frames": [],
+  "isolated_twist": [
+    {
+      "side": "L",
+      "angle_degrees": -45,
+      "wrist_orbit_mm": 8.429369702178807e-05,
+      "max_skin_displacement_mm": 87.82630817188783
+    },
+    {
+      "side": "L",
+      "angle_degrees": 45,
+      "wrist_orbit_mm": 6.664001874625056e-05,
+      "max_skin_displacement_mm": 87.8262084059166
+    },
+    {
+      "side": "R",
+      "angle_degrees": -45,
+      "wrist_orbit_mm": 5.9604644775390625e-05,
+      "max_skin_displacement_mm": 87.82620177832057
+    },
+    {
+      "side": "R",
+      "angle_degrees": 45,
+      "wrist_orbit_mm": 0.0001273155770498146,
+      "max_skin_displacement_mm": 87.82563066406455
+    }
+  ],
+  "burial": "NOT CERTIFIED: anatomical target surfaces are open at region boundaries; no nearest-normal sign interpreted as containment. Crossings independently fail any affected pose.",
+  "physical_pass": false,
+  "contact_definition": "Unsigned actual final-surface nearest-triangle distances, full region vertex coverage. 5mm is a proof contact band, no penetration allowance.",
+  "visual_approval": false
+}

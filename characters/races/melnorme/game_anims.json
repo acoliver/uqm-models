@@ -1,0 +1,258 @@
+{
+ "ambient": [
+  {
+   "start": 6,
+   "frames": 5,
+   "flags": 4,
+   "flag_names": [
+    "yoyo"
+   ],
+   "frame_ticks": [
+    70,
+    0
+   ],
+   "restart_ticks": [
+    3360,
+    3360
+   ],
+   "slot": 0
+  },
+  {
+   "start": 11,
+   "frames": 9,
+   "flags": 4,
+   "flag_names": [
+    "yoyo"
+   ],
+   "frame_ticks": [
+    42,
+    0
+   ],
+   "restart_ticks": [
+    3360,
+    3360
+   ],
+   "slot": 1
+  },
+  {
+   "start": 20,
+   "frames": 2,
+   "flags": 4,
+   "flag_names": [
+    "yoyo"
+   ],
+   "frame_ticks": [
+    84,
+    56
+   ],
+   "restart_ticks": [
+    840,
+    2520
+   ],
+   "slot": 2
+  },
+  {
+   "start": 22,
+   "frames": 2,
+   "flags": 4,
+   "flag_names": [
+    "yoyo"
+   ],
+   "frame_ticks": [
+    84,
+    56
+   ],
+   "restart_ticks": [
+    840,
+    2520
+   ],
+   "slot": 3
+  }
+ ],
+ "num_animations": 4,
+ "talk": {
+  "start": 1,
+  "frames": 5,
+  "flags": 0,
+  "flag_names": [],
+  "frame_ticks": [
+   56,
+   0
+  ],
+  "restart_ticks": [
+   70,
+   0
+  ]
+ },
+ "module": "melnorm.rs",
+ "frames": [
+  {
+   "file": "melnorme-000.png",
+   "x": 0,
+   "y": 0,
+   "w": 243,
+   "h": 107
+  },
+  {
+   "file": "melnorme-001.png",
+   "x": 84,
+   "y": 70,
+   "w": 69,
+   "h": 18
+  },
+  {
+   "file": "melnorme-002.png",
+   "x": 84,
+   "y": 70,
+   "w": 69,
+   "h": 18
+  },
+  {
+   "file": "melnorme-003.png",
+   "x": 84,
+   "y": 70,
+   "w": 69,
+   "h": 18
+  },
+  {
+   "file": "melnorme-004.png",
+   "x": 84,
+   "y": 70,
+   "w": 69,
+   "h": 18
+  },
+  {
+   "file": "melnorme-005.png",
+   "x": 84,
+   "y": 70,
+   "w": 69,
+   "h": 18
+  },
+  {
+   "file": "melnorme-006.png",
+   "x": 102,
+   "y": 32,
+   "w": 29,
+   "h": 27
+  },
+  {
+   "file": "melnorme-007.png",
+   "x": 102,
+   "y": 32,
+   "w": 29,
+   "h": 27
+  },
+  {
+   "file": "melnorme-008.png",
+   "x": 102,
+   "y": 32,
+   "w": 29,
+   "h": 27
+  },
+  {
+   "file": "melnorme-009.png",
+   "x": 102,
+   "y": 32,
+   "w": 29,
+   "h": 27
+  },
+  {
+   "file": "melnorme-010.png",
+   "x": 102,
+   "y": 32,
+   "w": 29,
+   "h": 27
+  },
+  {
+   "file": "melnorme-011.png",
+   "x": 101,
+   "y": 32,
+   "w": 31,
+   "h": 27
+  },
+  {
+   "file": "melnorme-012.png",
+   "x": 101,
+   "y": 32,
+   "w": 31,
+   "h": 27
+  },
+  {
+   "file": "melnorme-013.png",
+   "x": 101,
+   "y": 32,
+   "w": 31,
+   "h": 27
+  },
+  {
+   "file": "melnorme-014.png",
+   "x": 101,
+   "y": 32,
+   "w": 31,
+   "h": 27
+  },
+  {
+   "file": "melnorme-015.png",
+   "x": 101,
+   "y": 32,
+   "w": 31,
+   "h": 27
+  },
+  {
+   "file": "melnorme-016.png",
+   "x": 101,
+   "y": 32,
+   "w": 31,
+   "h": 27
+  },
+  {
+   "file": "melnorme-017.png",
+   "x": 101,
+   "y": 32,
+   "w": 31,
+   "h": 27
+  },
+  {
+   "file": "melnorme-018.png",
+   "x": 101,
+   "y": 32,
+   "w": 31,
+   "h": 27
+  },
+  {
+   "file": "melnorme-019.png",
+   "x": 101,
+   "y": 32,
+   "w": 31,
+   "h": 27
+  },
+  {
+   "file": "melnorme-020.png",
+   "x": 40,
+   "y": 28,
+   "w": 42,
+   "h": 57
+  },
+  {
+   "file": "melnorme-021.png",
+   "x": 40,
+   "y": 28,
+   "w": 42,
+   "h": 57
+  },
+  {
+   "file": "melnorme-022.png",
+   "x": 148,
+   "y": 26,
+   "w": 44,
+   "h": 55
+  },
+  {
+   "file": "melnorme-023.png",
+   "x": 148,
+   "y": 26,
+   "w": 44,
+   "h": 55
+  }
+ ]
+}

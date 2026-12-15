@@ -1,0 +1,29 @@
+{
+  "macros": {
+    "gender": 1.0,
+    "age": 0.63,
+    "muscle": 0.88,
+    "weight": 0.45,
+    "proportions": 0.5,
+    "height": 0.63,
+    "cupsize": 0.5,
+    "firmness": 0.5,
+    "race": {
+      "caucasian": 1.0,
+      "asian": 0.0,
+      "african": 0.0
+    }
+  },
+  "detail_targets": {
+    "torso-muscle-pectoral-incr": 0.75,
+    "torso-vshape-incr": 0.25,
+    "torso-muscle-dorsi-incr": 0.18,
+    "l-upperarm-muscle-incr": 0.75,
+    "l-lowerarm-muscle-incr": 0.55,
+    "l-upperarm-shoulder-muscle-incr": 0.2,
+    "r-upperarm-muscle-incr": 0.75,
+    "r-lowerarm-muscle-incr": 0.55,
+    "r-upperarm-shoulder-muscle-incr": 0.2
+  },
+  "intent": "Fresh bounded native sculpt targets following initial visual comparison. No breast/shoulder width/extreme mass presets."
+}

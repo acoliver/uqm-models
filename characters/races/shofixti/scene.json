@@ -1,0 +1,14 @@
+{
+ "instances": [
+  {
+   "race": "shofixti",
+   "speaker": true
+  }
+ ],
+ "camera": {
+  "fill": 1.6,
+  "lens": 45,
+  "elev": 0.05,
+  "aim_z": 0.3
+ }
+}

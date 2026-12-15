@@ -1,0 +1,28 @@
+{
+ "race": "kohrah",
+ "voice": "/home/acoliver/projects/uqm/branch-1/sc2/content/addons/3dovoice/kohrah/kohrah-001.ogg",
+ "plate": "/home/acoliver/projects/uqm/branch-1/tmp/3d/races/kohrah/plate.png",
+ "profile": "skin",
+ "camera": {
+  "fill": 1.0,
+  "lens": 30,
+  "elev": -0.04,
+  "aim_z": -0.13,
+  "plate_strength": 0.45
+ },
+ "instances": [
+  {
+   "model": "/home/acoliver/projects/uqm/branch-1/tmp/3d/races/kohrah/model.glb",
+   "anim": "/home/acoliver/projects/uqm/branch-1/tmp/3d/races/kohrah/anim.json",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "width": 1.6,
+   "yaw": 0,
+   "speaker": true,
+   "seed": 7
+  }
+ ]
+}

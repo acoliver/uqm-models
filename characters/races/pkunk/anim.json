@@ -1,0 +1,162 @@
+{
+ "eyes": [
+  {
+   "name": "left_eye",
+   "x": 0.363,
+   "z": 0.887,
+   "r": 0.039,
+   "ry": 0.052000000000000005,
+   "lid_rgb": [
+    0.12,
+    0.05,
+    0.015
+   ]
+  },
+  {
+   "name": "right_eye",
+   "x": 0.643,
+   "z": 0.887,
+   "r": 0.039,
+   "ry": 0.052000000000000005,
+   "lid_rgb": [
+    0.12,
+    0.05,
+    0.015
+   ]
+  }
+ ],
+ "blink": "together",
+ "mouth": null,
+ "talk": [
+  "parts"
+ ],
+ "parts": [
+  {
+   "name": "beak",
+   "anchor": [
+    0.503,
+    0.91
+   ],
+   "tip": [
+    0.503,
+    0.79
+   ],
+   "r": 0.1,
+   "motion": "bob",
+   "amp": 10,
+   "period_s": 0.9,
+   "slot": null,
+   "talk": true
+  },
+  {
+   "name": "throat_ruff",
+   "anchor": [
+    0.503,
+    0.745
+   ],
+   "tip": [
+    0.503,
+    0.71
+   ],
+   "r": 0.06,
+   "motion": "sway",
+   "amp": 12,
+   "period_s": 1.0,
+   "slot": 0,
+   "talk": false
+  },
+  {
+   "name": "head_crest",
+   "anchor": [
+    0.503,
+    0.95
+   ],
+   "tip": [
+    0.503,
+    1.0
+   ],
+   "r": 0.1,
+   "motion": "sway",
+   "amp": 10,
+   "period_s": 2.2,
+   "slot": null,
+   "talk": false
+  },
+  {
+   "name": "left_curl_tendril",
+   "anchor": [
+    0.34,
+    0.94
+   ],
+   "tip": [
+    0.078,
+    0.815
+   ],
+   "r": 0.12,
+   "motion": "sway",
+   "amp": 8,
+   "period_s": 2.6,
+   "slot": null,
+   "talk": false
+  },
+  {
+   "name": "right_curl_tendril",
+   "anchor": [
+    0.66,
+    0.94
+   ],
+   "tip": [
+    0.905,
+    0.82
+   ],
+   "r": 0.12,
+   "motion": "sway",
+   "amp": 8,
+   "period_s": 3.0,
+   "slot": null,
+   "talk": false
+  },
+  {
+   "name": "left_wing_hand",
+   "anchor": [
+    0.31,
+    0.6
+   ],
+   "tip": [
+    0.1,
+    0.38
+   ],
+   "r": 0.2,
+   "motion": "curl",
+   "amp": 40,
+   "period_s": 2.4,
+   "slot": null,
+   "talk": true
+  },
+  {
+   "name": "right_wing_hand",
+   "anchor": [
+    0.69,
+    0.6
+   ],
+   "tip": [
+    0.9,
+    0.38
+   ],
+   "r": 0.2,
+   "motion": "curl",
+   "amp": 40,
+   "period_s": 2.4,
+   "slot": null,
+   "talk": true
+  }
+ ],
+ "glows": [],
+ "idle": {
+  "sway_deg": 1.5,
+  "breath": 0.01,
+  "pivot_z": 0.5,
+  "float": 0.03,
+  "float_period_s": 3.6
+ }
+}

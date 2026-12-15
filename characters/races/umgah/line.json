@@ -1,0 +1,13 @@
+{
+ "race": "umgah",
+ "key": "HWLD_PRE_ZOMBIE_HELLO_2",
+ "ogg": "/home/acoliver/projects/uqm/branch-1/sc2/content/addons/3dovoice/umgah/umgah-001.ogg",
+ "duration": 10.6,
+ "text": [
+  "Hey look everybody! Human Earthling came back!",
+  "Har! Har! Har! Say, I wonder we'll kill him this time?",
+  "Har! Har! Har!"
+ ],
+ "txt": "/home/acoliver/projects/uqm/branch-1/sc2/content/base/comm/umgah/umgah.txt",
+ "ts": "/home/acoliver/projects/uqm/branch-1/sc2/content/addons/3dovoice/umgah/umgah.ts"
+}

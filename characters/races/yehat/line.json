@@ -1,0 +1,13 @@
+{
+ "race": "yehat",
+ "key": "HOMEWORLD_HELLO_1",
+ "ogg": "/home/acoliver/projects/uqm/branch-1/sc2/content/addons/3dovoice/yehat/yehat-000.ogg",
+ "duration": 12.64,
+ "text": [
+  "It is sure and a true thing that the alien interloper has now been warned",
+  "not to approach Caer Zeep-Reep, the Queen's High Perch",
+  "lest it be blasted without further warning!"
+ ],
+ "txt": "/home/acoliver/projects/uqm/branch-1/sc2/content/base/comm/yehat/yehat.txt",
+ "ts": "/home/acoliver/projects/uqm/branch-1/sc2/content/addons/3dovoice/yehat/yehat.ts"
+}

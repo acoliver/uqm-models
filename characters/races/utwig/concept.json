@@ -1,0 +1,9 @@
+{
+  "prompts": {
+    "hero": "Kept from the earlier run (hero.png unchanged): photoreal Utwig dignitary in a purple lacquer dome mask with gold almond eye slits, fibrous tan neck, purple velvet cape with violet gem brooch, in front of a riveted porthole.",
+    "turnaround": "Character turnaround model sheet of the exact creature in the reference, three views in one row (FRONT with mask face, two gold eye slits, ridged lower face and violet brooch toward the camera | LEFT SIDE profile facing image-left | BACK), on a plain pure white #FFFFFF background with no backdrop, wall, pedestal or floor, only a faint contact shadow; same height in every view, orthographic, flat even light; slim upright figure with the velvet cape hanging close to the body, gloved hands and sleeves visible slightly away from the body, dark boots; nothing cropped, no text.",
+    "plate": "Kept from the earlier run (plate.png unchanged)."
+  },
+  "profile": "fur",
+  "notes": "Turnaround regenerated on a pure white background with no backdrop panel; the front view now shows the mask face with two gold eye slits, ridged lower face and violet brooch, the side view faces image-left, the back view is last, and the cape hangs close to the body with both gloved hands visible at the sides. hero.png and plate.png kept as they were."
+}

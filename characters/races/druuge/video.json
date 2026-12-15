@@ -1,0 +1,27 @@
+{
+ "race": "druuge",
+ "voice": "/home/acoliver/projects/uqm/branch-1/sc2/content/addons/3dovoice/druuge/druuge-006.ogg",
+ "plate": "/home/acoliver/projects/uqm/branch-1/tmp/3d/races/druuge/plate.png",
+ "profile": "skin",
+ "camera": {
+  "fill": 0.85,
+  "lens": 35,
+  "elev": 0.1,
+  "aim_z": 0.05
+ },
+ "instances": [
+  {
+   "model": "/home/acoliver/projects/uqm/branch-1/tmp/3d/races/druuge/model.glb",
+   "anim": "/home/acoliver/projects/uqm/branch-1/tmp/3d/races/druuge/anim.json",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "width": 1.0,
+   "yaw": 0,
+   "speaker": true,
+   "seed": 7
+  }
+ ]
+}

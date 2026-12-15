@@ -1,0 +1,85 @@
+{
+ "instances": [
+  {
+   "race": "ilwrath",
+   "speaker": true
+  }
+ ],
+ "camera": {
+  "fill": 0.8,
+  "lens": 35,
+  "elev": 0.1,
+  "plate_fx": [
+   {
+    "type": "flow",
+    "dir": [
+     0.0,
+     0.018
+    ],
+    "noise": 0.008,
+    "period": 2.5,
+    "mask": {
+     "hue": [
+      0.15,
+      0.45
+     ],
+     "sat": 0.25,
+     "val": 0.2,
+     "box": [
+      0.04,
+      0.4,
+      0.27,
+      0.97
+     ],
+     "blur": 14
+    }
+   },
+   {
+    "type": "flow",
+    "dir": [
+     0.0,
+     0.018
+    ],
+    "noise": 0.008,
+    "period": 2.5,
+    "mask": {
+     "hue": [
+      0.15,
+      0.45
+     ],
+     "sat": 0.25,
+     "val": 0.2,
+     "box": [
+      0.73,
+      0.4,
+      0.96,
+      0.97
+     ],
+     "blur": 14
+    }
+   },
+   {
+    "type": "pulse",
+    "mask": {
+     "hue": [
+      0.15,
+      0.45
+     ],
+     "sat": 0.25,
+     "val": 0.3,
+     "box": [
+      0.04,
+      0.4,
+      0.96,
+      0.97
+     ],
+     "blur": 20
+    },
+    "amp": 0.35,
+    "period": 2.2,
+    "random_phase": true,
+    "phase_scale": 3.0
+   }
+  ]
+ }
+}

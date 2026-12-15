@@ -1,0 +1,9 @@
+{
+ "prompts": {
+  "hero": "Kohr-Ah hanging from the ceiling by its hind prolegs, body descending from above behind its head, front third curled forward so the face looms over a dish of skulls; three red eyes, four ringed limbs reaching down with claws (see session)",
+  "turnaround": "Same creature in the hanging pose: body descends from the top of each panel, front third curls forward, face at the bottom upright; front, left side (J-shaped), back; limbs clear of the body",
+  "plate": "Same chamber with no creature: wide dish of skulls and bones in the lower frame, magenta starfield viewports, dark empty upper two thirds"
+ },
+ "profile": "skin",
+ "notes": "Version 2, after user feedback: the Kohr-Ah must hang from the ceiling over the plate of skulls and be terrifying, not stand on the plate. Lore: it clings to ceilings with its hind legs; the design came from a predatory caterpillar dangling over its prey. The turnaround body is cut by the panel top on purpose; it leaves the frame in the video."
+}

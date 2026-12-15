@@ -1,0 +1,26 @@
+{
+ "race": "melnorme",
+ "voice": "/home/acoliver/projects/uqm/branch-1/sc2/content/addons/3dovoice/melnorme/melnorme-002.ogg",
+ "plate": "/home/acoliver/projects/uqm/branch-1/tmp/3d/races/melnorme/plate.png",
+ "profile": "wet",
+ "camera": {
+  "fill": 0.8,
+  "lens": 35,
+  "elev": 0.1
+ },
+ "instances": [
+  {
+   "model": "/home/acoliver/projects/uqm/branch-1/tmp/3d/races/melnorme/model.glb",
+   "anim": "/home/acoliver/projects/uqm/branch-1/tmp/3d/races/melnorme/anim.json",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "width": 1.0,
+   "yaw": 0,
+   "speaker": true,
+   "seed": 7
+  }
+ ]
+}

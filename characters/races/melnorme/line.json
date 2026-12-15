@@ -1,0 +1,12 @@
+{
+ "race": "melnorme",
+ "key": "HELLO_NOW_DOWN_TO_BUSINESS_3",
+ "ogg": "/home/acoliver/projects/uqm/branch-1/sc2/content/addons/3dovoice/melnorme/melnorme-002.ogg",
+ "duration": 11.44,
+ "text": [
+  "Hello again, human space captain. ",
+  "Perhaps during this encounter, we will be able to establish a successful, businesslike relationship."
+ ],
+ "txt": "/home/acoliver/projects/uqm/branch-1/sc2/content/base/comm/melnorme/melnorme.txt",
+ "ts": "/home/acoliver/projects/uqm/branch-1/sc2/content/addons/3dovoice/melnorme/melnorme.ts"
+}

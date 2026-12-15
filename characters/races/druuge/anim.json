@@ -1,0 +1,172 @@
+{
+ "eyes": [
+  {
+   "name": "image_left_eye",
+   "x": 0.433,
+   "z": 0.787,
+   "r": 0.018,
+   "ry": 0.012,
+   "lid_rgb": [
+    0.34,
+    0.17,
+    0.15
+   ]
+  },
+  {
+   "name": "image_right_eye",
+   "x": 0.553,
+   "z": 0.792,
+   "r": 0.018,
+   "ry": 0.012,
+   "lid_rgb": [
+    0.34,
+    0.17,
+    0.15
+   ]
+  }
+ ],
+ "blink": "together",
+ "mouth": null,
+ "talk": [
+  "parts"
+ ],
+ "parts": [
+  {
+   "name": "image_left_raised_arm",
+   "anchor": [
+    0.162,
+    0.9
+   ],
+   "tip": [
+    0.08,
+    0.95
+   ],
+   "r": 0.105,
+   "motion": "curl",
+   "amp": 5,
+   "period_s": 2.4,
+   "slot": 4,
+   "talk": false
+  },
+  {
+   "name": "image_right_raised_arm",
+   "anchor": [
+    0.838,
+    0.9
+   ],
+   "tip": [
+    0.92,
+    0.95
+   ],
+   "r": 0.105,
+   "motion": "curl",
+   "amp": 5,
+   "period_s": 2.6,
+   "slot": 7,
+   "talk": false
+  },
+  {
+   "name": "image_left_dangling_foot",
+   "anchor": [
+    0.285,
+    0.185
+   ],
+   "tip": [
+    0.3,
+    0.055
+   ],
+   "r": 0.075,
+   "motion": "curl",
+   "amp": 10,
+   "period_s": 2.8,
+   "slot": 5,
+   "talk": false
+  },
+  {
+   "name": "image_right_dangling_foot",
+   "anchor": [
+    0.715,
+    0.185
+   ],
+   "tip": [
+    0.7,
+    0.055
+   ],
+   "r": 0.075,
+   "motion": "curl",
+   "amp": 10,
+   "period_s": 3.1,
+   "slot": 6,
+   "talk": false
+  }
+ ],
+ "glows": [],
+ "idle": {
+  "sway_deg": 1.2,
+  "breath": 0.006,
+  "pivot_z": 0.95
+ },
+ "jaw": {
+  "line": [
+   [
+    0.45,
+    0.727
+   ],
+   [
+    0.5,
+    0.72
+   ],
+   [
+    0.548,
+    0.727
+   ]
+  ],
+  "slit": 0.004,
+  "cavity": 0.04,
+  "depth": 0.08,
+  "chin_z": 0.64,
+  "x_pad": 0.03,
+  "hinge_depth": 0.11,
+  "open_deg": 11
+ },
+ "hangers": [
+  {
+   "at": [
+    0.18,
+    0.8
+   ],
+   "bone": "root",
+   "cuff_r": 0.055,
+   "axis": [
+    -0.55,
+    0,
+    0.83
+   ],
+   "length": 1.2,
+   "link": 0.05,
+   "spread": [
+    -0.12,
+    0.0
+   ]
+  },
+  {
+   "at": [
+    0.82,
+    0.8
+   ],
+   "bone": "root",
+   "cuff_r": 0.055,
+   "axis": [
+    0.55,
+    0,
+    0.83
+   ],
+   "length": 1.2,
+   "link": 0.05,
+   "spread": [
+    0.12,
+    0.0
+   ]
+  }
+ ]
+}

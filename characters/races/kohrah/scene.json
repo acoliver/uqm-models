@@ -1,0 +1,16 @@
+{
+ "instances": [
+  {
+   "race": "kohrah",
+   "speaker": true,
+   "width": 1.6
+  }
+ ],
+ "camera": {
+  "fill": 1.0,
+  "lens": 30,
+  "elev": -0.04,
+  "aim_z": -0.13,
+  "plate_strength": 0.45
+ }
+}

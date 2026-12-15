@@ -1,0 +1,117 @@
+{
+ "eyes": [],
+ "blink": "none",
+ "mouth": null,
+ "talk": [
+  "body",
+  "parts"
+ ],
+ "parts": [
+  {
+   "name": "ribbed_fungal_bell",
+   "anchor": [
+    0.5,
+    0.24
+   ],
+   "tip": [
+    0.5,
+    0.8
+   ],
+   "r": 0.35,
+   "motion": "pulse",
+   "amp": 6,
+   "period_s": 2.8,
+   "slot": null,
+   "talk": true
+  },
+  {
+   "name": "image_left_outer_tendril",
+   "anchor": [
+    0.28,
+    0.25
+   ],
+   "tip": [
+    0.13,
+    0.07
+   ],
+   "r": 0.08,
+   "motion": "sway",
+   "amp": 7,
+   "period_s": 0.9,
+   "slot": 0,
+   "talk": false
+  },
+  {
+   "name": "image_left_inner_tendril",
+   "anchor": [
+    0.35,
+    0.22
+   ],
+   "tip": [
+    0.31,
+    0.05
+   ],
+   "r": 0.08,
+   "motion": "sway",
+   "amp": 6,
+   "period_s": 0.75,
+   "slot": 1,
+   "talk": false
+  },
+  {
+   "name": "image_right_inner_tendril",
+   "anchor": [
+    0.63,
+    0.22
+   ],
+   "tip": [
+    0.7,
+    0.05
+   ],
+   "r": 0.08,
+   "motion": "sway",
+   "amp": 6,
+   "period_s": 0.9,
+   "slot": 3,
+   "talk": false
+  },
+  {
+   "name": "image_right_outer_tendril",
+   "anchor": [
+    0.72,
+    0.25
+   ],
+   "tip": [
+    0.87,
+    0.07
+   ],
+   "r": 0.08,
+   "motion": "sway",
+   "amp": 7,
+   "period_s": 1.05,
+   "slot": 4,
+   "talk": false
+  }
+ ],
+ "glows": [
+  {
+   "name": "inner_spore_core",
+   "x": 0.47,
+   "z": 0.66,
+   "r": 0.105,
+   "rgb": [
+    0.5,
+    0.85,
+    1.0
+   ],
+   "period_s": 3.2,
+   "talk": false,
+   "strength": 0.35
+  }
+ ],
+ "idle": {
+  "sway_deg": 1.5,
+  "breath": 0.012,
+  "pivot_z": 0
+ }
+}

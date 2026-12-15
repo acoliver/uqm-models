@@ -1,0 +1,650 @@
+{
+ "ambient": [
+  {
+   "start": 5,
+   "frames": 2,
+   "flags": 1,
+   "flag_names": [
+    "random"
+   ],
+   "frame_ticks": [
+    56,
+    56
+   ],
+   "restart_ticks": [
+    840,
+    2520
+   ],
+   "slot": 0
+  },
+  {
+   "start": 7,
+   "frames": 2,
+   "flags": 1,
+   "flag_names": [
+    "random"
+   ],
+   "frame_ticks": [
+    56,
+    56
+   ],
+   "restart_ticks": [
+    840,
+    2520
+   ],
+   "slot": 1
+  },
+  {
+   "start": 9,
+   "frames": 2,
+   "flags": 1,
+   "flag_names": [
+    "random"
+   ],
+   "frame_ticks": [
+    56,
+    56
+   ],
+   "restart_ticks": [
+    840,
+    2520
+   ],
+   "slot": 2
+  },
+  {
+   "start": 11,
+   "frames": 2,
+   "flags": 1,
+   "flag_names": [
+    "random"
+   ],
+   "frame_ticks": [
+    56,
+    56
+   ],
+   "restart_ticks": [
+    840,
+    2520
+   ],
+   "slot": 3
+  },
+  {
+   "start": 13,
+   "frames": 2,
+   "flags": 1,
+   "flag_names": [
+    "random"
+   ],
+   "frame_ticks": [
+    56,
+    56
+   ],
+   "restart_ticks": [
+    840,
+    2520
+   ],
+   "slot": 4
+  },
+  {
+   "start": 15,
+   "frames": 2,
+   "flags": 1,
+   "flag_names": [
+    "random"
+   ],
+   "frame_ticks": [
+    56,
+    56
+   ],
+   "restart_ticks": [
+    840,
+    2520
+   ],
+   "slot": 5
+  },
+  {
+   "start": 17,
+   "frames": 2,
+   "flags": 1,
+   "flag_names": [
+    "random"
+   ],
+   "frame_ticks": [
+    56,
+    56
+   ],
+   "restart_ticks": [
+    840,
+    2520
+   ],
+   "slot": 6
+  },
+  {
+   "start": 19,
+   "frames": 2,
+   "flags": 1,
+   "flag_names": [
+    "random"
+   ],
+   "frame_ticks": [
+    56,
+    56
+   ],
+   "restart_ticks": [
+    840,
+    2520
+   ],
+   "slot": 7
+  },
+  {
+   "start": 21,
+   "frames": 6,
+   "flags": 1,
+   "flag_names": [
+    "random"
+   ],
+   "frame_ticks": [
+    56,
+    56
+   ],
+   "restart_ticks": [
+    840,
+    2520
+   ],
+   "slot": 8
+  },
+  {
+   "start": 27,
+   "frames": 4,
+   "flags": 4,
+   "flag_names": [
+    "yoyo"
+   ],
+   "frame_ticks": [
+    56,
+    56
+   ],
+   "restart_ticks": [
+    8400,
+    2520
+   ],
+   "slot": 9
+  },
+  {
+   "start": 31,
+   "frames": 6,
+   "flags": 2,
+   "flag_names": [
+    "circular"
+   ],
+   "frame_ticks": [
+    56,
+    56
+   ],
+   "restart_ticks": [
+    840,
+    2520
+   ],
+   "slot": 10
+  },
+  {
+   "start": 37,
+   "frames": 4,
+   "flags": 1,
+   "flag_names": [
+    "random"
+   ],
+   "frame_ticks": [
+    56,
+    56
+   ],
+   "restart_ticks": [
+    56,
+    56
+   ],
+   "slot": 11
+  },
+  {
+   "start": 41,
+   "frames": 3,
+   "flags": 4,
+   "flag_names": [
+    "yoyo"
+   ],
+   "frame_ticks": [
+    84,
+    56
+   ],
+   "restart_ticks": [
+    8400,
+    2520
+   ],
+   "slot": 12
+  },
+  {
+   "start": 44,
+   "frames": 4,
+   "flags": 12,
+   "flag_names": [
+    "yoyo",
+    "wait_talking"
+   ],
+   "frame_ticks": [
+    140,
+    0
+   ],
+   "restart_ticks": [
+    2520,
+    840
+   ],
+   "slot": 13
+  },
+  {
+   "start": 48,
+   "frames": 3,
+   "flags": 12,
+   "flag_names": [
+    "yoyo",
+    "wait_talking"
+   ],
+   "frame_ticks": [
+    112,
+    56
+   ],
+   "restart_ticks": [
+    8400,
+    840
+   ],
+   "slot": 14
+  }
+ ],
+ "num_animations": 15,
+ "talk": {
+  "start": 1,
+  "frames": 4,
+  "flags": 0,
+  "flag_names": [],
+  "frame_ticks": [
+   56,
+   0
+  ],
+  "restart_ticks": [
+   70,
+   0
+  ]
+ },
+ "transition": {
+  "start": 0,
+  "frames": 0,
+  "flags": 0,
+  "flag_names": [],
+  "frame_ticks": [
+   0,
+   0
+  ],
+  "restart_ticks": [
+   0,
+   0
+  ]
+ },
+ "module": "syreen.rs",
+ "frames": [
+  {
+   "file": "syreen-000.png",
+   "x": 0,
+   "y": 0,
+   "w": 243,
+   "h": 107
+  },
+  {
+   "file": "syreen-001.png",
+   "x": 189,
+   "y": 37,
+   "w": 14,
+   "h": 8
+  },
+  {
+   "file": "syreen-002.png",
+   "x": 189,
+   "y": 37,
+   "w": 14,
+   "h": 8
+  },
+  {
+   "file": "syreen-003.png",
+   "x": 189,
+   "y": 37,
+   "w": 14,
+   "h": 8
+  },
+  {
+   "file": "syreen-004.png",
+   "x": 189,
+   "y": 37,
+   "w": 14,
+   "h": 8
+  },
+  {
+   "file": "syreen-005.png",
+   "x": 58,
+   "y": 42,
+   "w": 10,
+   "h": 5
+  },
+  {
+   "file": "syreen-006.png",
+   "x": 58,
+   "y": 42,
+   "w": 10,
+   "h": 5
+  },
+  {
+   "file": "syreen-007.png",
+   "x": 68,
+   "y": 39,
+   "w": 8,
+   "h": 5
+  },
+  {
+   "file": "syreen-008.png",
+   "x": 68,
+   "y": 39,
+   "w": 8,
+   "h": 5
+  },
+  {
+   "file": "syreen-009.png",
+   "x": 80,
+   "y": 39,
+   "w": 8,
+   "h": 3
+  },
+  {
+   "file": "syreen-010.png",
+   "x": 80,
+   "y": 39,
+   "w": 8,
+   "h": 3
+  },
+  {
+   "file": "syreen-011.png",
+   "x": 88,
+   "y": 48,
+   "w": 10,
+   "h": 4
+  },
+  {
+   "file": "syreen-012.png",
+   "x": 88,
+   "y": 48,
+   "w": 10,
+   "h": 4
+  },
+  {
+   "file": "syreen-013.png",
+   "x": 91,
+   "y": 38,
+   "w": 11,
+   "h": 4
+  },
+  {
+   "file": "syreen-014.png",
+   "x": 91,
+   "y": 38,
+   "w": 11,
+   "h": 4
+  },
+  {
+   "file": "syreen-015.png",
+   "x": 104,
+   "y": 50,
+   "w": 8,
+   "h": 4
+  },
+  {
+   "file": "syreen-016.png",
+   "x": 104,
+   "y": 50,
+   "w": 8,
+   "h": 4
+  },
+  {
+   "file": "syreen-017.png",
+   "x": 71,
+   "y": 45,
+   "w": 12,
+   "h": 5
+  },
+  {
+   "file": "syreen-018.png",
+   "x": 71,
+   "y": 45,
+   "w": 12,
+   "h": 5
+  },
+  {
+   "file": "syreen-019.png",
+   "x": 146,
+   "y": 39,
+   "w": 10,
+   "h": 4
+  },
+  {
+   "file": "syreen-020.png",
+   "x": 146,
+   "y": 39,
+   "w": 10,
+   "h": 4
+  },
+  {
+   "file": "syreen-021.png",
+   "x": 135,
+   "y": 85,
+   "w": 19,
+   "h": 6
+  },
+  {
+   "file": "syreen-022.png",
+   "x": 135,
+   "y": 85,
+   "w": 19,
+   "h": 6
+  },
+  {
+   "file": "syreen-023.png",
+   "x": 135,
+   "y": 85,
+   "w": 19,
+   "h": 6
+  },
+  {
+   "file": "syreen-024.png",
+   "x": 135,
+   "y": 85,
+   "w": 19,
+   "h": 6
+  },
+  {
+   "file": "syreen-025.png",
+   "x": 135,
+   "y": 85,
+   "w": 19,
+   "h": 6
+  },
+  {
+   "file": "syreen-026.png",
+   "x": 135,
+   "y": 85,
+   "w": 19,
+   "h": 6
+  },
+  {
+   "file": "syreen-027.png",
+   "x": 188,
+   "y": 25,
+   "w": 17,
+   "h": 5
+  },
+  {
+   "file": "syreen-028.png",
+   "x": 188,
+   "y": 25,
+   "w": 17,
+   "h": 5
+  },
+  {
+   "file": "syreen-029.png",
+   "x": 188,
+   "y": 25,
+   "w": 17,
+   "h": 5
+  },
+  {
+   "file": "syreen-030.png",
+   "x": 188,
+   "y": 25,
+   "w": 17,
+   "h": 5
+  },
+  {
+   "file": "syreen-031.png",
+   "x": 164,
+   "y": 87,
+   "w": 16,
+   "h": 12
+  },
+  {
+   "file": "syreen-032.png",
+   "x": 164,
+   "y": 87,
+   "w": 16,
+   "h": 12
+  },
+  {
+   "file": "syreen-033.png",
+   "x": 164,
+   "y": 87,
+   "w": 16,
+   "h": 12
+  },
+  {
+   "file": "syreen-034.png",
+   "x": 164,
+   "y": 87,
+   "w": 16,
+   "h": 12
+  },
+  {
+   "file": "syreen-035.png",
+   "x": 164,
+   "y": 87,
+   "w": 16,
+   "h": 12
+  },
+  {
+   "file": "syreen-036.png",
+   "x": 164,
+   "y": 87,
+   "w": 16,
+   "h": 12
+  },
+  {
+   "file": "syreen-037.png",
+   "x": 113,
+   "y": 41,
+   "w": 31,
+   "h": 8
+  },
+  {
+   "file": "syreen-038.png",
+   "x": 113,
+   "y": 41,
+   "w": 31,
+   "h": 8
+  },
+  {
+   "file": "syreen-039.png",
+   "x": 113,
+   "y": 41,
+   "w": 31,
+   "h": 8
+  },
+  {
+   "file": "syreen-040.png",
+   "x": 113,
+   "y": 41,
+   "w": 31,
+   "h": 8
+  },
+  {
+   "file": "syreen-041.png",
+   "x": 13,
+   "y": 48,
+   "w": 124,
+   "h": 33
+  },
+  {
+   "file": "syreen-042.png",
+   "x": 13,
+   "y": 48,
+   "w": 124,
+   "h": 33
+  },
+  {
+   "file": "syreen-043.png",
+   "x": 13,
+   "y": 48,
+   "w": 124,
+   "h": 33
+  },
+  {
+   "file": "syreen-044.png",
+   "x": 143,
+   "y": 36,
+   "w": 72,
+   "h": 43
+  },
+  {
+   "file": "syreen-045.png",
+   "x": 143,
+   "y": 36,
+   "w": 72,
+   "h": 43
+  },
+  {
+   "file": "syreen-046.png",
+   "x": 143,
+   "y": 36,
+   "w": 72,
+   "h": 43
+  },
+  {
+   "file": "syreen-047.png",
+   "x": 143,
+   "y": 36,
+   "w": 72,
+   "h": 43
+  },
+  {
+   "file": "syreen-048.png",
+   "x": 177,
+   "y": 12,
+   "w": 40,
+   "h": 33
+  },
+  {
+   "file": "syreen-049.png",
+   "x": 177,
+   "y": 12,
+   "w": 40,
+   "h": 33
+  },
+  {
+   "file": "syreen-050.png",
+   "x": 177,
+   "y": 12,
+   "w": 40,
+   "h": 33
+  }
+ ]
+}

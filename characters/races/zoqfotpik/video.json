@@ -1,0 +1,60 @@
+{
+ "race": "zoqfotpik",
+ "voice": "/home/acoliver/projects/uqm/branch-1/tmp/3d/races/zoqfotpik/combo.ogg",
+ "plate": "/home/acoliver/projects/uqm/branch-1/tmp/3d/races/zoqfotpik/plate.png",
+ "profile": "wet",
+ "camera": {
+  "fill": 0.8,
+  "lens": 35,
+  "elev": 0.1
+ },
+ "instances": [
+  {
+   "model": "/home/acoliver/projects/uqm/branch-1/tmp/3d/races/zoqfotpik/zoq/model.glb",
+   "anim": "/home/acoliver/projects/uqm/branch-1/tmp/3d/races/zoqfotpik/zoq/anim.json",
+   "pos": [
+    -1.0,
+    0,
+    0
+   ],
+   "width": 0.8,
+   "yaw": 15,
+   "speaker": true,
+   "seed": 7,
+   "talk_window": [
+    0.0,
+    12.5
+   ]
+  },
+  {
+   "model": "/home/acoliver/projects/uqm/branch-1/tmp/3d/races/zoqfotpik/fot/model.glb",
+   "anim": "/home/acoliver/projects/uqm/branch-1/tmp/3d/races/zoqfotpik/fot/anim.json",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "width": 0.8,
+   "yaw": 0,
+   "speaker": false,
+   "seed": 20
+  },
+  {
+   "model": "/home/acoliver/projects/uqm/branch-1/tmp/3d/races/zoqfotpik/pik/model.glb",
+   "anim": "/home/acoliver/projects/uqm/branch-1/tmp/3d/races/zoqfotpik/pik/anim.json",
+   "pos": [
+    1.0,
+    0,
+    0
+   ],
+   "width": 0.7,
+   "yaw": -15,
+   "speaker": true,
+   "seed": 33,
+   "talk_window": [
+    12.85,
+    16.4
+   ]
+  }
+ ]
+}

@@ -1,0 +1,399 @@
+{
+ "ambient": [
+  {
+   "start": 4,
+   "frames": 5,
+   "flags": 12,
+   "flag_names": [
+    "yoyo",
+    "wait_talking"
+   ],
+   "frame_ticks": [
+    84,
+    84
+   ],
+   "restart_ticks": [
+    840,
+    2520
+   ],
+   "slot": 0
+  },
+  {
+   "start": 9,
+   "frames": 10,
+   "flags": 2,
+   "flag_names": [
+    "circular"
+   ],
+   "frame_ticks": [
+    56,
+    0
+   ],
+   "restart_ticks": [
+    840,
+    2520
+   ],
+   "slot": 1
+  },
+  {
+   "start": 19,
+   "frames": 10,
+   "flags": 2,
+   "flag_names": [
+    "circular"
+   ],
+   "frame_ticks": [
+    56,
+    0
+   ],
+   "restart_ticks": [
+    840,
+    2520
+   ],
+   "slot": 2
+  },
+  {
+   "start": 29,
+   "frames": 13,
+   "flags": 2,
+   "flag_names": [
+    "circular"
+   ],
+   "frame_ticks": [
+    56,
+    0
+   ],
+   "restart_ticks": [
+    840,
+    2520
+   ],
+   "slot": 3
+  }
+ ],
+ "num_animations": 4,
+ "talk": {
+  "start": 1,
+  "frames": 3,
+  "flags": 0,
+  "flag_names": [],
+  "frame_ticks": [
+   56,
+   0
+  ],
+  "restart_ticks": [
+   70,
+   0
+  ]
+ },
+ "transition": {
+  "start": 0,
+  "frames": 0,
+  "flags": 0,
+  "flag_names": [],
+  "frame_ticks": [
+   0,
+   0
+  ],
+  "restart_ticks": [
+   0,
+   0
+  ]
+ },
+ "module": "supox.rs",
+ "frames": [
+  {
+   "file": "supox-000.png",
+   "x": 0,
+   "y": 0,
+   "w": 243,
+   "h": 107
+  },
+  {
+   "file": "supox-001.png",
+   "x": 81,
+   "y": 30,
+   "w": 17,
+   "h": 14
+  },
+  {
+   "file": "supox-002.png",
+   "x": 81,
+   "y": 30,
+   "w": 17,
+   "h": 14
+  },
+  {
+   "file": "supox-003.png",
+   "x": 81,
+   "y": 30,
+   "w": 17,
+   "h": 14
+  },
+  {
+   "file": "supox-004.png",
+   "x": 66,
+   "y": 14,
+   "w": 36,
+   "h": 30
+  },
+  {
+   "file": "supox-005.png",
+   "x": 66,
+   "y": 14,
+   "w": 36,
+   "h": 30
+  },
+  {
+   "file": "supox-006.png",
+   "x": 66,
+   "y": 14,
+   "w": 36,
+   "h": 30
+  },
+  {
+   "file": "supox-007.png",
+   "x": 66,
+   "y": 14,
+   "w": 36,
+   "h": 30
+  },
+  {
+   "file": "supox-008.png",
+   "x": 66,
+   "y": 14,
+   "w": 36,
+   "h": 30
+  },
+  {
+   "file": "supox-009.png",
+   "x": 4,
+   "y": 56,
+   "w": 40,
+   "h": 28
+  },
+  {
+   "file": "supox-010.png",
+   "x": 4,
+   "y": 56,
+   "w": 40,
+   "h": 28
+  },
+  {
+   "file": "supox-011.png",
+   "x": 4,
+   "y": 56,
+   "w": 40,
+   "h": 28
+  },
+  {
+   "file": "supox-012.png",
+   "x": 4,
+   "y": 56,
+   "w": 40,
+   "h": 28
+  },
+  {
+   "file": "supox-013.png",
+   "x": 4,
+   "y": 56,
+   "w": 40,
+   "h": 28
+  },
+  {
+   "file": "supox-014.png",
+   "x": 4,
+   "y": 56,
+   "w": 40,
+   "h": 28
+  },
+  {
+   "file": "supox-015.png",
+   "x": 4,
+   "y": 56,
+   "w": 40,
+   "h": 28
+  },
+  {
+   "file": "supox-016.png",
+   "x": 4,
+   "y": 56,
+   "w": 40,
+   "h": 28
+  },
+  {
+   "file": "supox-017.png",
+   "x": 4,
+   "y": 56,
+   "w": 40,
+   "h": 28
+  },
+  {
+   "file": "supox-018.png",
+   "x": 4,
+   "y": 56,
+   "w": 40,
+   "h": 28
+  },
+  {
+   "file": "supox-019.png",
+   "x": 199,
+   "y": 35,
+   "w": 37,
+   "h": 29
+  },
+  {
+   "file": "supox-020.png",
+   "x": 199,
+   "y": 35,
+   "w": 37,
+   "h": 29
+  },
+  {
+   "file": "supox-021.png",
+   "x": 199,
+   "y": 35,
+   "w": 37,
+   "h": 29
+  },
+  {
+   "file": "supox-022.png",
+   "x": 199,
+   "y": 35,
+   "w": 37,
+   "h": 29
+  },
+  {
+   "file": "supox-023.png",
+   "x": 199,
+   "y": 35,
+   "w": 37,
+   "h": 29
+  },
+  {
+   "file": "supox-024.png",
+   "x": 199,
+   "y": 35,
+   "w": 37,
+   "h": 29
+  },
+  {
+   "file": "supox-025.png",
+   "x": 199,
+   "y": 35,
+   "w": 37,
+   "h": 29
+  },
+  {
+   "file": "supox-026.png",
+   "x": 199,
+   "y": 35,
+   "w": 37,
+   "h": 29
+  },
+  {
+   "file": "supox-027.png",
+   "x": 199,
+   "y": 35,
+   "w": 37,
+   "h": 29
+  },
+  {
+   "file": "supox-028.png",
+   "x": 199,
+   "y": 35,
+   "w": 37,
+   "h": 29
+  },
+  {
+   "file": "supox-029.png",
+   "x": 206,
+   "y": 74,
+   "w": 22,
+   "h": 21
+  },
+  {
+   "file": "supox-030.png",
+   "x": 206,
+   "y": 74,
+   "w": 22,
+   "h": 21
+  },
+  {
+   "file": "supox-031.png",
+   "x": 206,
+   "y": 74,
+   "w": 22,
+   "h": 21
+  },
+  {
+   "file": "supox-032.png",
+   "x": 206,
+   "y": 74,
+   "w": 22,
+   "h": 21
+  },
+  {
+   "file": "supox-033.png",
+   "x": 206,
+   "y": 74,
+   "w": 22,
+   "h": 21
+  },
+  {
+   "file": "supox-034.png",
+   "x": 206,
+   "y": 74,
+   "w": 22,
+   "h": 21
+  },
+  {
+   "file": "supox-035.png",
+   "x": 206,
+   "y": 74,
+   "w": 22,
+   "h": 21
+  },
+  {
+   "file": "supox-036.png",
+   "x": 206,
+   "y": 74,
+   "w": 22,
+   "h": 21
+  },
+  {
+   "file": "supox-037.png",
+   "x": 206,
+   "y": 74,
+   "w": 22,
+   "h": 21
+  },
+  {
+   "file": "supox-038.png",
+   "x": 206,
+   "y": 74,
+   "w": 22,
+   "h": 21
+  },
+  {
+   "file": "supox-039.png",
+   "x": 206,
+   "y": 74,
+   "w": 22,
+   "h": 21
+  },
+  {
+   "file": "supox-040.png",
+   "x": 206,
+   "y": 74,
+   "w": 22,
+   "h": 21
+  },
+  {
+   "file": "supox-041.png",
+   "x": 206,
+   "y": 74,
+   "w": 22,
+   "h": 21
+  }
+ ]
+}

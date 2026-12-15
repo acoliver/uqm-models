@@ -1,0 +1,13 @@
+{
+ "race": "probe",
+ "key": "NOMINAL_FUNCTION_3",
+ "ogg": "/home/acoliver/projects/uqm/branch-1/sc2/content/addons/3dovoice/probe/probe-014.ogg",
+ "duration": 11.21,
+ "text": [
+  "I WILL INITIATE SYSTEMS CHECK LEVEL FOUR.",
+  "CHECKING... CHECKING... CHECKING...",
+  "SYSTEMS CHECK LEVEL FOUR REPORTS NO ABNORMALITIES OR MALFUNCTIONS."
+ ],
+ "txt": "/home/acoliver/projects/uqm/branch-1/sc2/content/base/comm/probe/probe.txt",
+ "ts": "/home/acoliver/projects/uqm/branch-1/sc2/content/addons/3dovoice/probe/probe.ts"
+}

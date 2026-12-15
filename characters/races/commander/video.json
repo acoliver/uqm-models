@@ -1,0 +1,28 @@
+{
+ "race": "commander",
+ "voice": "/home/acoliver/projects/uqm/branch-1/sc2/content/addons/3dovoice/commander/commander-001.ogg",
+ "plate": "/home/acoliver/projects/uqm/branch-1/tmp/3d/races/commander/plate.png",
+ "profile": "fur",
+ "camera": {
+  "fill": 2.0,
+  "lens": 50,
+  "elev": 0.02,
+  "aim_z": 0.3,
+  "shift_x": 0.12
+ },
+ "instances": [
+  {
+   "model": "/home/acoliver/projects/uqm/branch-1/tmp/3d/races/commander/model.glb",
+   "anim": "/home/acoliver/projects/uqm/branch-1/tmp/3d/races/commander/anim.json",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "width": 1.0,
+   "yaw": 0,
+   "speaker": true,
+   "seed": 7
+  }
+ ]
+}

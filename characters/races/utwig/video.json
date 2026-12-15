@@ -1,0 +1,27 @@
+{
+ "race": "utwig",
+ "voice": "/home/acoliver/projects/uqm/branch-1/sc2/content/addons/3dovoice/utwig/utwig-003.ogg",
+ "plate": "/home/acoliver/projects/uqm/branch-1/tmp/3d/races/utwig/plate.png",
+ "profile": "fur",
+ "camera": {
+  "fill": 2.1,
+  "lens": 45,
+  "elev": 0.05,
+  "aim_z": 0.38
+ },
+ "instances": [
+  {
+   "model": "/home/acoliver/projects/uqm/branch-1/tmp/3d/races/utwig/model.glb",
+   "anim": "/home/acoliver/projects/uqm/branch-1/tmp/3d/races/utwig/anim.json",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "width": 1.0,
+   "yaw": 0,
+   "speaker": true,
+   "seed": 7
+  }
+ ]
+}

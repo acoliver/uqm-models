@@ -1,0 +1,9 @@
+{
+ "prompts": {
+  "hero": "Photorealistic creature-design concept of the Shofixti from the reference: a small fierce marsupial warrior alien with a wolf-raccoon face, dense two-tone coarse fur in tan and warm grey, dark eye mask around one white-blind and one glowing red eye, pale cream muzzle, pointed upright ears, dark wet nose, snarling mouth with small sharp teeth like a Tasmanian devil. Red lacquered samurai-style armour with gold trim and a gold chevron chest emblem, seated in an orange spacecraft cockpit with a hand on each joystick, red chair back, wires, starfield through the canopy. Macro photography, cinematic warm orange lighting, shallow depth of field. No text, no frame.",
+  "turnaround": "Character turnaround model sheet of the exact creature in the reference image, three views side by side in one row on a plain pure white background, same scale and same height, orthographic camera, flat even studio lighting, soft contact shadow only. Left: FRONT view. Middle: LEFT SIDE profile facing image-left. Right: BACK view. Full standing body of one Shofixti with red and gold samurai armour, fur legs, bushy tail, limbs slightly away from the body, no cockpit or props. No text, no labels.",
+  "plate": "Photoreal 16:9 background plate of the orange Shofixti spacecraft cockpit from the reference: empty red padded pilot chair, yellow and orange canopy arches with green trim, wires and coiled hose, yellow console with two joysticks, radar screen, red and green button glows, starfield through the canopy. No creature or character. Slightly soft focus. No text."
+ },
+ "profile": "fur",
+ "notes": "Hero, turnaround and plate kept as generated earlier after review. Added a full standing body, legs and tail to the turnaround since the portrait shows only the seated upper body; one eye is white/blind and the other red as in the sprite."
+}

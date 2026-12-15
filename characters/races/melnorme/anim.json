@@ -1,0 +1,102 @@
+{
+ "eyes": [
+  {
+   "name": "central eye",
+   "x": 0.505,
+   "z": 0.63,
+   "r": 0.112,
+   "ry": 0.103,
+   "lid_rgb": [
+    0.56,
+    0.17,
+    0.035
+   ]
+  }
+ ],
+ "blink": "independent",
+ "mouth": null,
+ "talk": [
+  "body",
+  "parts"
+ ],
+ "parts": [
+  {
+   "name": "left side lobe",
+   "anchor": [
+    0.29,
+    0.64
+   ],
+   "tip": [
+    0.075,
+    0.46
+   ],
+   "r": 0.17,
+   "motion": "pulse",
+   "amp": 5,
+   "period_s": 3.0,
+   "slot": 2,
+   "talk": false
+  },
+  {
+   "name": "right side lobe",
+   "anchor": [
+    0.755,
+    0.64
+   ],
+   "tip": [
+    0.93,
+    0.46
+   ],
+   "r": 0.17,
+   "motion": "pulse",
+   "amp": 5,
+   "period_s": 3.4,
+   "slot": 3,
+   "talk": false
+  }
+ ],
+ "glows": [],
+ "idle": {
+  "sway_deg": 1.5,
+  "breath": 0.01,
+  "pivot_z": 0
+ },
+ "jaw": {
+  "line": [
+   [
+    0.31,
+    0.35
+   ],
+   [
+    0.5,
+    0.347
+   ],
+   [
+    0.71,
+    0.35
+   ]
+  ],
+  "slit": 0.001,
+  "cavity": 0.06,
+  "depth": 0.09,
+  "chin_z": 0.27,
+  "x_pad": 0.03,
+  "hinge_depth": 0.14,
+  "open_deg": 14,
+  "hard_edge": true
+ },
+ "cover": [
+  {
+   "x": 0.135,
+   "z": 0.385,
+   "rx": 0.075,
+   "rz": 0.05
+  },
+  {
+   "x": 0.865,
+   "z": 0.385,
+   "rx": 0.075,
+   "rz": 0.05
+  }
+ ]
+}

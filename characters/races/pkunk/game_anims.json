@@ -1,0 +1,195 @@
+{
+ "ambient": [
+  {
+   "start": 3,
+   "frames": 4,
+   "flags": 10,
+   "flag_names": [
+    "circular",
+    "wait_talking"
+   ],
+   "frame_ticks": [
+    28,
+    0
+   ],
+   "restart_ticks": [
+    840,
+    2520
+   ],
+   "slot": 0
+  },
+  {
+   "start": 7,
+   "frames": 4,
+   "flags": 12,
+   "flag_names": [
+    "yoyo",
+    "wait_talking"
+   ],
+   "frame_ticks": [
+    84,
+    0
+   ],
+   "restart_ticks": [
+    840,
+    2520
+   ],
+   "slot": 1
+  },
+  {
+   "start": 11,
+   "frames": 3,
+   "flags": 12,
+   "flag_names": [
+    "yoyo",
+    "wait_talking"
+   ],
+   "frame_ticks": [
+    28,
+    0
+   ],
+   "restart_ticks": [
+    840,
+    2520
+   ],
+   "slot": 2
+  }
+ ],
+ "num_animations": 3,
+ "talk": {
+  "start": 1,
+  "frames": 2,
+  "flags": 0,
+  "flag_names": [],
+  "frame_ticks": [
+   56,
+   140
+  ],
+  "restart_ticks": [
+   70,
+   420
+  ]
+ },
+ "transition": {
+  "start": 0,
+  "frames": 0,
+  "flags": 0,
+  "flag_names": [],
+  "frame_ticks": [
+   0,
+   0
+  ],
+  "restart_ticks": [
+   0,
+   0
+  ]
+ },
+ "module": "pkunk.rs",
+ "frames": [
+  {
+   "file": "pkunk-000.png",
+   "x": 0,
+   "y": 0,
+   "w": 243,
+   "h": 107
+  },
+  {
+   "file": "pkunk-001.png",
+   "x": 17,
+   "y": 0,
+   "w": 221,
+   "h": 92
+  },
+  {
+   "file": "pkunk-002.png",
+   "x": 17,
+   "y": 0,
+   "w": 221,
+   "h": 92
+  },
+  {
+   "file": "pkunk-003.png",
+   "x": 40,
+   "y": 70,
+   "w": 47,
+   "h": 37
+  },
+  {
+   "file": "pkunk-004.png",
+   "x": 40,
+   "y": 70,
+   "w": 47,
+   "h": 37
+  },
+  {
+   "file": "pkunk-005.png",
+   "x": 40,
+   "y": 70,
+   "w": 47,
+   "h": 37
+  },
+  {
+   "file": "pkunk-006.png",
+   "x": 40,
+   "y": 70,
+   "w": 47,
+   "h": 37
+  },
+  {
+   "file": "pkunk-007.png",
+   "x": 70,
+   "y": 44,
+   "w": 11,
+   "h": 8
+  },
+  {
+   "file": "pkunk-008.png",
+   "x": 70,
+   "y": 44,
+   "w": 11,
+   "h": 8
+  },
+  {
+   "file": "pkunk-009.png",
+   "x": 70,
+   "y": 44,
+   "w": 11,
+   "h": 8
+  },
+  {
+   "file": "pkunk-010.png",
+   "x": 70,
+   "y": 44,
+   "w": 11,
+   "h": 8
+  },
+  {
+   "file": "pkunk-011.png",
+   "x": 64,
+   "y": 42,
+   "w": 30,
+   "h": 19
+  },
+  {
+   "file": "pkunk-012.png",
+   "x": 64,
+   "y": 42,
+   "w": 30,
+   "h": 19
+  },
+  {
+   "file": "pkunk-013.png",
+   "x": 64,
+   "y": 42,
+   "w": 30,
+   "h": 19
+  },
+  {
+   "file": "pkunk-014.png",
+   "x": 64,
+   "y": 42,
+   "w": 30,
+   "h": 19
+  }
+ ]
+}

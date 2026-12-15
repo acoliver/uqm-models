@@ -1,0 +1,279 @@
+{
+ "ambient": [
+  {
+   "start": 6,
+   "frames": 5,
+   "flags": 2,
+   "flag_names": [
+    "circular"
+   ],
+   "frame_ticks": [
+    42,
+    0
+   ],
+   "restart_ticks": [
+    840,
+    2520
+   ],
+   "slot": 0
+  },
+  {
+   "start": 11,
+   "frames": 5,
+   "flags": 2,
+   "flag_names": [
+    "circular"
+   ],
+   "frame_ticks": [
+    42,
+    0
+   ],
+   "restart_ticks": [
+    840,
+    2520
+   ],
+   "slot": 1
+  },
+  {
+   "start": 16,
+   "frames": 5,
+   "flags": 2,
+   "flag_names": [
+    "circular"
+   ],
+   "frame_ticks": [
+    42,
+    0
+   ],
+   "restart_ticks": [
+    840,
+    2520
+   ],
+   "slot": 2
+  },
+  {
+   "start": 21,
+   "frames": 6,
+   "flags": 2,
+   "flag_names": [
+    "circular"
+   ],
+   "frame_ticks": [
+    42,
+    0
+   ],
+   "restart_ticks": [
+    840,
+    2520
+   ],
+   "slot": 3
+  }
+ ],
+ "num_animations": 4,
+ "talk": {
+  "start": 1,
+  "frames": 5,
+  "flags": 0,
+  "flag_names": [],
+  "frame_ticks": [
+   56,
+   0
+  ],
+  "restart_ticks": [
+   70,
+   0
+  ]
+ },
+ "module": "ilwrath.rs",
+ "frames": [
+  {
+   "file": "ilwrath-000.png",
+   "x": 0,
+   "y": 0,
+   "w": 243,
+   "h": 107
+  },
+  {
+   "file": "ilwrath-001.png",
+   "x": 108,
+   "y": 23,
+   "w": 30,
+   "h": 31
+  },
+  {
+   "file": "ilwrath-002.png",
+   "x": 108,
+   "y": 23,
+   "w": 30,
+   "h": 31
+  },
+  {
+   "file": "ilwrath-003.png",
+   "x": 108,
+   "y": 23,
+   "w": 30,
+   "h": 31
+  },
+  {
+   "file": "ilwrath-004.png",
+   "x": 108,
+   "y": 23,
+   "w": 29,
+   "h": 31
+  },
+  {
+   "file": "ilwrath-005.png",
+   "x": 108,
+   "y": 23,
+   "w": 30,
+   "h": 31
+  },
+  {
+   "file": "ilwrath-006.png",
+   "x": 73,
+   "y": 11,
+   "w": 9,
+   "h": 9
+  },
+  {
+   "file": "ilwrath-007.png",
+   "x": 73,
+   "y": 11,
+   "w": 9,
+   "h": 9
+  },
+  {
+   "file": "ilwrath-008.png",
+   "x": 73,
+   "y": 11,
+   "w": 9,
+   "h": 9
+  },
+  {
+   "file": "ilwrath-009.png",
+   "x": 73,
+   "y": 11,
+   "w": 9,
+   "h": 9
+  },
+  {
+   "file": "ilwrath-010.png",
+   "x": 73,
+   "y": 11,
+   "w": 9,
+   "h": 9
+  },
+  {
+   "file": "ilwrath-011.png",
+   "x": 53,
+   "y": 85,
+   "w": 9,
+   "h": 9
+  },
+  {
+   "file": "ilwrath-012.png",
+   "x": 53,
+   "y": 85,
+   "w": 9,
+   "h": 9
+  },
+  {
+   "file": "ilwrath-013.png",
+   "x": 53,
+   "y": 85,
+   "w": 9,
+   "h": 9
+  },
+  {
+   "file": "ilwrath-014.png",
+   "x": 53,
+   "y": 85,
+   "w": 9,
+   "h": 9
+  },
+  {
+   "file": "ilwrath-015.png",
+   "x": 53,
+   "y": 85,
+   "w": 9,
+   "h": 9
+  },
+  {
+   "file": "ilwrath-016.png",
+   "x": 183,
+   "y": 85,
+   "w": 9,
+   "h": 9
+  },
+  {
+   "file": "ilwrath-017.png",
+   "x": 183,
+   "y": 85,
+   "w": 9,
+   "h": 9
+  },
+  {
+   "file": "ilwrath-018.png",
+   "x": 183,
+   "y": 85,
+   "w": 10,
+   "h": 9
+  },
+  {
+   "file": "ilwrath-019.png",
+   "x": 183,
+   "y": 85,
+   "w": 9,
+   "h": 9
+  },
+  {
+   "file": "ilwrath-020.png",
+   "x": 183,
+   "y": 85,
+   "w": 9,
+   "h": 9
+  },
+  {
+   "file": "ilwrath-021.png",
+   "x": 171,
+   "y": 22,
+   "w": 18,
+   "h": 26
+  },
+  {
+   "file": "ilwrath-022.png",
+   "x": 171,
+   "y": 22,
+   "w": 18,
+   "h": 26
+  },
+  {
+   "file": "ilwrath-023.png",
+   "x": 171,
+   "y": 22,
+   "w": 18,
+   "h": 26
+  },
+  {
+   "file": "ilwrath-024.png",
+   "x": 171,
+   "y": 22,
+   "w": 18,
+   "h": 26
+  },
+  {
+   "file": "ilwrath-025.png",
+   "x": 171,
+   "y": 22,
+   "w": 18,
+   "h": 26
+  },
+  {
+   "file": "ilwrath-026.png",
+   "x": 171,
+   "y": 22,
+   "w": 18,
+   "h": 26
+  }
+ ]
+}

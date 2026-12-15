@@ -1,0 +1,9 @@
+{
+  "prompts": {
+    "hero": "kept unchanged from the previous run (hero.png)",
+    "turnaround": "Character turnaround model sheet, three views (front | left side facing image-left | back) on pure white, orthographic, flat even light. One squat obese pale-pink Druuge alone in the suspended crouch: shoulders raised outward, upper arms lifted up and out with open empty hands above shoulder height, head sunk between shoulders, thighs and knees drawn up beside the round belly, lower legs and clawed feet dangling. No chains, cuffs, harness, perch or props. Matte rough woven crimson cloth tunic with gold trim, distinct from the oily wrinkled pink skin; wet glossy beads at nostrils, mouth corners and ears. Nothing cropped, no text.",
+    "plate": "kept unchanged from the previous run (plate.png)"
+  },
+  "profile": "skin",
+  "notes": "Review model_1 failed because the old turnaround showed a standing figure with arms down. The new turnaround shows the suspended crouch (raised outward arms, knees drawn up beside the belly, dangling feet) in all three views, with the chains and cuffs removed so the 3D model is the creature alone. The tunic is now matte woven cloth with gold trim, separate from the oily skin, and the wet sheen stays at the mouth, nostrils and ears. Doubtful: the fingers are splayed claw-like, and the nostril and ear secretions are subtle at turnaround scale, so they may need emphasis in the texture pass."
+}

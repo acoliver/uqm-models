@@ -1,0 +1,9 @@
+{
+  "prompts": {
+    "hero": "kept from earlier run: photoreal Arilou seated cross-legged holding a glowing yellow-green orb, black violet/teal/red swirl backdrop (hero.png checked and already shows the orb)",
+    "turnaround": "Character turnaround model sheet of the small alien in the reference, front | left side facing image-left | back, pure white background, orthographic, flat even light. Seated cross-legged in meditation, pale leaf-green semi-translucent skin with damp satin sheen, oversized childlike head with dark almond eyes and wide gentle smile, clean fitted blue-black high-collared suit with magenta piping and no pale streaks. A clearly visible round glowing yellow-green orb held between two open hands in front of the chest, slender separated fingers around it with gaps between fingertips, skin ending cleanly at the wrists. Real volume in the side view, nothing cropped, no text.",
+    "plate": "kept from earlier run: backdrop plate without creature"
+  },
+  "profile": "wet",
+  "notes": "Turnaround redone after a failed model review: the old model lost the glowing yellow-green orb, had crowded lump hands and yellow-olive skin. The new sheet shows the orb in all three views between open, separated slender fingers, pale leaf-green skin and a clean blue-black suit; hero.png kept because it already shows the orb. The silver scaled midriff panel and thin head band come from hero.png; the sprite does not show them."
+}

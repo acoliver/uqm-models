@@ -1,0 +1,464 @@
+{
+ "ambient": [
+  {
+   "start": 7,
+   "frames": 6,
+   "flags": 2,
+   "flag_names": [
+    "circular"
+   ],
+   "frame_ticks": [
+    56,
+    0
+   ],
+   "restart_ticks": [
+    840,
+    2520
+   ],
+   "slot": 0
+  },
+  {
+   "start": 13,
+   "frames": 7,
+   "flags": 2,
+   "flag_names": [
+    "circular"
+   ],
+   "frame_ticks": [
+    56,
+    0
+   ],
+   "restart_ticks": [
+    840,
+    2520
+   ],
+   "slot": 1
+  },
+  {
+   "start": 20,
+   "frames": 3,
+   "flags": 4,
+   "flag_names": [
+    "yoyo"
+   ],
+   "frame_ticks": [
+    56,
+    0
+   ],
+   "restart_ticks": [
+    840,
+    2520
+   ],
+   "slot": 2
+  },
+  {
+   "start": 23,
+   "frames": 3,
+   "flags": 4,
+   "flag_names": [
+    "yoyo"
+   ],
+   "frame_ticks": [
+    56,
+    0
+   ],
+   "restart_ticks": [
+    840,
+    2520
+   ],
+   "slot": 3
+  },
+  {
+   "start": 26,
+   "frames": 3,
+   "flags": 4,
+   "flag_names": [
+    "yoyo"
+   ],
+   "frame_ticks": [
+    56,
+    0
+   ],
+   "restart_ticks": [
+    840,
+    2520
+   ],
+   "slot": 4
+  },
+  {
+   "start": 29,
+   "frames": 4,
+   "flags": 1,
+   "flag_names": [
+    "random"
+   ],
+   "frame_ticks": [
+    84,
+    0
+   ],
+   "restart_ticks": [
+    84,
+    0
+   ],
+   "slot": 5
+  },
+  {
+   "start": 33,
+   "frames": 5,
+   "flags": 0,
+   "flag_names": [],
+   "frame_ticks": [
+    84,
+    0
+   ],
+   "restart_ticks": [
+    840,
+    2520
+   ],
+   "slot": 6
+  },
+  {
+   "start": 38,
+   "frames": 4,
+   "flags": 2,
+   "flag_names": [
+    "circular"
+   ],
+   "frame_ticks": [
+    84,
+    0
+   ],
+   "restart_ticks": [
+    840,
+    2520
+   ],
+   "slot": 7
+  }
+ ],
+ "num_animations": 8,
+ "talk": {
+  "start": 2,
+  "frames": 5,
+  "flags": 0,
+  "flag_names": [],
+  "frame_ticks": [
+   56,
+   0
+  ],
+  "restart_ticks": [
+   70,
+   0
+  ]
+ },
+ "transition": {
+  "start": 1,
+  "frames": 2,
+  "flags": 0,
+  "flag_names": [],
+  "frame_ticks": [
+   140,
+   0
+  ],
+  "restart_ticks": [
+   0,
+   0
+  ]
+ },
+ "module": "blackur.rs",
+ "frames": [
+  {
+   "file": "kohrah-000.png",
+   "x": 0,
+   "y": 0,
+   "w": 243,
+   "h": 107
+  },
+  {
+   "file": "kohrah-001.png",
+   "x": 1,
+   "y": 70,
+   "w": 67,
+   "h": 36
+  },
+  {
+   "file": "kohrah-002.png",
+   "x": 1,
+   "y": 70,
+   "w": 67,
+   "h": 36
+  },
+  {
+   "file": "kohrah-003.png",
+   "x": 1,
+   "y": 70,
+   "w": 67,
+   "h": 36
+  },
+  {
+   "file": "kohrah-004.png",
+   "x": 1,
+   "y": 70,
+   "w": 67,
+   "h": 36
+  },
+  {
+   "file": "kohrah-005.png",
+   "x": 1,
+   "y": 70,
+   "w": 67,
+   "h": 36
+  },
+  {
+   "file": "kohrah-006.png",
+   "x": 1,
+   "y": 70,
+   "w": 67,
+   "h": 36
+  },
+  {
+   "file": "kohrah-007.png",
+   "x": 98,
+   "y": 31,
+   "w": 23,
+   "h": 22
+  },
+  {
+   "file": "kohrah-008.png",
+   "x": 98,
+   "y": 31,
+   "w": 23,
+   "h": 22
+  },
+  {
+   "file": "kohrah-009.png",
+   "x": 98,
+   "y": 31,
+   "w": 23,
+   "h": 22
+  },
+  {
+   "file": "kohrah-010.png",
+   "x": 98,
+   "y": 31,
+   "w": 23,
+   "h": 22
+  },
+  {
+   "file": "kohrah-011.png",
+   "x": 98,
+   "y": 31,
+   "w": 23,
+   "h": 22
+  },
+  {
+   "file": "kohrah-012.png",
+   "x": 98,
+   "y": 31,
+   "w": 23,
+   "h": 22
+  },
+  {
+   "file": "kohrah-013.png",
+   "x": 129,
+   "y": 34,
+   "w": 26,
+   "h": 22
+  },
+  {
+   "file": "kohrah-014.png",
+   "x": 129,
+   "y": 34,
+   "w": 26,
+   "h": 22
+  },
+  {
+   "file": "kohrah-015.png",
+   "x": 129,
+   "y": 34,
+   "w": 26,
+   "h": 22
+  },
+  {
+   "file": "kohrah-016.png",
+   "x": 129,
+   "y": 34,
+   "w": 26,
+   "h": 22
+  },
+  {
+   "file": "kohrah-017.png",
+   "x": 129,
+   "y": 34,
+   "w": 26,
+   "h": 22
+  },
+  {
+   "file": "kohrah-018.png",
+   "x": 129,
+   "y": 34,
+   "w": 26,
+   "h": 22
+  },
+  {
+   "file": "kohrah-019.png",
+   "x": 129,
+   "y": 34,
+   "w": 26,
+   "h": 22
+  },
+  {
+   "file": "kohrah-020.png",
+   "x": 124,
+   "y": 27,
+   "w": 7,
+   "h": 7
+  },
+  {
+   "file": "kohrah-021.png",
+   "x": 124,
+   "y": 27,
+   "w": 7,
+   "h": 7
+  },
+  {
+   "file": "kohrah-022.png",
+   "x": 124,
+   "y": 27,
+   "w": 7,
+   "h": 7
+  },
+  {
+   "file": "kohrah-023.png",
+   "x": 97,
+   "y": 59,
+   "w": 7,
+   "h": 7
+  },
+  {
+   "file": "kohrah-024.png",
+   "x": 97,
+   "y": 59,
+   "w": 7,
+   "h": 7
+  },
+  {
+   "file": "kohrah-025.png",
+   "x": 97,
+   "y": 59,
+   "w": 7,
+   "h": 7
+  },
+  {
+   "file": "kohrah-026.png",
+   "x": 143,
+   "y": 62,
+   "w": 7,
+   "h": 6
+  },
+  {
+   "file": "kohrah-027.png",
+   "x": 143,
+   "y": 62,
+   "w": 7,
+   "h": 6
+  },
+  {
+   "file": "kohrah-028.png",
+   "x": 143,
+   "y": 62,
+   "w": 7,
+   "h": 6
+  },
+  {
+   "file": "kohrah-029.png",
+   "x": 111,
+   "y": 87,
+   "w": 28,
+   "h": 20
+  },
+  {
+   "file": "kohrah-030.png",
+   "x": 111,
+   "y": 87,
+   "w": 28,
+   "h": 20
+  },
+  {
+   "file": "kohrah-031.png",
+   "x": 111,
+   "y": 87,
+   "w": 28,
+   "h": 20
+  },
+  {
+   "file": "kohrah-032.png",
+   "x": 111,
+   "y": 87,
+   "w": 28,
+   "h": 20
+  },
+  {
+   "file": "kohrah-033.png",
+   "x": 10,
+   "y": 66,
+   "w": 31,
+   "h": 24
+  },
+  {
+   "file": "kohrah-034.png",
+   "x": 10,
+   "y": 66,
+   "w": 31,
+   "h": 24
+  },
+  {
+   "file": "kohrah-035.png",
+   "x": 10,
+   "y": 66,
+   "w": 31,
+   "h": 24
+  },
+  {
+   "file": "kohrah-036.png",
+   "x": 10,
+   "y": 66,
+   "w": 31,
+   "h": 24
+  },
+  {
+   "file": "kohrah-037.png",
+   "x": 10,
+   "y": 66,
+   "w": 31,
+   "h": 24
+  },
+  {
+   "file": "kohrah-038.png",
+   "x": 194,
+   "y": 71,
+   "w": 22,
+   "h": 20
+  },
+  {
+   "file": "kohrah-039.png",
+   "x": 194,
+   "y": 71,
+   "w": 22,
+   "h": 20
+  },
+  {
+   "file": "kohrah-040.png",
+   "x": 194,
+   "y": 71,
+   "w": 22,
+   "h": 20
+  },
+  {
+   "file": "kohrah-041.png",
+   "x": 194,
+   "y": 71,
+   "w": 22,
+   "h": 20
+  }
+ ]
+}

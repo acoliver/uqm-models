@@ -1,0 +1,8 @@
+{
+  "verdict": "fix",
+  "problems": [
+    "The background appears black instead of pure white, with broad white/gray floor or slab shapes beneath the feet.",
+    "Most legs point downward into a ground-standing spider pose; the sprite's defining pose has widely spread, sharply bent limbs extending outward around a suspended body."
+  ],
+  "fix_instructions": "Regenerate exactly three complete views ordered front, image-left-facing profile, back on a solid pure white background. Match the sprite's suspended, wide-spread pose: keep the upper pair raised around the head and spread the other long jointed limbs outward with the sprite's pronounced angular bends, rather than planting them downward as walking legs. Preserve the red segmented body, visible front eyes and mouthparts, and the sprite's purple triangular anatomical structures. Remove all floor/slab/base shapes and background remnants. Show only the creature, with no web, support, pedestal, or scenery, and leave enough white margin to contain every extended limb."
+}

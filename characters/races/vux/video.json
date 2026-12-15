@@ -1,0 +1,43 @@
+{
+ "race": "vux",
+ "voice": "/home/acoliver/projects/uqm/branch-1/sc2/content/addons/3dovoice/vux/vux-002.ogg",
+ "plate": "/home/acoliver/projects/uqm/branch-1/tmp/3d/races/vux/plate.png",
+ "profile": "wet",
+ "camera": {
+  "fill": 1.25,
+  "lens": 35,
+  "elev": 0.25,
+  "plate_strength": 0.4,
+  "table": {
+   "width": 0.85,
+   "height": 0.38,
+   "rgb": [
+    0.45,
+    0.03,
+    0.03
+   ],
+   "rim_rgb": [
+    0.85,
+    0.6,
+    0.22
+   ],
+   "roughness": 0.5
+  },
+  "aim_z": 0.12
+ },
+ "instances": [
+  {
+   "model": "/home/acoliver/projects/uqm/branch-1/tmp/3d/races/vux/model.glb",
+   "anim": "/home/acoliver/projects/uqm/branch-1/tmp/3d/races/vux/anim.json",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "width": 1.0,
+   "yaw": 0,
+   "speaker": true,
+   "seed": 7
+  }
+ ]
+}

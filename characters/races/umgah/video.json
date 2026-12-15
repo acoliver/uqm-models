@@ -1,0 +1,26 @@
+{
+ "race": "umgah",
+ "voice": "/home/acoliver/projects/uqm/branch-1/sc2/content/addons/3dovoice/umgah/umgah-001.ogg",
+ "plate": "/home/acoliver/projects/uqm/branch-1/tmp/3d/races/umgah/plate.png",
+ "profile": "wet",
+ "camera": {
+  "fill": 0.8,
+  "lens": 35,
+  "elev": 0.1
+ },
+ "instances": [
+  {
+   "model": "/home/acoliver/projects/uqm/branch-1/tmp/3d/races/umgah/model.glb",
+   "anim": "/home/acoliver/projects/uqm/branch-1/tmp/3d/races/umgah/anim.json",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "width": 1.0,
+   "yaw": 0,
+   "speaker": true,
+   "seed": 7
+  }
+ ]
+}

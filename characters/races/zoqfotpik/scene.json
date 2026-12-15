@@ -1,0 +1,49 @@
+{
+ "instances": [
+  {
+   "race": "zoqfotpik/zoq",
+   "pos": [
+    -1.0,
+    0,
+    0
+   ],
+   "width": 0.8,
+   "yaw": 15,
+   "speaker": true,
+   "talk_window": [
+    0.0,
+    12.5
+   ]
+  },
+  {
+   "race": "zoqfotpik/fot",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "width": 0.8,
+   "speaker": false
+  },
+  {
+   "race": "zoqfotpik/pik",
+   "pos": [
+    1.0,
+    0,
+    0
+   ],
+   "width": 0.7,
+   "yaw": -15,
+   "speaker": true,
+   "talk_window": [
+    12.85,
+    16.4
+   ]
+  }
+ ],
+ "camera": {
+  "fill": 0.8,
+  "lens": 35,
+  "elev": 0.1
+ }
+}

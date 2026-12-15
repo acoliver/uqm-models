@@ -1,0 +1,29 @@
+{
+ "race": "syreen",
+ "voice": "/home/acoliver/projects/uqm/branch-1/sc2/content/addons/3dovoice/syreen/syreen-007.ogg",
+ "plate": "/home/acoliver/projects/uqm/branch-1/tmp/3d/races/syreen/plate.png",
+ "profile": "skin",
+ "camera": {
+  "fill": 0.75,
+  "lens": 40,
+  "elev": 0.25,
+  "aim_z": 0.1,
+  "plate_strength": 0.35
+ },
+ "instances": [
+  {
+   "model": "/home/acoliver/projects/uqm/branch-1/tmp/3d/races/syreen/model.glb",
+   "anim": "/home/acoliver/projects/uqm/branch-1/tmp/3d/races/syreen/anim.json",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "width": 1.0,
+   "yaw": 0,
+   "speaker": true,
+   "seed": 7,
+   "props": "/home/acoliver/projects/uqm/branch-1/tmp/3d/races/syreen/props.glb"
+  }
+ ]
+}
