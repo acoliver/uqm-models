@@ -1,0 +1,54 @@
+/dist/
+/restored/
+
+# Local credentials and machine-specific configuration
+.env
+.env.*
+!.env.example
+*.local
+*.secret
+secrets/
+
+# Dependencies and generated environments
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+node_modules/
+.cache/
+
+# AI model weights, downloaded model caches, and temporary outputs
+weights/
+models/cache/
+model_cache/
+huggingface/
+.huggingface/
+transformers_cache/
+*.safetensors
+*.gguf
+*.ckpt
+*.pth
+*.pt
+*.onnx
+*.engine
+*.tmp
+*.part
+
+# Intermediate renders, previews, and scratch work
+renders/
+render/
+intermediate/
+previews/
+scratch/
+tmp/
+*.blend1
+*.blend2
+*.blend@*
+*.backup
+*.bak
+*.swp
+*~
+.DS_Store
+Thumbs.db
