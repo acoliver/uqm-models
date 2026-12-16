@@ -36,6 +36,12 @@
     "source": "tmp/3d/scratch/commander_wrap/under_biceps_contract/work/commander_human_rebuild_20261111/face/commander_t6_speech_front_NOT_DELIVERABLE.mp4"
   },
   {
+    "bytes": 68659686,
+    "path": "characters/commander/source/Commander_Speaking.blend",
+    "sha256": "4c60105f1768ec318fad755c3c7aacb4918efd963398649e71c20ad25d99a0f8",
+    "source": "tmp/3d/scratch/commander_wrap/under_biceps_contract/work/commander_human_rebuild_20261111/tailored_speech_01/Commander_Speaking.blend"
+  },
+  {
     "bytes": 8478822,
     "path": "characters/commander/source/Commander_T6_Head_Assembly.blend",
     "sha256": "d674d23fbfae878ae0902ec25b9c599e6c5ca1a4167954a09bad3177c11c6707",
@@ -270,22 +276,16 @@
     "source": "tmp/3d/scratch/commander_wrap/under_biceps_contract/work/commander_human_rebuild_20261111/skin_v3/concept_safe.jpg"
   },
   {
-    "bytes": 68659686,
-    "path": "characters/commander/source/tailored_speech_01/Commander_Speaking.blend",
-    "sha256": "4c60105f1768ec318fad755c3c7aacb4918efd963398649e71c20ad25d99a0f8",
-    "source": "tmp/3d/scratch/commander_wrap/under_biceps_contract/work/commander_human_rebuild_20261111/tailored_speech_01/Commander_Speaking.blend"
-  },
-  {
     "bytes": 6711,
     "path": "characters/commander/source/tailored_speech_01/NOTES.md",
     "sha256": "7cac87293717d0648bab551af8527515c7e623cb177676d6ce214851aaf7cab9",
     "source": "tmp/3d/scratch/commander_wrap/under_biceps_contract/work/commander_human_rebuild_20261111/tailored_speech_01/NOTES.md"
   },
   {
-    "bytes": 1354688,
+    "bytes": 1341513,
     "path": "characters/commander/speech/Commander_Speaking.mp4",
-    "sha256": "e9908a9bd8adb1cea51d95d23eca74a965d443e1fe6600ce2e3014cf094678c0",
-    "source": "tmp/3d/scratch/commander_wrap/under_biceps_contract/work/commander_human_rebuild_20261111/speech_finish_motion_01/Commander_Speaking.mp4"
+    "sha256": "520c99cbab920f3cb0b2535c63e1f76ca43b64ac33c65c71982585ad02d6b0fc",
+    "source": "tmp/3d/scratch/commander_wrap/under_biceps_contract/work/commander_human_rebuild_20261111/tailored_speech_01/Commander_Speaking.mp4"
   },
   {
     "bytes": 4022,
