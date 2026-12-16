@@ -28,7 +28,9 @@ CACHE_PARTS = {
     "transformers_cache",
 }
 LFS_HEADER = b"version https://git-lfs.github.com/spec/v1"
-REVISIONED_GLB = re.compile(r".+-\d+\.glb$", re.IGNORECASE)
+CHARACTER_BINARY_SUFFIXES = {".blend", ".glb", ".mp4"}
+REVISIONED_BINARY_NAME = re.compile(r".+[-_.](?:v)?\d+$", re.IGNORECASE)
+VERSIONED_DIRECTORY = re.compile(r"v\d+", re.IGNORECASE)
 
 
 def git(repo: Path, *args: str, input: bytes | None = None) -> bytes:
@@ -55,8 +57,16 @@ def forbidden_path(path: str) -> str | None:
         "weight" in name and suffix in {".bin", ".model"}
     ):
         return "model weight/cache file"
-    if path.startswith("characters/") and suffix == ".glb" and REVISIONED_GLB.fullmatch(name):
-        return "use stable model filename model.glb or props.glb; numbered GLB revisions are rejected"
+    if posix_path.parts and posix_path.parts[0].lower() == "characters":
+        versioned_directory = any(
+            VERSIONED_DIRECTORY.fullmatch(part) for part in posix_path.parts[1:-1]
+        )
+        revisioned_binary = (
+            suffix in CHARACTER_BINARY_SUFFIXES
+            and REVISIONED_BINARY_NAME.fullmatch(posix_path.stem)
+        )
+        if versioned_directory or revisioned_binary:
+            return "use stable binary filenames and directory names; numbered revisions are rejected"
     return None
 
 

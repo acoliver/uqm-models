@@ -45,6 +45,10 @@ class IndexSafetyTest(unittest.TestCase):
         self.stage("characters/races/urquan/model.glb", b"glTF\x02\x00\x00\x00")
         self.stage("characters/races/urquan/props.glb", b"glTF\x02\x00\x00\x00")
         self.stage("characters/races/urquan/plate.png", b"image bytes")
+        self.stage("characters/commander/source/Commander_T6_Head_Assembly.blend", b"study")
+        self.stage("characters/commander/reviews/t6-speech-front.mp4", b"study")
+        self.stage("characters/commander/source/hair_01/Commander_Hair.blend", b"stable")
+        self.stage("characters/commander/source/hair_01/append/Commander_Hair_Collection.blend", b"stable")
         self.stage("recipes/models.json", b"{}\n")
         self.stage("tools/fetch_pinned_weights.py", b"# source code, not a weight file\n")
 
@@ -83,13 +87,30 @@ class IndexSafetyTest(unittest.TestCase):
         self.assertNotEqual(result.returncode, 0)
         self.assertIn("model weight/cache", result.stdout + result.stderr)
 
+    def test_rejects_revisioned_character_binary_assets(self):
+        paths = (
+            "characters/commander/reviews/video-1.mp4",
+            "characters/races/urquan/model_v2.glb",
+            "characters/races/urquan/video.v03.blend",
+            "characters/commander/reviews/integration-preview-01.mp4",
+            "characters/races/urquan/v1/model.glb",
+            "characters/commander/source/v2/turnaround.blend",
+        )
+        for index, path in enumerate(paths):
+            with self.subTest(path=path):
+                self.stage(path, f"revision {index}".encode())
+                result = self.check()
+
+                self.assertNotEqual(result.returncode, 0)
+                self.assertIn("stable", result.stdout + result.stderr)
+
     def test_rejects_numbered_character_glb_revisions(self):
         self.stage("characters/races/urquan/urquan-1.glb", b"glTF revision")
 
         result = self.check()
 
         self.assertNotEqual(result.returncode, 0)
-        self.assertIn("stable model filename", result.stdout + result.stderr)
+        self.assertIn("stable", result.stdout + result.stderr)
 
     def test_checks_blobs_already_in_a_cloned_repository(self):
         self.stage("characters/races/urquan/model.glb", b"glTF\x02\x00\x00\x00")

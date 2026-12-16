@@ -15,83 +15,6 @@ M = Path(__file__).resolve().parents[1]
 DEFAULT_CORE_ROOT = M.parents[1]
 MAX_BYTES = 100 * 1024 * 1024
 
-# Canonical assets only. This excludes generated GLB intermediates, previews,
-# frame captures, review artifacts and video.blend by construction.
-RACE_NAMES = {
-    "model.glb", "props.glb", "human.blend", "human.json", "concept.json",
-    "line.json", "game_anims.json", "anim.json", "scene.json", "video.json",
-    "turnaround_check.json", "turnaround.png", "turnaround_zoq.png",
-    "turnaround_fot.png", "turnaround_pik.png", "sprite_4x.png",
-    "game_regions.png", "hero.png", "hero_shirtless.png", "plate.png",
-    "face_concept.png", "face_concept.json", "concept.png", "concept.jpg",
-    "briefs.json", "CONCEPT_BRIEF.md",
-}
-
-# Curated originals and authored reference/configuration inputs from P. Paths
-# remain relative to P beneath characters/commander/source/.
-P_FILES = {
-    "tailored_speech_01/Commander_Speaking.blend",
-    "tailored_speech_01/NOTES.md",
-    "hair_01/Commander_Hair.blend",
-    "hair_01/append/Commander_Hair_Collection.blend",
-    "hair_01/ref/concept_head.png",
-    "hair_01/ref/hero_small.png",
-    "arm_rest_sculpt_01/trials/t06.blend",
-    "arm_rest_sculpt_01/ref/hero.png",
-    "arm_rest_sculpt_01/ref/hero_shirtless.png",
-    "arm_rest_sculpt_01/ref/tailored_f0161.png",
-    "arm_volume_reference_01/NOTES.md",
-    "arm_volume_reference_01/commander_arm_volume_reference.png",
-    "face/HANDOFF.md",
-    "face/head_contract.json",
-    "face/compare_t6_originals.json",
-    "body/concept.jpg",
-    "body/concept_shirtless.jpg",
-    "body/authored_shape.json",
-    "body/pose_authorship.json",
-    "body/buff_physical.json",
-    "body/correction_physical.json",
-    "body/final_physical.json",
-    "body/seed_physical.json",
-    "body/trial2_physical.json",
-    "body/final_control_channels.json",
-    "body/HEAD_ADAPTER.json",
-    "body/adapter_final.json",
-    "body/neutral_final_front.png",
-    "body/neutral_final_side.png",
-    "body/neutral_final_back.png",
-    "body/neutral_final_quarter.png",
-    "body/fold_final_front.png",
-    "body/fold_final_side.png",
-    "body/fold_final_back.png",
-    "body/fold_final_quarter.png",
-    "proportion_v1/concept_grid.jpg",
-    "skin_v1/concept_chest_neck_crop.png",
-    "skin_v2/concept_sampling_reference.jpg",
-    "skin_v2/reference_epidermis_detail.png",
-    "skin_v3/concept_safe.jpg",
-}
-RACE_EXTRA_FILES = {
-    "commander/fit/hero_face.png",
-    "commander/fit/ref_front.png",
-    "commander/fit/ref_side.png",
-    "commander/fit/ref_head_front.png",
-    "commander/fit/ref_head_side.png",
-    "commander/fit/ref.json",
-    "commander/fit/concept_pose.json",
-    "commander/fit/fit_ict.json",
-    "commander/fit/face_skin_v5.png",
-    "syreen/fit/head_sheet.png",
-}
-EARLY_RACE_FILES = {
-    "urquan/model.glb": "tmp/3d/out2/urquan_mv_textured.glb",
-    "urquan/concept.png": "tmp/3d/concept2/urquan_photoreal_hero.png",
-    "urquan/turnaround.png": "tmp/3d/concept2/urquan_turnaround.png",
-    "talkingpet/model.glb": "tmp/3d/pet/pet_textured.glb",
-    "talkingpet/concept.png": "tmp/3d/pet/pet_photoreal_hero.png",
-    "talkingpet/turnaround.png": "tmp/3d/pet/pet_turnaround.png",
-}
-
 
 def sha256(path: Path) -> str:
     h = hashlib.sha256()
@@ -122,50 +45,43 @@ def validate_source(path: Path) -> None:
         raise ValueError(f"Git LFS pointer is not an asset: {path}")
 
 
-def candidates(core_root: Path) -> list[tuple[Path, str]]:
-    core_root = core_root.resolve()
-    races = core_root / "tmp/3d/races"
-    commander = core_root / "tmp/3d/scratch/commander_wrap/under_biceps_contract/work/commander_human_rebuild_20261111"
-    selected: dict[str, Path] = {}
-    if not races.is_dir():
-        raise FileNotFoundError(races)
-    for source in races.rglob("*"):
-        rel = source.relative_to(races)
-        if "_old" in rel.parts or source.is_symlink() or not source.is_file():
-            continue
-        if source.name not in RACE_NAMES:
-            continue
-        # Exclude incidental outputs and intermediate data even if names change.
-        if any(part in {"logs", "frames", "renders", "reviews", "review", "__pycache__"} for part in rel.parts):
-            continue
-        selected[f"characters/races/{rel.as_posix()}"] = source
-    for relative in sorted(RACE_EXTRA_FILES):
-        source = races / relative
-        if not source.is_file() or source.is_symlink():
-            raise FileNotFoundError(f"allowlisted race reference missing or unsafe: {source}")
-        selected[f"characters/races/{relative}"] = source
-    for relative in sorted(P_FILES):
-        source = commander / relative
-        if not source.exists():
-            raise FileNotFoundError(f"allowlisted source missing: {source}")
-        if source.is_symlink():
-            raise ValueError(f"allowlisted source is a symlink: {source}")
-        destination = PurePosixPath("characters/commander/source") / relative
-        selected[destination.as_posix()] = source
-    for relative, source_relative in sorted(EARLY_RACE_FILES.items()):
-        selected[f"characters/races/{relative}"] = core_root / source_relative
-    for source in selected.values():
-        if has_symlink_component(source, core_root):
-            raise ValueError(f"source path contains a symlink: {source}")
-    return [(source, destination) for destination, source in sorted(selected.items())]
+def source_records() -> list[dict[str, object]]:
+    manifest = M / "manifests/sources.json"
+    if has_symlink_component(manifest, M) or not manifest.is_file():
+        raise FileNotFoundError(f"missing or unsafe current sources manifest: {manifest}")
+    records = json.loads(manifest.read_text(encoding="utf-8"))
+    if not isinstance(records, list) or not records:
+        raise ValueError("sources manifest must be a non-empty JSON array")
+    seen: set[str] = set()
+    for row in records:
+        if not isinstance(row, dict) or not {"path", "source", "bytes", "sha256"}.issubset(row):
+            raise ValueError("sources manifest entries require path, source, bytes, and sha256")
+        destination = safe_manifest_path(row["path"])
+        source = safe_manifest_path(row["source"])
+        if not destination.startswith("characters/") or not source.startswith("tmp/3d/"):
+            raise ValueError(f"manifest paths must map tmp/3d sources into characters: {source} -> {destination}")
+        if destination in seen:
+            raise ValueError(f"duplicate manifest destination: {destination}")
+        seen.add(destination)
+    return records
 
 
 def import_assets(core_root: Path) -> list[dict[str, object]]:
     records: list[dict[str, object]] = []
     root = M.resolve()
-    for source, destination in candidates(core_root):
+    core_root = core_root.resolve()
+    for row in source_records():
+        destination = str(row["path"])
+        source_relative = str(row["source"])
+        source = core_root / source_relative
+        if has_symlink_component(source, core_root):
+            raise ValueError(f"source path contains a symlink: {source}")
         validate_source(source)
+        if source.stat().st_size != row["bytes"] or sha256(source) != row["sha256"]:
+            raise ValueError(f"original source differs from current manifest: {source}")
         target = M / destination
+        if has_symlink_component(target, M):
+            raise ValueError(f"destination contains a symlink: {destination}")
         if not target.resolve(strict=False).is_relative_to(root):
             raise ValueError(f"destination escapes target: {target}")
         target.parent.mkdir(parents=True, exist_ok=True)
@@ -197,7 +113,7 @@ def import_assets(core_root: Path) -> list[dict[str, object]]:
                     temporary.unlink()
         records.append({
             "path": destination,
-            "source": source.relative_to(core_root.resolve()).as_posix(),
+            "source": source_relative,
             "bytes": source.stat().st_size,
             "sha256": src_hash,
         })
@@ -263,7 +179,9 @@ def verify_offline() -> None:
         if not isinstance(row, dict) or set(row) != {"path", "source", "bytes", "sha256"}:
             raise ValueError("manifest entries must contain exactly path, source, bytes, and sha256")
         relative = safe_manifest_path(row["path"])
-        safe_manifest_path(row["source"])
+        source = safe_manifest_path(row["source"])
+        if not relative.startswith("characters/") or not source.startswith("tmp/3d/"):
+            raise ValueError(f"manifest paths must map tmp/3d sources into characters: {source} -> {relative}")
         if relative in expected:
             raise ValueError(f"duplicate manifest destination: {relative}")
         expected.add(relative)
@@ -289,13 +207,13 @@ def verify_offline() -> None:
             raise ValueError(f"imported asset is corrupt: {relative}")
         total += size
     actual: set[str] = set()
-    for base in (M / "characters/races", M / "characters/commander/source"):
-        if base.exists():
-            for path in base.rglob("*"):
-                if path.is_symlink():
-                    raise ValueError(f"unsafe symlink in imported asset tree: {path.relative_to(M).as_posix()}")
-                if path.is_file():
-                    actual.add(path.relative_to(M).as_posix())
+    characters = M / "characters"
+    if characters.exists():
+        for path in characters.rglob("*"):
+            if path.is_symlink():
+                raise ValueError(f"unsafe symlink in character asset tree: {path.relative_to(M).as_posix()}")
+            if path.is_file():
+                actual.add(path.relative_to(M).as_posix())
     extras = actual - expected
     if extras:
         raise ValueError(f"unmanifested imported assets: {', '.join(sorted(extras))}")
@@ -319,9 +237,16 @@ def main() -> None:
         return
     if args.check:
         records: list[dict[str, object]] = []
-        for source, destination in candidates(args.core_root):
+        core_root = args.core_root.resolve()
+        for row in source_records():
+            destination = str(row["path"])
+            source = core_root / str(row["source"])
+            if has_symlink_component(source, core_root):
+                raise ValueError(f"source path contains a symlink: {source}")
             validate_source(source)
             target = M / destination
+            if has_symlink_component(target, M):
+                raise ValueError(f"destination contains a symlink: {destination}")
             if target.is_symlink() or not target.is_file():
                 raise FileNotFoundError(f"missing or unsafe imported asset: {target}")
             source_hash = sha256(source)
@@ -329,7 +254,7 @@ def main() -> None:
                 raise ValueError(f"imported asset differs from its source: {target}")
             records.append({
                 "path": destination,
-                "source": source.relative_to(args.core_root.resolve()).as_posix(),
+                "source": str(row["source"]),
                 "bytes": source.stat().st_size,
                 "sha256": source_hash,
             })

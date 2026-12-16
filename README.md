@@ -1,8 +1,8 @@
 # UQM character models
 
-Open the current glTF models under [characters/races](characters/races). Each character keeps the same `model.glb` path across revisions. Separate props have their own `props.glb`. Zoq, Fot and Pik each have a subdirectory. [Commander working scenes](characters/commander/source) include separate rig and hair experiments. They are work in progress.
+Open current glTF models under [characters/races](characters/races). Each character keeps the same `model.glb` path across revisions. Separate props have their own `props.glb`. Zoq, Fot and Pik each have a subdirectory. [Commander working scenes](characters/commander/source) include rig and hair experiments. They are work in progress.
 
-A full clone contains the meshes, selected editable scenes and source art as ordinary Git blobs. No LFS installation or AI weights are needed to open a GLB. The [source guide](docs/sources.md) explains how to reconnect external audio in Blender. Tools, [generation recipes](docs/recipes.md), production skills and [pinned dependency metadata](recipes/models.json) are included. Keep downloaded weights and software outside this checkout.
+A full clone contains the meshes, selected editable scenes, source art and eligible race movies and Blender scenes as ordinary Git blobs. No LFS installation or AI weights are needed to open a GLB. The [source guide](docs/sources.md) explains external dependencies. Tools, [generation recipes](docs/recipes.md), production skills and [pinned dependency metadata](recipes/models.json) are included. Keep downloaded weights and software outside this checkout.
 
 ## Check a clone
 
@@ -14,24 +14,26 @@ python3 scripts/record_revision.py --verify-history
 python3 scripts/check_index.py --all
 ```
 
-The history check needs a full clone. The first three commits reconstruct milestones from archived files. [The historical manifest](manifests/history.json) maps the original paths relative to `tmp/3d` to their commits and SHA-256 digests. The [current manifest](manifests/sources.json) records hashes and import provenance relative to the core checkout.
+The history check needs a full clone. It verifies the recorded imported sources against Git history. `import_sources.py --verify` checks the current imported-file inventory and hashes offline.
 
-## Edit a model
+## Edit a model or source scene
 
-Enable the checked-in pre-commit guard once per clone with `git config --local core.hooksPath .githooks`. It rejects LFS pointers, common checkpoint formats, numbered GLB copies and blobs of 100 MiB or more.
-
-Replace the GLB in place. Record the new hash and commit the model with the manifest. For example:
+Keep one stable path for each asset. Replace its contents in place, then update its recorded revision:
 
 ```sh
 python3 scripts/record_revision.py characters/races/urquan/model.glb
 python3 scripts/import_sources.py --verify
 git add -- characters/races/urquan/model.glb manifests/sources.json
 git commit -m 'Refine the Ur-Quan mesh'
-git log --oneline -- characters/races/urquan/model.glb
 ```
 
-Use `git show COMMIT:characters/races/urquan/model.glb` redirected to a file outside the repository to inspect an older version. `--check` on the importer compares against the original migration workspace and is intended for validating the initial import only.
+Use `git log --oneline -- <path>` to find revisions. Recover or inspect a prior binary with `git show COMMIT:<path>`, writing it to a fresh location so the current file remains untouched. For example:
 
-## Video and scene archives
+```sh
+git log --oneline -- characters/races/urquan/model.glb
+git show COMMIT:characters/races/urquan/model.glb > /tmp/urquan-model.glb
+```
 
-The [artifact guide](docs/artifacts.md) covers the separate v0.1.0 bundles: 44 distinct videos, 23 render scenes and seven Commander development scenes. For a local bundle, run `python3 scripts/artifacts.py restore --bundle /path/to/dist/v0.1.0`. Restored files go under ignored `restored/`. Git alone does not contain these archives. Verify them against [the release manifest](manifests/artifacts.json) before relying on a backup.
+Use the same workflow for movie, Blender-scene and Commander development sources. For a Blender edit, save to a fresh temporary file, validate it, replace the stable repository path, then run `python3 scripts/record_revision.py <path>` and commit the file with its manifest update. Do not create numbered copies or a release bundle. Enable the pre-commit guard once per clone with `git config --local core.hooksPath .githooks`. It rejects LFS pointers, common checkpoint formats, numbered GLB, MP4 and Blender copies and blobs of 100 MiB or more.
+
+The repository history preserves 73 distinct eligible media and Commander source files: 44 movies, 22 race `video.blend` scenes and seven Commander development sources. Current race movies and scenes use `characters/races/<race>/video.mp4` and `characters/races/<race>/video.blend`. The oversized 207 MiB Commander `video.blend` is kept outside this history. See [asset history](docs/artifacts.md) and the [external scene instructions](docs/external-scene.md) for Git recovery and optional local restoration.

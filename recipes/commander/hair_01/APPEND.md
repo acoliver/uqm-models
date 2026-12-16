@@ -6,13 +6,14 @@ Set the external workspace roots and run Blender against a disposable copy of th
 
 ```sh
 export UQM_3D_ROOT=/path/to/external/3d-toolchain
-export UQM_SOURCE_ROOT=/path/to/uqm-models/characters/commander/source
+export UQM_SOURCE_ROOT="$PWD/characters/commander/source"
 BLENDER=${UQM_BLENDER:-$UQM_3D_ROOT/blender/blender}
-"$BLENDER" -b "$UQM_SOURCE_ROOT/tailored_speech_01/Commander_Speaking.blend" \
+RECIPE_ROOT=$PWD
+"$BLENDER" -b "$UQM_SOURCE_ROOT/Commander_Speaking.blend" \
   --python-exit-code 2 \
-  --python /path/to/uqm-models/recipes/commander/hair_01/append/append_hair.py \
-  -- --lib /path/to/Commander_Hair_Collection.blend \
-     --save /path/to/working-copy-with-hair.blend
+  --python "$RECIPE_ROOT/recipes/commander/hair_01/append/append_hair.py" \
+  -- --lib "$UQM_SOURCE_ROOT/hair_01/append/Commander_Hair_Collection.blend" \
+     --save "$UQM_SOURCE_ROOT/hair_01/Commander_Speaking_with_hair.blend"
 ```
 
 The target must contain `ICT.head` with material `skin`, `Commander.NativeRig`, bone `DEF-spine.006`, and the expected 23,087 head vertices. The script appends collection `Commander.Hair`, parents it to the head bone using the target scene's frame-1 transforms, adds a scalp mask attribute and inserts the tint node group into the head skin material. It stops if an object named `Commander.Hair` is already present. Use a fresh working copy if it must be run again.

@@ -1,38 +1,40 @@
-# Local asset bundles
+# Media and source history
 
-The `v0.1.0` bundle set contains three ZIP files: UQM speech videos (including historical and scratch clips), 23 race `video.blend` projects, and a deliberately selected set of Commander source projects. The manifest records every original source-relative path, byte size, SHA-256 digest, and archive member. Video paths with identical bytes are stored once in the ZIP and mapped back to every original path during restore.
+Media and editable source assets are versioned in Git under stable paths. There is no ZIP build, release upload, download or restore workflow for a normal checkout. The history contains 73 distinct eligible assets: 44 movies, 22 race `video.blend` scenes and seven Commander development sources. Duplicate source files are retained once at their canonical paths. The 207 MiB Commander race `video.blend` is excluded from the eligible set and remains an optional external source.
 
-The selected Commander source set is `arm_rest_sculpt_01/trials/t01` through `t04`, the main `Commander_Speaking.blend` from `arm_mass_contact_01` and `_02`, and the authored face/head assembly. Other scratch contents, helper scripts, raw renders, caches, and model weights are excluded. No individual asset may be 2 GiB or larger. ZIP files and `SHA256SUMS` use deterministic member order, timestamps, permissions, and compression settings.
+Current race assets live at `characters/races/<race>/video.mp4` and `characters/races/<race>/video.blend`. Each binary keeps one stable name at that path; revisions are commits rather than suffixes or separately versioned exports.
 
-## Build and verify locally
+## Inspect or recover a revision
 
-From the repository root, with source assets at `tmp/3d`:
-
-```sh
-python3 scripts/artifacts.py build
-python3 scripts/artifacts.py verify
-python3 -m pytest -q tests/test_artifacts.py
-```
-
-For a different source checkout, pass `--source-root /absolute/path/to/3d` to `build`. Build refreshes `manifests/artifacts.json` with measured source sizes and hashes and writes the archives plus `SHA256SUMS` under `dist/v0.1.0/`. It does not publish a release.
-
-## Restore a clean clone
-
-A fresh clone with no checked-out source assets can restore the locally supplied release files into `restored/`:
+From the repository root, find revisions for a file and inspect its commit history:
 
 ```sh
-python3 scripts/artifacts.py verify --bundle dist/v0.1.0
-python3 scripts/artifacts.py restore --bundle dist/v0.1.0
+git log --oneline -- characters/races/syreen/video.mp4
+git log --oneline -- characters/races/syreen/video.blend
+git show COMMIT:characters/races/syreen/video.mp4 > /tmp/syreen-video.mp4
 ```
 
-The result preserves the former `tmp/3d/` relative tree under `restored/`, for example `restored/tmp/3d/races/arilou/video.mp4`. Restore validates archive checksums and each member before writing, rejects unsafe names and symlinks, and refuses any existing target file. Remove or choose another empty destination before retrying; it never replaces existing files.
-
-After the assets are uploaded to the GitHub Release matching the requested tag, a clean clone can download and restore them with GitHub CLI (`gh`) already installed and authenticated:
+Choose a new output location when recovering a binary. Do not redirect `git show` over the current tracked file. Blender scene changes should be made in a temporary working copy, validated, and then saved over the single canonical name. Record the change with:
 
 ```sh
-python3 scripts/artifacts.py restore --release v0.1.0
+python3 scripts/record_revision.py characters/races/syreen/video.blend
+python3 scripts/import_sources.py --verify
+python3 scripts/record_revision.py --verify-history
 ```
 
-Downloads are from `acoliver/uqm-models`; `GH_PROMPT_DISABLED=1` prevents interactive credential prompts. Existing download files are not force-overwritten. Authentication is not needed for public releases, while private-release access requires prior `gh auth login`. This command requires network access. Build, verify, tests, and restore from a local bundle work offline.
+Commit the changed binary and any matching manifest changes together. The verification commands are offline. A full Git clone is needed for history verification.
 
-The committed manifest records each release ZIP's SHA-256 digest. Verify and restore compare the downloaded ZIPs against those committed digests and also check the downloaded `SHA256SUMS` file, so replacing both a ZIP and its sums file does not change the trusted checksum. The manifest hashes are an integrity check, not a signed provenance statement; obtain the clone itself from a trusted source. Do not run restore on an untrusted bundle without reviewing its origin.
+## Commander source lineage
+
+The current working Commander speech scene is `characters/commander/source/Commander_Speaking.blend`. Its recorded progression runs from the tailored base through `arm_mass`, trials `t01` to `t04`, and the latest `t06` scene. The earlier tailored scene remains recoverable from `26b5ed6:characters/commander/source/tailored_speech_01/Commander_Speaking.blend`:
+
+```sh
+git show 26b5ed6:characters/commander/source/tailored_speech_01/Commander_Speaking.blend \
+  > /tmp/Commander_Speaking-tailored.blend
+```
+
+The separate `characters/commander/speech/Commander_Speaking.mp4` is a review clip. It is not a render matched to the `t06` scene. Other distinct head and rig studies are kept under `reviews/` and can be inspected with `git log -- <path>` and recovered with `git show COMMIT:<path>`.
+
+## Optional oversized external scene
+
+The 207 MiB Commander race `video.blend` is the sole optional large external scene. See [external scene](external-scene.md) for safe copy instructions. Ordinary clones need no external archive, release package, ZIP utility or publication step. Old `dist/v0.1.0` backups and `manifests/artifacts.json` provenance may be retained where available, but current work does not depend on them.
