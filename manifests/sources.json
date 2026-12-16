@@ -36,10 +36,10 @@
     "source": "tmp/3d/scratch/commander_wrap/under_biceps_contract/work/commander_human_rebuild_20261111/face/commander_t6_speech_front_NOT_DELIVERABLE.mp4"
   },
   {
-    "bytes": 68685835,
+    "bytes": 69301670,
     "path": "characters/commander/source/Commander_Speaking.blend",
-    "sha256": "fa6e2495c0adddfa3def4f5f1237f91899faf50917fd9f27f9f731f3ab14daeb",
-    "source": "tmp/3d/scratch/commander_wrap/under_biceps_contract/work/commander_human_rebuild_20261111/arm_rest_sculpt_01/trials/t04.blend"
+    "sha256": "9effd3faabaf28acc9d9b948ce76002aed91717a4f97a392cef09a1a58f4506e",
+    "source": "tmp/3d/scratch/commander_wrap/under_biceps_contract/work/commander_human_rebuild_20261111/arm_rest_sculpt_01/trials/t06.blend"
   },
   {
     "bytes": 8478822,
@@ -64,12 +64,6 @@
     "path": "characters/commander/source/arm_rest_sculpt_01/ref/tailored_f0161.png",
     "sha256": "e0901cf8edd4bc8c8fe3a41009ded01303eaab172c945e84cc56a49f2921a96b",
     "source": "tmp/3d/scratch/commander_wrap/under_biceps_contract/work/commander_human_rebuild_20261111/arm_rest_sculpt_01/ref/tailored_f0161.png"
-  },
-  {
-    "bytes": 69301670,
-    "path": "characters/commander/source/arm_rest_sculpt_01/trials/t06.blend",
-    "sha256": "9effd3faabaf28acc9d9b948ce76002aed91717a4f97a392cef09a1a58f4506e",
-    "source": "tmp/3d/scratch/commander_wrap/under_biceps_contract/work/commander_human_rebuild_20261111/arm_rest_sculpt_01/trials/t06.blend"
   },
   {
     "bytes": 1308,
