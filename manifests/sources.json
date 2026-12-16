@@ -282,6 +282,12 @@
     "source": "tmp/3d/scratch/commander_wrap/under_biceps_contract/work/commander_human_rebuild_20261111/tailored_speech_01/NOTES.md"
   },
   {
+    "bytes": 1354732,
+    "path": "characters/commander/speech/Commander_Speaking.mp4",
+    "sha256": "cd3e3dbe6dc36686e21ce7622f2b08438953b9065675376db05383e939b87856",
+    "source": "tmp/3d/scratch/commander_wrap/under_biceps_contract/work/commander_human_rebuild_20261111/speech_finish_motion_02/Commander_Speaking.mp4"
+  },
+  {
     "bytes": 4022,
     "path": "characters/races/CONCEPT_BRIEF.md",
     "sha256": "6b6f3bda7691252ca300d0603b89c3d57e8f40f50ae34f3e91b8276749502b03",
