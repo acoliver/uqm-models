@@ -6,6 +6,12 @@
     "source": "tmp/3d/scratch/ictf/vroot/commander/video.mp4"
   },
   {
+    "bytes": 733975,
+    "path": "characters/commander/reviews/integration-preview.mp4",
+    "sha256": "479567d2f62aaf1e0d6552c4317e8b258fa7829e8d1d1484cd5f9ab980f55091",
+    "source": "tmp/3d/scratch/commander_wrap/under_biceps_contract/work/commander_human_rebuild_20261111/integration_v1/preview_clip_01/commander_preview_01_NOT_DELIVERABLE.mp4"
+  },
+  {
     "bytes": 106489,
     "path": "characters/commander/reviews/native-motion.mp4",
     "sha256": "ae1ab7a0bbc02a29d91beb0b09790712aa6c41df7eed716f892afc7e97c8950a",
