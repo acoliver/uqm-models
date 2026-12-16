@@ -1,5 +1,41 @@
 [
   {
+    "bytes": 1700938,
+    "path": "characters/commander/reviews/ictf-vroot-video.mp4",
+    "sha256": "3062f4ec4bff47fdf69d7cfc7f69a83098bb11f58464cee387bcd0d27aeb63f3",
+    "source": "tmp/3d/scratch/ictf/vroot/commander/video.mp4"
+  },
+  {
+    "bytes": 106489,
+    "path": "characters/commander/reviews/native-motion.mp4",
+    "sha256": "ae1ab7a0bbc02a29d91beb0b09790712aa6c41df7eed716f892afc7e97c8950a",
+    "source": "tmp/3d/scratch/commander_wrap/under_biceps_contract/work/commander_human_rebuild_20261111/body/native_motion_NOT_DELIVERABLE.mp4"
+  },
+  {
+    "bytes": 137626,
+    "path": "characters/commander/reviews/neck-motion-clay.mp4",
+    "sha256": "1e2219f7861cc85d17c18f518d38d2521096a7eac043a5f5dec83d331c1c3546",
+    "source": "tmp/3d/scratch/commander_wrap/under_biceps_contract/work/commander_human_rebuild_20261111/neck_v7_motion_clips/neck_trial06_clay_12fps.mp4"
+  },
+  {
+    "bytes": 256709,
+    "path": "characters/commander/reviews/neck-motion.mp4",
+    "sha256": "ca306f482e7417b42e94d183856f05030b9e695fa190cad15d826b594309da14",
+    "source": "tmp/3d/scratch/commander_wrap/under_biceps_contract/work/commander_human_rebuild_20261111/neck_v7_motion_clips/neck_trial06_accepted_12fps.mp4"
+  },
+  {
+    "bytes": 546576,
+    "path": "characters/commander/reviews/t6-speech-front.mp4",
+    "sha256": "829b059f38afd70bd1fa8ff166f0c6e7ef70cdf93a39b6eec1c857707a04751c",
+    "source": "tmp/3d/scratch/commander_wrap/under_biceps_contract/work/commander_human_rebuild_20261111/face/commander_t6_speech_front_NOT_DELIVERABLE.mp4"
+  },
+  {
+    "bytes": 8478822,
+    "path": "characters/commander/source/Commander_T6_Head_Assembly.blend",
+    "sha256": "d674d23fbfae878ae0902ec25b9c599e6c5ca1a4167954a09bad3177c11c6707",
+    "source": "tmp/3d/scratch/commander_wrap/under_biceps_contract/work/commander_human_rebuild_20261111/face/commander_t6_head_assembly_NOT_DELIVERABLE.blend"
+  },
+  {
     "bytes": 1882997,
     "path": "characters/commander/source/arm_rest_sculpt_01/ref/hero.png",
     "sha256": "fd85d7080d982590f7261ea6c263f3a78747139d5ba2906a9827504e12408302",
