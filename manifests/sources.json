@@ -534,10 +534,10 @@
     "source": "tmp/3d/races/commander/video.json"
   },
   {
-    "bytes": 1682977,
+    "bytes": 1697656,
     "path": "characters/races/commander/video.mp4",
-    "sha256": "45efdd5138e3bac336878e7a7fac5a01f66bfca684036cbddae0d05ff8f9cb41",
-    "source": "tmp/3d/races/_old/commander_v1/video.mp4"
+    "sha256": "5b9370d8201ae0eaf69c925d04b7511cd7786c8b79740c3c78f0c7b26403088d",
+    "source": "tmp/3d/races/_old/commander_v3/video.mp4"
   },
   {
     "bytes": 393,
@@ -1632,10 +1632,10 @@
     "source": "tmp/3d/races/syreen/video.json"
   },
   {
-    "bytes": 2307870,
+    "bytes": 2524211,
     "path": "characters/races/syreen/video.mp4",
-    "sha256": "2f201a253b1a0fc43acd9c52846e841f9d51f4764247dc4f7cd8b8aa1fe979b4",
-    "source": "tmp/3d/races/_old/syreen_v1/video.mp4"
+    "sha256": "805e501dea1d916860a9d0dde39e828b2d63e653dd7d617df3fa0b6ccf2ecc50",
+    "source": "tmp/3d/races/_old/syreen_v2/video.mp4"
   },
   {
     "bytes": 2387272,
