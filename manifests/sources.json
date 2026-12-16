@@ -534,6 +534,12 @@
     "source": "tmp/3d/races/commander/video.json"
   },
   {
+    "bytes": 1682977,
+    "path": "characters/races/commander/video.mp4",
+    "sha256": "45efdd5138e3bac336878e7a7fac5a01f66bfca684036cbddae0d05ff8f9cb41",
+    "source": "tmp/3d/races/_old/commander_v1/video.mp4"
+  },
+  {
     "bytes": 393,
     "path": "characters/races/commander_body/concept.json",
     "sha256": "08337aac9de3dcb060bf0bcf08476a72166cc76e03132639b6b25b50cd39d036",
@@ -772,6 +778,12 @@
     "path": "characters/races/kohrah/video.json",
     "sha256": "e92556e89a55d1d621b1db2e6385bb5f7357b2fe7950909a7f2f371b4a826327",
     "source": "tmp/3d/races/kohrah/video.json"
+  },
+  {
+    "bytes": 4297658,
+    "path": "characters/races/kohrah/video.mp4",
+    "sha256": "2d8af5309e96bb3f0f01c6188a5d8c4d3dc6cc6c9662cf317e5c92f6f1396e88",
+    "source": "tmp/3d/races/_old/kohrah_v1/video.mp4"
   },
   {
     "bytes": 1188,
@@ -1212,6 +1224,12 @@
     "source": "tmp/3d/races/safeones/video.json"
   },
   {
+    "bytes": 3822485,
+    "path": "characters/races/safeones/video.mp4",
+    "sha256": "25a64ff01980972b15640cb7f2ff4dd8c1238d02156560c20d96d3b4b2573571",
+    "source": "tmp/3d/races/_old/safeones/video.mp4"
+  },
+  {
     "bytes": 1869,
     "path": "characters/races/shofixti/anim.json",
     "sha256": "e3be7468f46f3b5f1ca7313966208e2d3e42f2a8597024d5ca57b40d47df9bb6",
@@ -1434,6 +1452,12 @@
     "source": "tmp/3d/races/spathi/video.json"
   },
   {
+    "bytes": 3884756,
+    "path": "characters/races/spathi/video.mp4",
+    "sha256": "3af7279f5cc7d2d1c04dc7276b42e0a42f89baab3cc01f59362a51a7814b71d0",
+    "source": "tmp/3d/races/_old/spathi/video.mp4"
+  },
+  {
     "bytes": 1577,
     "path": "characters/races/supox/anim.json",
     "sha256": "1a7b09b1fca263dad285400a3909b85dff67b1109e7cdfc69dddc1fc524aee41",
@@ -1606,6 +1630,12 @@
     "path": "characters/races/syreen/video.json",
     "sha256": "24f108728fef07fa810841d062a13d12ea7994d2136628f41f293c499e01b45d",
     "source": "tmp/3d/races/syreen/video.json"
+  },
+  {
+    "bytes": 2307870,
+    "path": "characters/races/syreen/video.mp4",
+    "sha256": "2f201a253b1a0fc43acd9c52846e841f9d51f4764247dc4f7cd8b8aa1fe979b4",
+    "source": "tmp/3d/races/_old/syreen_v1/video.mp4"
   },
   {
     "bytes": 2387272,
