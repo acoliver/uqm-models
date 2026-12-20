@@ -1,0 +1,26 @@
+{
+  "character": "Commander",
+  "source": "characters/commander/source/Commander_Speaking.blend",
+  "armature_object": "Commander.NativeRig",
+  "body_object": "Commander.NativeBody.NOT_DELIVERABLE",
+  "side": "R",
+  "controls": {
+    "shoulder_swing": {"bone": "shoulder.R", "axis": "calibrated between local Y/Z by upper-arm segment direction; also the saved V7/V8 driver input"},
+    "elbow_hinge": {"bone": "forearm_fk.R", "axis": "calibrated between local X/Z by forearm segment direction"},
+    "forearm_pronation": {"bone": "forearm_fk.R", "axis": "calibrated for hand rotation with minimum forearm-direction change"}
+  },
+  "fold_corrective_keys": [
+    "CommanderV7.positive.R",
+    "CommanderV7.negative.R",
+    "CommanderV8.Alpha075.positive.R",
+    "CommanderV8.Alpha075.negative.R",
+    "V18_FIELD_TRIAL"
+  ],
+  "deform_groups": [
+    "DEF-upper_arm.R",
+    "DEF-upper_arm.R.001",
+    "DEF-forearm.R",
+    "DEF-forearm.R.001"
+  ],
+  "notes": "Control axes are local control axes, not asserted anatomical axes. Confirm by calibration before interpreting twist or hinge values."
+}

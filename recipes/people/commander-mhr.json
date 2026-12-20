@@ -1,0 +1,93 @@
+{
+  "schema": "human-mhr-comparison.v1",
+  "character": "Commander",
+  "upstream": {
+    "repository": "facebookresearch/MHR",
+    "revision": "eaa6b64da221e15cded4d0141bd85870beb5969d",
+    "asset_release": "v1.2.2"
+  },
+  "lod": 1,
+  "assets": {
+    "rig.npz": {
+      "sha256": "58edb549bda280c0f42a991b5d7f623cf5193c95afc524b252bf0c546de276b7"
+    },
+    "lod1.npz": {
+      "sha256": "c49cbd7cb05938c9c650b8f52a267769b23eb3a901c4eba272a66336eedebef4"
+    }
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "axes": "+X character left, +Y up, +Z character forward",
+    "units": "centimetres",
+    "side_convention": "R and L denote anatomical sides; source reference is not mirrored"
+  },
+  "test_pose": {
+    "parameter": "l_elbow_bend",
+    "value_radians": 1.2,
+    "parameter_count": 204,
+    "meaning": "neutral pose with only the anatomical left elbow flexed"
+  },
+  "identity": {
+    "values": "all zero; native MHR base identity",
+    "scope": "model loading/comparison diagnostic, not a fitted Commander identity"
+  },
+  "targets": {
+    "shirtless_source": {
+      "kind": "project-relative",
+      "path": "characters/races/commander/hero_shirtless.png",
+      "role": "body reference"
+    },
+    "clothed_source": {
+      "kind": "project-relative",
+      "path": "characters/races/commander/hero.png",
+      "role": "clothed projection check"
+    },
+    "observed_reference_features": {
+      "status": "manually read image-space features; projected 2D evidence only",
+      "shirtless_eye_span_px": 66,
+      "shirtless_key_points_px": {
+        "chin": [554, 260],
+        "shoulder.R": [362, 309],
+        "shoulder.L": [738, 311],
+        "axilla.R": [406, 411],
+        "axilla.L": [701, 413],
+        "elbow_low.R": [353, 630],
+        "elbow_low.L": [763, 620],
+        "wrist_entry.L.upper": [429, 503],
+        "wrist_entry.L.lower": [420, 525],
+        "fold_exit": [599, 606]
+      },
+      "shirtless_chords_px": {
+        "neck": 136,
+        "chest": 295,
+        "biceps.R": 137,
+        "biceps.L": 138,
+        "forearm.R_visible": 99,
+        "forearm.L": 115,
+        "waist": 289,
+        "arm_span": 540
+      },
+      "occlusion": "R hand visibly wraps over L biceps; L forearm crosses in front and L hand is hidden. Measurements are projected pixel features, not 3D joint centers or lengths."
+    },
+    "inferred_guides": {
+      "status": "weak search hints, not observations or hard fitting targets",
+      "examples": {
+        "elbow.R_center_px": [358, 576],
+        "elbow.L_center_px": [754, 564],
+        "wrist.R_center_px": [634, 536],
+        "wrist.L_center_px": [438, 520]
+      },
+      "contact": "projected candidate surface patches only; depth, contact, clearance and penetration are unverified"
+    },
+    "previous_generated_diagnostics": {
+      "status": "failed prior clay diagnostic; comparison context only, not target truth",
+      "observed_failure": "wrong hand visible, missing R-hand wrap over viewer-right biceps, front forearm too narrow and fold exit too low",
+      "source": "external locator: prior generated clay diagnostic documented with the Commander human-lab records"
+    },
+    "limitations": [
+      "Image-space points and chords do not establish 3D identity, anatomy, or contact.",
+      "The MHR base identity comparison is not a fitted identity score.",
+      "Hidden wrist/hand centers and occluded digits are not hard targets."
+    ]
+  }
+}

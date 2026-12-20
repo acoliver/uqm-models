@@ -1,0 +1,109 @@
+{
+  "description": "Commander reference profile for full-image fitting: armfix morphology and render views, arm pose from torso-normalised hero.png detector landmarks with rigid-length image-plane fit and depth layering (scratch/human-lab/fold-fit).",
+  "training_identity": "commander",
+  "body": {
+    "height_cm": 178,
+    "sex": "male",
+    "age_years": 35,
+    "build": "athletic muscular broad-shouldered",
+    "macros": {
+      "gender": 1.0,
+      "muscle": 0.78,
+      "weight": 0.42,
+      "proportions": 0.52
+    }
+  },
+  "template_priors_m": {
+    "shoulder_elbow": 0.31,
+    "elbow_wrist": 0.255,
+    "hip_knee": 0.446,
+    "knee_ankle": 0.429
+  },
+  "relative_anatomy_bounds": 0.15,
+  "reference_arms": {
+    "l": {
+      "front": "-Y",
+      "forearm_roll_radians": 0.0,
+      "finger_curl_radians": 0.3,
+      "thumb_curl_radians": 0.25,
+      "image_landmarks": {
+        "elbow": {
+          "uv": [
+            0.5482,
+            0.5409
+          ],
+          "confidence": 0.922,
+          "detector_confidence": 0.922
+        },
+        "wrist": {
+          "uv": [
+            -0.1722,
+            0.4313
+          ],
+          "confidence": 0.771,
+          "detector_confidence": 0.771
+        },
+        "depth_m": {
+          "elbow": -0.2,
+          "wrist": -0.26
+        },
+        "depth_weight": 1.0
+      }
+    },
+    "r": {
+      "front": "-Y",
+      "forearm_roll_radians": 0.3,
+      "finger_curl_radians": 0.45,
+      "thumb_curl_radians": 0.0,
+      "image_landmarks": {
+        "elbow": {
+          "uv": [
+            -0.5344,
+            0.5509
+          ],
+          "confidence": 0.79,
+          "detector_confidence": 0.79
+        },
+        "wrist": {
+          "uv": [
+            0.2195,
+            0.4742
+          ],
+          "confidence": 0.446,
+          "detector_confidence": 0.446
+        },
+        "depth_m": {
+          "elbow": -0.16,
+          "wrist": -0.16
+        },
+        "depth_weight": 1.0
+      }
+    }
+  },
+  "render_views": [
+    {
+      "image": "front.png",
+      "center_z": 1.3,
+      "ortho_scale": 1.0,
+      "yaw_radians": 0.0
+    },
+    {
+      "image": "quarter.png",
+      "center_z": 1.3,
+      "ortho_scale": 1.08,
+      "yaw_radians": 0.48
+    }
+  ],
+  "face": {
+    "crop_fraction": [
+      0.2221047065,
+      0.0,
+      0.3490216817,
+      0.3369434416
+    ],
+    "yaw_radians": 0.0,
+    "identity_prior": 1.0,
+    "identity_coefficient_bound_sd": 3.0
+  },
+  "transfer": {}
+}

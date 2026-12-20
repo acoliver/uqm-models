@@ -1,0 +1,9 @@
+{
+  "description": "Syreen reference profile. This transfer case uses no Commander-specific body or face fit outputs.",
+  "body": {"height_cm": 170, "sex": "neutral"},
+  "face": {
+    "crop_fraction": [0.7191961925, 0.030084236, 0.8857747224, 0.4933814681],
+    "yaw_radians": 0.0
+  },
+  "transfer": {}
+}

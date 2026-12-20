@@ -1,0 +1,13 @@
+{
+  "format": "human-body-calibration-v1",
+  "body_height_cm": 178,
+  "visible_height_fraction": 0.74,
+  "template_priors_m": {
+    "shoulder_elbow": 0.31,
+    "elbow_wrist": 0.255,
+    "hip_knee": 0.446,
+    "knee_ankle": 0.429
+  },
+  "relative_anatomy_bounds": 0.15,
+  "interpretation": "Image-plane spans are weak-perspective lower bounds. Hidden, low-confidence, or depth-ambiguous segments remain bounded by calibrated template priors."
+}

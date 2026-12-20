@@ -2,6 +2,8 @@
 
 Open current glTF models under [characters/races](characters/races). Each character keeps the same `model.glb` path across revisions. Separate props have their own `props.glb`. Zoq, Fot and Pik each have a subdirectory. [Commander working scenes](characters/commander/source) include rig and hair experiments. They are work in progress.
 
+The [Commander human study](docs/commander-study.md) summarizes the historical rejected bridge, current transfer and motion evidence, review paths, and known failures.
+
 A full clone contains the meshes, selected editable scenes, source art and eligible race movies and Blender scenes as ordinary Git blobs. No LFS installation or AI weights are needed to open a GLB. The [source guide](docs/sources.md) explains external dependencies. Tools, [generation recipes](docs/recipes.md), production skills and [pinned dependency metadata](recipes/models.json) are included. Keep downloaded weights and software outside this checkout.
 
 ## Check a clone
