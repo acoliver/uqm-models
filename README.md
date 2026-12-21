@@ -1,5 +1,7 @@
 # UQM character models
 
+[Illustrated Commander review](docs/commander-review/README.md): compare the concept with the folded pose, arm release and speech trials.
+
 Open current glTF models under [characters/races](characters/races). Each character keeps the same `model.glb` path across revisions. Separate props have their own `props.glb`. Zoq, Fot and Pik each have a subdirectory. [Commander working scenes](characters/commander/source) include rig and hair experiments. They are work in progress.
 
 The [Commander human study](docs/commander-study.md) summarizes the historical rejected bridge, current transfer and motion evidence, review paths, and known failures.
