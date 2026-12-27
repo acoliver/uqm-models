@@ -77,8 +77,9 @@ class Portrait:
     sample: Callable
     reference: np.ndarray
     low: np.ndarray
+    ear: object = None
 
-    def surface(self,p,n,ao):
+    def surface(self,p,n,ao,yaw=0.):
         x,y,z=p.T
         a=abs(x)
         broad,mid,pore,fine,spots=self.detail(p)
@@ -130,10 +131,13 @@ class Portrait:
         # Keep the existing scalar-power precision for skin outside the face.
         power=np.asarray(ao)[:,None]**.88
         rgb*=np.where(face[:,None]>0, np.asarray(ao)[:,None]**(.88-.30*face[:,None]), power)
+        if self.ear is not None:
+            from . import pinna
+            return pinna.shade(p,n,np.clip(rgb,0,255.-3.*(wrap>0)[:,None]), yaw=yaw, landmarks=self.ear)
         return auricle.shade(p,n,np.clip(rgb,0,255.-3.*(wrap>0)[:,None]))
 
     def shade(self,p,n,ao,d,yaw=0.0):
-        rgb=self.surface(p,n,ao)
+        rgb=self.surface(p,n,ao,yaw)
         idx=np.where((p[:,1]>1490)&(p[:,1]<1687)&(p[:,2]>23)&(abs(p[:,0])<81))[0]
         for start in range(0,len(idx),8192):
             ids=idx[start:start+8192];q=p[ids];x,y,z=q.T;a=abs(x);c=rgb[ids]

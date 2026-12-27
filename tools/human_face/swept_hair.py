@@ -354,7 +354,7 @@ def group_waves(bundle, spacing, attraction):
     bundle['shade']*=.9+.22*np.sin(.23*uv[guide,0]+.27*uv[guide,1])
 
 
-def style(mesh: Path, rate=1.0, *, preset=COMMANDER):
+def style(mesh: Path, rate=1.0, *, preset=COMMANDER, ear=None):
     """Create a deterministic eight-array groom attached to ``mesh``.
 
     ``mesh`` is an NPZ containing ``trial_mm`` vertices and triangular
@@ -388,6 +388,9 @@ def style(mesh: Path, rate=1.0, *, preset=COMMANDER):
         group_waves(bundle, [3.9,7.8,4.0][i], [.34,.50,.20][i])
         _cohere_temple_tips(bundle)
         _keep_above_scalp(bundle, field)
+        if ear is not None:
+            from . import hair_border, pinna
+            hair_border.flow(bundle, lambda z: pinna.rim_height(z, ear))
         bundle["points"][:, :, 2] = np.clip(bundle["points"][:, :, 2], -79.6, 143.8)
         _resample_oversize_segments(bundle)
         # Measure lift on the stored paths, including any arc resampling.

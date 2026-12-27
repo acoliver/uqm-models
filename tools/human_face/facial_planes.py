@@ -37,7 +37,7 @@ def _band(distance, radius):
     return np.exp(-np.square(distance / radius))
 
 
-def cage(vertices, profile, allowed):
+def cage(vertices, profile, allowed, *, ear=None, neck=None):
     """Return the skull and auricle domain plus target displacement."""
     vertices = np.asarray(vertices, dtype=np.float64)
     allowed = np.asarray(allowed, dtype=bool)
@@ -101,7 +101,16 @@ def cage(vertices, profile, allowed):
     displacement[:, 2] -= profile.nape_round * nape_break
     displacement[~domain] = 0.0
 
-    ear_active, ear_displacement = auricle_field(vertices)
+    if neck is not None:
+        from . import cervical
+        active, extra = cervical.field(vertices, neck)
+        domain |= active & allowed
+        displacement += extra * allowed[:, None]
+    if ear is None:
+        ear_active, ear_displacement = auricle_field(vertices)
+    else:
+        from . import pinna
+        ear_active, ear_displacement = pinna.field(vertices, ear)
     ear_active &= allowed
     displacement += ear_displacement * allowed[:, None]
     return domain | ear_active, displacement
@@ -112,8 +121,8 @@ def _edges(faces):
     return np.unique(np.sort(edge_faces, axis=1), axis=0)
 
 
-def _relaxed(vertices, previous, fresh, faces, rest, allowed, profile):
-    domain, target = cage(vertices, profile, allowed)
+def _relaxed(vertices, previous, fresh, faces, rest, allowed, profile, ear, neck):
+    domain, target = cage(vertices, profile, allowed, ear=ear, neck=neck)
     edges = _edges(faces)
     edges = edges[np.any(domain[edges], axis=1)]
     if not len(edges):
@@ -163,7 +172,7 @@ def _relaxed(vertices, previous, fresh, faces, rest, allowed, profile):
     return result
 
 
-def apply(previous_carriage, rest_points, face_tags, profile=COMMANDER):
+def apply(previous_carriage, rest_points, face_tags, profile=COMMANDER, *, ear=None, neck=None):
     """Fit facial planes to both carriage poses while retaining all other arrays.
 
     Inputs are a carriage dictionary containing ``faces``, ``neutral_mm`` and
@@ -197,8 +206,8 @@ def apply(previous_carriage, rest_points, face_tags, profile=COMMANDER):
         x, y, _ = pose.T
         allowed &= (np.abs(x) < 110.0) & (y > 1405.0)
         allowed &= (np.abs(x) < 69.0) | (y > 1510.0)
-    fitted_neutral = _relaxed(neutral, neutral, neutral, faces, rest_points, allowed, profile)
-    fitted_trial = _relaxed(trial, neutral, fitted_neutral, faces, rest_points, allowed, profile)
+    fitted_neutral = _relaxed(neutral, neutral, neutral, faces, rest_points, allowed, profile, ear, neck)
+    fitted_trial = _relaxed(trial, neutral, fitted_neutral, faces, rest_points, allowed, profile, ear, neck)
     carriage["neutral_mm"] = fitted_neutral
     carriage["trial_mm"] = fitted_trial
     return carriage
