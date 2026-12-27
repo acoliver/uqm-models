@@ -1,5 +1,7 @@
 # UQM character models
 
+[Commander portrait checkpoint](docs/commander-review/portrait.md): inspect the four delivered static views and reproduce the head fit and groom with the study inputs.
+
 [Illustrated Commander review](docs/commander-review/README.md): compare the concept with the folded pose, arm release and speech trials.
 
 Open current glTF models under [characters/races](characters/races). Each character keeps the same `model.glb` path across revisions. Separate props have their own `props.glb`. Zoq, Fot and Pik each have a subdirectory. [Commander working scenes](characters/commander/source) include rig and hair experiments. They are work in progress.

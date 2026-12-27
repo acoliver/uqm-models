@@ -1,5 +1,7 @@
 # Commander review: can this fold open into speech?
 
+See the [static portrait checkpoint](portrait.md) for the later head, neck and hair work. The motion trials below use earlier geometry.
+
 <a name="mhr"></a>
 
 The Commander needs to uncross his arms and speak. In the painting, his right fingers rest on his left biceps. In 3D, his right elbow sticks out on the **viewer’s left**, his wrist pinches and his hands pass through his arms as he lets go.
