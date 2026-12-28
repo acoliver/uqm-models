@@ -1,0 +1,13 @@
+{
+  "Left upper rim": [[45,132],[187,320]],
+  "Left ear outside": [[40,149],[175,372]],
+  "Left lobe": [[54,190],[194,486]],
+  "Right upper rim": [[216,133],[611,320]],
+  "Right ear outside": [[219,149],[625,372]],
+  "Right lobe": [[205,190],[605,486]],
+  "Forelock low tip": [[75,93],[278,228]],
+  "Hairline above left eye": [[99,71],[315,204]],
+  "Central hairline": [[132,73],[400,153]],
+  "Hairline above right eye": [[165,71],[488,158]],
+  "Crown silhouette": [[132,21],[400,19]]
+}

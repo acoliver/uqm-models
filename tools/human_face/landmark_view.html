@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Portrait landmark map</title>
+<style>
+:root{color-scheme:dark;--bg:#0b1017;--panel:#111923;--line:#263543;--muted:#9aaab8;--text:#e8f0f5;--cyan:#54d9ef;--orange:#ffad62;--green:#9ce3ca}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% -15%,#1b2b37 0,transparent 48%),var(--bg);color:var(--text);font:14px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{width:min(1440px,100%);margin:auto;padding:clamp(16px,3vw,34px)}header{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:22px}h1{font-size:clamp(25px,4vw,37px);letter-spacing:-.045em;margin:0;font-weight:680}header p{margin:6px 0 0;color:var(--muted)}.eyebrow{color:var(--green);font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
+.toolbar{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:12px 14px;margin-bottom:14px;border:1px solid var(--line);border-radius:12px;background:#101720}.group{display:flex;align-items:center;gap:5px}.group label,.blend label{color:var(--muted);font-size:12px;margin-right:4px}.toolbar button{font:inherit;font-size:12px;color:#b9c7d1;background:#17222d;border:1px solid #2a3947;border-radius:7px;padding:7px 10px;cursor:pointer}.toolbar button:hover{border-color:#668092;color:white}.toolbar button.active{background:#233b48;color:#e6fbff;border-color:#418294}.divider{height:25px;width:1px;background:var(--line);margin:0 3px}.blend{display:flex;align-items:center;gap:8px;min-width:180px}.blend input{width:115px;accent-color:var(--orange)}.blend output{font-variant-numeric:tabular-nums;color:var(--orange);font-size:12px;width:32px}.toggles{margin-left:auto;display:flex;align-items:center;gap:13px}.toggles label{font-size:12px;color:#c0ccd5;white-space:nowrap;cursor:pointer}.toggles input{accent-color:#7ed9e6;vertical-align:-2px}
+.faces{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.face-card{background:var(--panel);border:1px solid var(--line);border-radius:13px;overflow:hidden;min-width:0}.face-head{display:flex;align-items:center;justify-content:space-between;padding:12px 15px;border-bottom:1px solid #202d39}.face-name{font-weight:650}.key{display:flex;align-items:center;gap:7px;color:var(--muted);font-size:11px}.dot{width:8px;height:8px;border-radius:50%;background:var(--cyan)}.dot.orange{background:var(--orange)}.stage{position:relative;background-color:#0b1118;padding:10px}.stage canvas{display:block;width:100%;height:auto;aspect-ratio:263/305;touch-action:manipulation}.tooltip{position:absolute;z-index:2;pointer-events:none;display:none;min-width:130px;padding:8px 10px;background:#0b1219ed;border:1px solid #3b5363;border-radius:8px;box-shadow:0 5px 20px #0008;font-size:11px}.tooltip strong{display:block;font-size:12px;color:#fff}.tooltip span{color:#a9bbc7;font-variant-numeric:tabular-nums}.faces.overlay .face-card:nth-child(2){display:none}.faces.overlay .face-card:first-child{grid-column:1/-1}.faces.overlay .stage{max-width:720px;margin:auto;width:100%}
+.summary{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(280px,.8fr);gap:14px;margin-top:14px}.note,.metrics{border:1px solid var(--line);border-radius:12px;background:#101720;padding:14px 16px}.note h2,.metrics h2{font-size:13px;margin:0 0 8px;letter-spacing:.02em}.note p{color:#aab9c4;font-size:12px;margin:0;max-width:680px}.note b{color:#dce8ed;font-weight:600}.metrics table{width:100%;border-collapse:collapse;font-size:12px;font-variant-numeric:tabular-nums}.metrics th,.metrics td{text-align:right;padding:5px 4px;border-bottom:1px solid #202d39}.metrics tr:last-child td{border-bottom:0}.metrics th:first-child,.metrics td:first-child{text-align:left}.metrics th{color:#8ea0ae;font-size:10px;font-weight:650;text-transform:uppercase;letter-spacing:.08em}.delta{color:var(--green)}.hint{margin-top:10px;color:#728492;font-size:11px}.empty{color:#81919e;font-size:12px}
+@media(max-width:760px){header{align-items:start;flex-direction:column;gap:10px}.faces{grid-template-columns:1fr}.summary{grid-template-columns:1fr}.toggles{margin-left:0;width:100%;flex-wrap:wrap}.divider{display:none}.faces.overlay .face-card:first-child{grid-column:auto}}
+[hidden]{display:none!important}.group{flex-wrap:wrap}.tooltip{max-width:190px}.metrics{min-width:0;overflow-x:auto}.stage canvas{cursor:crosshair}
+</style>
+</head>
+<body>
+<main>
+<header><div><div class="eyebrow">Landmark diagnostics · frontal view</div><h1>Portrait landmark map</h1><p>478 points per portrait. Hover or tap a point to see how far it moved.</p></div></header>
+<nav class="toolbar" aria-label="Viewer controls">
+<div class="group" id="modeGroup"><label>View</label><button type="button" data-mode="split" class="active">Side by side</button><button type="button" data-mode="overlay">Overlay</button></div>
+<div class="divider"></div><div class="blend" hidden><label for="blend">Blend</label><input id="blend" type="range" min="0" max="100" value="50"><output id="blendOut">50%</output></div>
+<div class="divider"></div><div class="group" id="zoomGroup"><label>Zoom</label><button type="button" data-zoom="full" class="active">Full</button><button type="button" data-zoom="eyes">Eyes</button><button type="button" data-zoom="mouth">Mouth</button><button type="button" data-zoom="hair">Hair</button></div>
+<div class="toggles"><label><input id="gridToggle" type="checkbox" checked> 10 px grid</label><label><input id="meshToggle" type="checkbox" checked> Mesh</label><label><input id="featureToggle" type="checkbox" checked> Features</label><label><input id="pointsToggle" type="checkbox" checked> Points</label><label><input id="arrowsToggle" disabled type="checkbox"> Displacements</label></div>
+</nav>
+<section class="faces" id="faces" aria-label="Matched portraits">
+<article class="face-card"><div class="face-head"><span class="face-name" id="nameA">Drawing</span><span class="key"><i class="dot"></i> landmarks</span></div><div class="stage"><canvas id="canvasA" aria-label="Drawing portrait with landmarks"></canvas><div class="tooltip"></div></div></article>
+<article class="face-card"><div class="face-head"><span class="face-name" id="nameB">Cypress</span><span class="key"><i class="dot orange"></i> landmarks</span></div><div class="stage"><canvas id="canvasB" aria-label="Model portrait with landmarks"></canvas><div class="tooltip"></div></div></article>
+</section>
+<section class="summary"><aside class="note"><h2>Reading this view</h2><p>Coordinates and displacements use <b>drawing pixels</b>: viewer-right and down are positive. Iris centers are pinned; manual ears and hairline anchors are estimated. Detector uncertainty and small differences are expected. Measurements describe a <b>frontal projection only</b>. Hover or tap a point to compare its ID and model-minus-drawing offset.</p><div class="hint">Cyan = drawing · Orange = model · diamonds = hand-marked points</div></aside><section class="metrics"><h2>Measurements</h2><div id="metricTable" class="empty">No measurements provided.</div></section></section>
+</main>
+<script>
+(() => {
+'use strict';
+const DATA = __LANDMARK_DATA__;
+const {width:W,height:H,a,b,manual,metrics} = DATA;
+const $ = id => document.getElementById(id);
+const faces = $('faces');
+const canvases = [$('canvasA'), $('canvasB')];
+const sides = [a.concat(manual.map(m=>m.a)), b.concat(manual.map(m=>m.b))];
+const colors = ['#54d9ef','#ffad62'];
+const names = [DATA.referenceName, DATA.candidateName];
+const images = [DATA.reference,DATA.candidate].map(src=>{
+  const im = new Image(); im.src = src; return im;
+});
+const signed = v => (v < -.005 ? '' : '+') + (Math.abs(v)<.005 ? 0 : v).toFixed(2);
+let overlay = false, selected = -1, region = 'full';
+const enabled = key => $(key+'Toggle').checked;
+const ipd = Math.hypot(a[473][0]-a[468][0],a[473][1]-a[468][1]);
+const views = {full:[0,0,W,H]};
+for (const [key,id,span,height] of [['eyes',468,2.55,1.15],['mouth',13,1.9,1.6],['hair',10,3.4,2]]) {
+  const w = Math.min(W,span*ipd), h = Math.min(H,height*ipd);
+  const x = (a[468][0]+a[473][0])/2 - w/2;
+  const y = key==='hair' ? 0 : a[id][1]-h/2;
+  views[key] = [Math.max(0,Math.min(W-w,x)), Math.max(0,Math.min(H-h,y)), w,h];
+}
+function line(ctx,p,q) {ctx.moveTo(...p); ctx.lineTo(...q);}
+function landmarks(ctx,side,unit) {
+  const points = sides[side];
+  for (const [key,edges,width,alpha] of [['mesh',DATA.edges,.7,.3],['feature',DATA.features,1.5,.86]]) {
+    if (!enabled(key)) continue;
+    ctx.beginPath();
+    for (const [i,j] of edges) line(ctx,points[i],points[j]);
+    ctx.lineWidth = width*unit; ctx.strokeStyle = colors[side]; ctx.globalAlpha = alpha; ctx.stroke();
+  }
+  ctx.globalAlpha = 1;
+  points.forEach(([x,y],i)=>{
+    if (!enabled('points') && selected!==i) return;
+    ctx.beginPath();
+    if (i<a.length) ctx.arc(x,y,1.65*unit,0,Math.PI*2);
+    else {
+      const r=5*unit;
+      ctx.moveTo(x,y-r);ctx.lineTo(x+r,y);ctx.lineTo(x,y+r);ctx.lineTo(x-r,y);ctx.closePath();
+    }
+    ctx.fillStyle=colors[side];ctx.fill(); ctx.strokeStyle='#08141b';ctx.lineWidth=.6*unit;ctx.stroke();
+    if (selected===i) {
+      ctx.beginPath();ctx.arc(x,y,7*unit,0,Math.PI*2);ctx.strokeStyle='white';ctx.lineWidth=1.5*unit;ctx.stroke();
+    }
+  });
+}
+function vectors(ctx,unit) {
+  ctx.beginPath();
+  sides[0].forEach(([x,y],i)=>{
+    const [u,v]=sides[1][i], len=Math.hypot(u-x,v-y);
+    if (len<2*unit) return;
+    const k=Math.min(.4,4*unit/len), dx=(u-x)*k, dy=(v-y)*k;
+    line(ctx,[x,y],[u,v]);
+    line(ctx,[u-dx-.6*dy,v-dy+.6*dx],[u,v]);ctx.lineTo(u-dx+.6*dy,v-dy-.6*dx);
+  });
+  ctx.strokeStyle='#fffbd7';ctx.lineWidth=1.1*unit;ctx.stroke();
+}
+function render() {
+  const [x,y,w,h] = views[region];
+  canvases.forEach((canvas,i)=>{
+    if (overlay && i===1) return;
+    canvas.style.aspectRatio = `${w}/${h}`;
+    const rect = canvas.getBoundingClientRect();
+    if (!rect.width) return;
+    canvas.width=Math.round(rect.width*devicePixelRatio);canvas.height=Math.round(rect.height*devicePixelRatio);
+    const ctx=canvas.getContext('2d'), unit=w/rect.width;
+    // One transform for the images, point grid and vectors, including detail crops.
+    ctx.scale(canvas.width/w,canvas.height/h);ctx.translate(-x,-y);
+    ctx.drawImage(images[i],0,0,W,H);
+    if (overlay) {ctx.globalAlpha=Number($('blend').value)/100;ctx.drawImage(images[1],0,0,W,H);ctx.globalAlpha=1;}
+    if (enabled('grid')) {
+      ctx.beginPath();
+      for(let j=0;j<W;j+=10) line(ctx,[j,0],[j,H]);
+      for(let j=0;j<H;j+=10) line(ctx,[0,j],[W,j]);
+      ctx.strokeStyle='#deeeff38';ctx.lineWidth=.75*unit;ctx.stroke();
+    }
+    landmarks(ctx,i,unit);
+    if (overlay) {landmarks(ctx,1,unit);if(enabled('arrows')) vectors(ctx,unit);}
+  });
+}
+function clearSelection(){
+  selected=-1;
+  document.querySelectorAll('.tooltip').forEach(t=>t.style.display='none');
+}
+canvases.forEach((canvas,i)=>{
+  function pick(ev) {
+    const r=canvas.getBoundingClientRect(), [x,y,w,h]=views[region];
+    let best=-1, dist=14;
+    for(const side of overlay?[0,1]:[i]) sides[side].forEach(([u,v],id)=>{
+      const d=Math.hypot((u-x)*r.width/w+r.left-ev.clientX,(v-y)*r.height/h+r.top-ev.clientY);
+      if(d<dist){best=id;dist=d;}
+    });
+    const old=selected;
+    clearSelection();selected=best;
+    if(old!==selected) render();
+    if(best<0) return;
+    const tip=canvas.nextElementSibling, title=document.createElement('strong'), info=document.createElement('span');
+    title.textContent=best<a.length ? `Point ${best}` : manual[best-a.length].label+' (est.)';
+    const [dx,dy]=sides[1][best].map((v,d)=>v-sides[0][best][d]);
+    info.textContent=`Δx ${signed(dx)} · Δy ${signed(dy)} px`;
+    tip.replaceChildren(title,info);tip.style.display='block';
+    tip.style.left=Math.max(4,Math.min(r.width-tip.offsetWidth+14,ev.clientX-r.left+22))+'px';
+    tip.style.top=Math.max(4,Math.min(r.height-tip.offsetHeight+14,ev.clientY-r.top+22))+'px';
+  }
+  canvas.onpointermove=ev=>{if(ev.pointerType==='mouse') pick(ev);};
+  canvas.onpointerdown=pick;
+  canvas.onpointerleave=ev=>{if(ev.pointerType==='mouse'){clearSelection();render();}};
+});
+function update(){
+  clearSelection();
+  faces.classList.toggle('overlay',overlay);
+  document.querySelector('.blend').hidden=!overlay;
+  $('arrowsToggle').disabled=!overlay;
+  $('nameA').textContent=overlay ? names.join(' → ') : names[0]; $('nameB').textContent=names[1];
+  $('blendOut').textContent=$('blend').value+'%';
+  document.querySelectorAll('button').forEach(btn=>{
+    const active=btn.dataset.mode ? btn.dataset.mode===(overlay?'overlay':'split') : btn.dataset.zoom===region;
+    btn.classList.toggle('active',active);btn.setAttribute('aria-pressed',active);
+  });
+  render();
+}
+document.querySelectorAll('button').forEach(btn=>btn.onclick=()=>{
+  if(btn.dataset.mode) overlay=btn.dataset.mode==='overlay'; else region=btn.dataset.zoom;
+  update();
+});
+document.querySelectorAll('input').forEach(input=>input.oninput=update);
+const table=document.createElement('table');
+for(const row of [['Measure (px)',...names,'Δ'],...metrics.map(m=>[m.label,m.a.toFixed(2),m.b.toFixed(2),signed(m.b-m.a)])]){
+  const tr=table.insertRow();
+  row.forEach((text,index)=>{
+    const cell=document.createElement(tr.rowIndex?'td':'th');cell.textContent=text;
+    if(index===3) cell.className='delta';tr.append(cell);
+  });
+}
+$('metricTable').replaceChildren(table);
+Promise.all(images.map(im=>im.decode())).then(()=>{
+  update();new ResizeObserver(render).observe(faces);
+});
+})();
+</script>
+</body>
+</html>
