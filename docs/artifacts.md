@@ -26,6 +26,8 @@ Commit the changed binary and any matching manifest changes together. The verifi
 
 ## Commander source lineage
 
+For the current [Tern uniform reel and searchable player](commander-review/station.md), see the Commander review. The earlier speech clip and Blender scene below have separate histories.
+
 The current working Commander speech scene is `characters/commander/source/Commander_Speaking.blend`. Its recorded progression runs from the tailored base through `arm_mass`, trials `t01` to `t04`, and the latest `t06` scene. The earlier tailored scene remains recoverable from `26b5ed6:characters/commander/source/tailored_speech_01/Commander_Speaking.blend`:
 
 ```sh

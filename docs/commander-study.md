@@ -1,5 +1,7 @@
 # Commander human study
 
+See the [Tern station review](commander-review/station.md) for the uniform reel and acting notes. This page covers the earlier transfer and motion experiments.
+
 ## Verdict
 
 The historical cut-and-bridge assembly is rejected. Its seam audit passed the null boundary check, but the assembled neck and shoulder transition failed visual review. That method is never recommended. The current evidence below concerns the continuous-surface transfer and a separate motion demonstration. Neither result establishes general human-modeling performance or approval for production use.

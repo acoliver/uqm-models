@@ -6,6 +6,12 @@ The two `GIVE_FUEL` views match the earlier mechanics clip: 182 frames at 24 fps
 
 The [review directory](station/) includes the three selected MP4s, chapter data and player. After cloning, run `python3 -m http.server 8080 --bind 127.0.0.1 --directory docs/commander-review/station` from the repository root and visit `http://127.0.0.1:8080/`. The player fetches local media over HTTP. The raw game recordings and intermediate renders remain outside Git.
 
+## Review status
+
+**Keep the [Tern portrait](tern.md) and uniform from `93fbe5a`.** Only the facial patch moves. The head and body stay fixed, and the Commander delivers “WHAT?” with a deadpan expression. The next acting pass should work on his physical reaction to the news while preserving the timing of the recording.
+
+Two cues to compare in the [chapter list](station/chapters.json): search for `commander-005` at 00:48.042 (another lost lander) and `commander-018` at 03:18.417 (missing energy cores). Both open with an exclamation. The audio checks below measure synchronization; judge the reaction by watching the shot.
+
 ## Uniform in the wide shot
 
 The [original sprite](../../characters/races/commander/sprite_4x.png) shows a dark belt with wide loops below the crossed arms. The [painting](../../characters/races/commander/hero.png) gives the buckle its rectangular outline and shows the trouser pockets. The first station crop ended above the waistband. The [station fit](../../tools/human_face/station_uniform.py) registers the painted hem, belt and trousers to the torso and softens the red reflection from the planet. This is a fixed-camera costume layer. The first 605 rows of the wide base are unchanged, and the close-up MP4 and chapter table match the prior cut byte for byte.

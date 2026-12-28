@@ -1,6 +1,8 @@
 # UQM character models
 
-[Commander portrait checkpoint](docs/commander-review/portrait.md): inspect the four delivered static views and reproduce the head fit and groom with the study inputs.
+[Commander station reel](docs/commander-review/station.md): watch Tern in uniform, compare the wide shot and close-up, or search all 240 recordings in the [player included with the clone](docs/commander-review/station/).
+
+[Earlier Commander portrait checkpoint](docs/commander-review/portrait.md): inspect the four delivered static views and reproduce the head fit and groom with the study inputs.
 
 [Illustrated Commander review](docs/commander-review/README.md): compare the concept with the folded pose, arm release and speech trials.
 
