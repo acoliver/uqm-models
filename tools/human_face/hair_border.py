@@ -43,18 +43,32 @@ def flow(bundle, rim_height):
     # along the upper arc, leaving both the root and initial tangent intact.
     band = ear_root * _smooth((roots[:, 1]-1639)/8) * _smooth((1672-roots[:, 1])/17)
     phase = .27 * root_z + .09 * roots[:, 1]
-    fall = _smooth((t-.08)/.92)
-    end_z = np.clip(root_z - 8 + 3*np.sin(phase), 7.0, 29.0)
-    rim = np.broadcast_to(rim_height(end_z), (count,))
-    if not np.isfinite(rim).all():
+    rearward = 5.8 + 1.35 * np.sin(phase) + .65 * np.sin(.13 * roots[:, 1] - .21 * root_z)
+    end_z = root_z - rearward
+    local_rim = np.broadcast_to(rim_height(end_z), (count,))
+    # The steep descent behind the helix describes the ear, not the haircut.
+    # Bound only the height sample to keep separate rearward tangents.
+    profile_z = np.linspace(-5., 46., 103)
+    rim_profile = np.broadcast_to(np.asarray(rim_height(profile_z)), profile_z.shape)
+    if not np.isfinite(local_rim).all() or not np.isfinite(rim_profile).all():
         raise ValueError("nonfinite ear height")
-    end_height = (rim + 4.3 + 2.1*np.sin(phase*1.7)
-                  + .7*np.sin(phase*.61 + .35*np.sin(phase)))
-    end = np.column_stack((side[:,0]*(77.5+1.2*np.sin(phase)),
+    peak_index = int(np.argmax(rim_profile))
+    rim_peak = float(rim_profile[peak_index])
+    arch_floor = float(np.min(rim_profile[np.abs(profile_z - profile_z[peak_index]) <= 30.0]))
+    rim_floor = rim_peak - (6.0 / 30.0) * (rim_peak - arch_floor)
+    rim_depth = local_rim - rim_floor
+    bounded_rim = rim_floor + _smooth(rim_depth / 2.0) * rim_depth
+    end_height = (bounded_rim + 4.3 + 1.4*np.sin(phase*1.7)
+                  + .6*np.sin(phase*.61 + .35*np.sin(phase)))
+    end = np.column_stack((side[:,0]*(77.5+1.7*np.sin(phase)),
                            end_height, end_z))
-    guide = roots[:,None] + (end-roots)[:,None]*fall[:,:,None]
+    guide = roots[:,None] + (end-roots)[:,None]*t[:,:,None]
     guide[:,:,0] += side * np.sin(np.pi*t)*3
-    paths += band[:,None,None] * _smooth(t*3)[:,:,None] * (guide-paths)
+    guide_weight = band[:,None] * _smooth((t-.04)*3)
+    paths += guide_weight[:,:,None] * (guide-paths)
+    if "width" in bundle:
+        redirected = np.clip(rearward / 8.0, 0.0, 1.0)
+        bundle["width"] *= 1.0 - .12 * band * redirected
 
     # Give the low occipital border a central point following the neck.
     nape = _smooth((-root_z-42)/15)*_smooth((46-np.abs(roots[:,0]))/40)

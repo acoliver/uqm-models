@@ -5,6 +5,7 @@ import unittest
 import numpy as np
 
 from human_face.hair_border import flow
+from human_face import pinna
 
 
 def _bundle(roots):
@@ -51,6 +52,52 @@ class HairBorderTests(unittest.TestCase):
             self.assertGreater(np.ptp(side_tips[:, 2]), 5.0)
             gap = side_tips[:, 1] - (1635.0 - 0.12 * np.abs(side_tips[:, 2] - 20.0))
             self.assertGreater(np.min(gap), 0.8)
+
+    def test_rear_ear_locks_follow_the_real_bilateral_rim_without_spikes(self):
+        roots = [[side * 68.0, y, z]
+                 for side in (-1, 1)
+                 for y in range(1647, 1656)
+                 for z in np.linspace(3.0, 8.0, 11)]
+        bundle = _bundle(roots)
+
+        flow(bundle, pinna.rim_height)
+
+        tips = bundle["points"][:, -1]
+        root_x = np.asarray(roots)[:, 0]
+        for side in (-1, 1):
+            side_tips = tips[root_x == side * 68.0]
+            self.assertGreater(np.median(side_tips[:, 1]), 1631.0)
+            self.assertLess(np.median(side_tips[:, 1]), 1637.0)
+            self.assertGreater(np.min(side_tips[:, 1]), 1628.0)
+            self.assertLess(np.max(side_tips[:, 1]), 1640.0)
+            self.assertGreater(np.ptp(side_tips[:, 2]), 3.0)
+            rim_peak = np.max(pinna.rim_height(np.linspace(-100.0, 150.0, 501)))
+            gap = side_tips[:, 1] - (rim_peak - 6.0)
+            self.assertGreater(np.median(gap), 2.5)
+            self.assertLess(np.median(gap), 5.5)
+            terminal = side_tips - bundle["points"][root_x == side * 68.0, -3]
+            self.assertLess(np.median(terminal[:, 2]), -0.2)
+
+    def test_fully_weighted_ear_locks_stagger_and_turn_rearward_at_the_rim(self):
+        roots = [[side * 68.0, y, z]
+                 for side in (-1, 1)
+                 for y, z in zip(range(1648, 1654), (4., 10., 16., 22., 28., 34.))]
+        bundle = _bundle(roots)
+        bundle["width"] = np.full(len(roots), .1, dtype=np.float32)
+
+        flow(bundle, lambda z: 1635.0 - 0.12 * np.abs(z - 20.0))
+
+        paths = bundle["points"]
+        tips = paths[:, -1]
+        terminal = tips - paths[:, -3]
+        self.assertGreater(np.ptp(tips[:, 2]), 12.0)
+        self.assertFalse(np.isclose(tips[:, 2], 7.0, atol=.05).any())
+        self.assertFalse(np.isclose(tips[:, 2], 29.0, atol=.05).any())
+        self.assertLess(np.median(terminal[:, 2]), -0.2)
+        self.assertGreater(np.count_nonzero(terminal[:, 2] < -0.2), len(roots) * 3 // 4)
+        self.assertLess(np.max(bundle["width"]), .1)
+        self.assertGreater(np.min(bundle["width"]), .085)
+        np.testing.assert_array_equal(paths[:, 0], np.asarray(roots, dtype=np.float32))
 
     def test_wave_families_separate_tips_and_preserve_initial_tangent(self):
         roots = [[x, 1690, 100.] for x in range(-28, -2)]

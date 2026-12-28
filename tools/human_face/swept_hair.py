@@ -36,6 +36,12 @@ PRESETS = {
         # Chart station, span, descent, tip turn. The three crests overlap
         # along the part and separate as they fall across the temple.
         "forelock": ((-17., 45., 23., 5.), (-9., 50., 29., 8.), (-1., 42., 22., 4.)),
+        "center_crest_x": (-6.0, 9.0, 32.0),
+        "center_crest_back": (65.0, 83.0, 102.0),
+        "center_crest_up": 17.0,
+        "center_crest_z": -16.0,
+        "center_crest_wave": 2.4,
+        "center_crest_limit": 32.0,
     },
 }
 
@@ -268,6 +274,20 @@ def _cohere_temple_tips(bundle, controls=None):
            + 3.0 * one_minus_t ** 2 * t * control_a[:, None, :]
            + 3.0 * one_minus_t * t ** 2 * control_b[:, None, :]
            + t ** 3 * end[:, None, :])
+    center = _crest_weight(x, back, controls)
+    subwave = np.sin(.31 * x - .24 * back + .37 * phase)
+    crest_progress = smooth((t[0, :, 0]) / .68)
+    crest_weight = center[:, None] * crest_progress[None, :]
+    arc[:, :, 1] += crest_weight * (
+        controls["center_crest_up"] + controls["center_crest_wave"] * subwave[:, None]
+    )
+    arc[:, :, 2] += crest_weight * (
+        controls["center_crest_z"] + .75 * controls["center_crest_wave"] * subwave[:, None]
+    )
+    crest_lift = np.maximum(0.0, arc[:, :, 1] - roots[:, None, 1])
+    crest_limit = controls["center_crest_limit"]
+    capped_lift = crest_limit * np.tanh(crest_lift / crest_limit)
+    arc[:, :, 1] -= center[:, None] * (crest_lift - capped_lift)
     # The outer roll comes forward, fans to the side, then turns under.
     # A phase shared by neighbouring roots keeps the bends in broad families.
     v = t[0,:,0][None,:]
@@ -283,6 +303,38 @@ def _cohere_temple_tips(bundle, controls=None):
     bundle['shade'][ids] *= 1. + .20 * leader * field[ids]
     points[ids] += ((arc - points[ids]) * blend).astype(points.dtype)
     points[ids, 0] = roots.astype(points.dtype)
+
+
+def _crest_weight(x, back, controls):
+    def envelope(coord, bounds):
+        low, peak, high = bounds
+        return smooth((coord - low) / (peak - low)) * smooth((high - coord) / (high - peak))
+
+    return envelope(x, controls['center_crest_x']) * envelope(back, controls['center_crest_back'])
+
+
+def _buffer_center_crest(bundle, controls, field):
+    """Keep returning crest fibers on a smooth positive scalp-normal offset."""
+    paths = bundle["points"]
+    x, back = scalp.chart(paths[:, 0].astype(np.float64))[0].T
+    crest = _crest_weight(x, back, controls)
+    ids = np.flatnonzero(crest > 1e-5)
+    if not len(ids):
+        return
+    points = paths[ids].astype(np.float64)
+    crest = crest[ids]
+    uv = scalp.chart(points.reshape(-1, 3))[0]
+    surface, normal = scalp.unchart(uv, field)
+    surface = surface.reshape(points.shape)
+    normal = normal.reshape(points.shape)
+    clearance = np.sum((points - surface) * normal, axis=2)
+    t = np.linspace(0.0, 1.0, points.shape[1])
+    returning = smooth(t / .18)
+    target = 8.0 * returning[None, :] * crest[:, None]
+    deficit = target - clearance
+    correction = .30 * np.logaddexp(0.0, deficit / .30)
+    points += normal * correction[:, :, None]
+    paths[ids, 1:] = points[:, 1:]
 
 
 def _resample_oversize_segments(bundle, limit=11.8):
@@ -382,6 +434,7 @@ def style(mesh: Path, rate=1.0, *, preset=COMMANDER, ear=None):
         if ear is not None:
             from . import hair_border, pinna
             hair_border.flow(bundle, lambda z: pinna.rim_height(z, ear))
+        _buffer_center_crest(bundle, controls, field)
         bundle["points"][:, :, 2] = np.clip(bundle["points"][:, :, 2], -79.6, 143.8)
         _resample_oversize_segments(bundle)
         # Measure lift on the stored paths, including any arc resampling.
