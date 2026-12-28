@@ -3,7 +3,7 @@ from dataclasses import dataclass
 from typing import Callable
 
 import numpy as np
-from . import auricle
+from . import auricle, mentalis, orbital_planes, portrait_grain
 
 
 def smooth(x):
@@ -100,7 +100,12 @@ class Portrait:
     ear: object = None
     expression: Expression = NEUTRAL_EXPRESSION
 
+    chin: mentalis.Form = mentalis.Form()
+    planes: orbital_planes.OrbitalPlanes = orbital_planes.OrbitalPlanes()
+    grain: float = 0.
+
     def surface(self,p,n,ao,yaw=0.):
+        n, cavity = mentalis.relief(p,n,yaw,self.chin)
         x,y,z=p.T
         a=abs(x)
         broad,mid,pore,fine,spots=self.detail(p)
@@ -162,6 +167,7 @@ class Portrait:
         rgb+=bounce[:,None]*[20,11,7]
         rgb=np.where(face[:,None]>0,np.minimum(rgb,250.0),rgb)
         rgb=self._expression_material(p,rgb,yaw)
+        rgb*=cavity[:,None]
         # Keep the existing scalar-power precision for skin outside the face.
         power=np.asarray(ao)[:,None]**.88
         rgb*=np.where(face[:,None]>0, np.asarray(ao)[:,None]**(.88-.30*face[:,None]), power)
@@ -233,6 +239,8 @@ class Portrait:
             vis=smooth((z-near+2)/2.5)
             uv=self._expression_uv(q,uv,vis,yaw)
             front=smooth((z-58)/40)*vis
+            if self.planes.brow:
+                uv=orbital_planes.shape_uv(q,uv,front,yaw,self.planes)
             eye=oval(a,y,32,1625,18+5*oblique,8.8+1.2*oblique);iris=oval(a,y,32,1625,6.7,4.9)
             brow=oval(a,y,32,1640,22,6.9)
             orbit=oval(a,y,32,1626,22,18)
@@ -254,6 +262,10 @@ class Portrait:
             under_lid=oval(a,y,33,1607,20,13)
             frown=oval(a,y,0,1638,9,26)
             high_weight=front*weather*(1.42-.40*under_lid)*(1-.10*glabella)*(1-.62*frown)*(1-.48*profile_nose)
+            if self.planes.cheek:
+                # Avoid amplifying painted shadows over the lit malar plane.
+                ridge=oval(a,y,32.,1599.,23.,15.)*smooth((1618.-y)/8.)
+                high_weight*=1.-.56*ridge*np.clip(self.planes.cheek,0.,1.)*(1.-turn)
             c+=high*high_weight[:,None]
             inner_brow=oval(a,y,12,1640,11,9)
             brow_pigment=.98*brow*(1-.72*inner_brow)
@@ -311,5 +323,14 @@ class Portrait:
             # Compress the shoulder of the response so pores are still visible.
             hot=np.maximum(c-220.,0.)
             c-=lateral[:,None]*(hot-31.*np.tanh(hot/31.))
+            if self.planes != orbital_planes.OrbitalPlanes():
+                c=orbital_planes.shade(q,normal,front,yaw,c,self.planes)
+            if self.grain:
+                grain_strength=np.clip(self.grain,0.,1.)
+                accent=front*(.84*eye+.32*brow)*(1.-turn)
+                edge=portrait_grain.edge(tex,uv,self.sample,self.reference)
+                c+=grain_strength*accent[:,None]*edge
+                stubble=portrait_grain.whiskers(q)*beard
+                c+=grain_strength*stubble[:,None]*[1.,.83,.68]
             rgb[ids]=np.clip(c,0,255)
         return rgb
