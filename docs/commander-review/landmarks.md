@@ -25,3 +25,21 @@ I repeated detection with scale and edge padding `(1,0), (.85,0), (1.3,0), (1,.0
 | Eye line to chin | +0.78 | −1.41 to +3.35 |
 
 The small eye and mouth changes warrant separate expression studies. Chin height alone is inconclusive. Inspect lighting, curvature and profile before changing depth. A front landmark match cannot establish character, hairstyle, ear anatomy or expression quality.
+
+## Map the whole profile
+
+[Full head](http://127.0.0.1:18742/commander-profile-map/index.html) · [Ear](http://127.0.0.1:18742/commander-profile-map/index.html#ear) · [Hair](http://127.0.0.1:18742/commander-profile-map/index.html#hair) · [Face](http://127.0.0.1:18742/commander-profile-map/index.html#face) · [Jaw and neck](http://127.0.0.1:18742/commander-profile-map/index.html#neck)
+
+The only original portrait is frontal. The profile guide is an AI interpretation. All 80 pairs were marked by hand, including 21 around the ear. Hollow points indicate especially uncertain correspondences. The rear contour follows the hair; it cannot establish the shape of the skull underneath. The two insertion marks estimate where the visible ear joins the head. The upper rim and free tip have separate marks. Shading can obscure all four.
+
+```sh
+PYTHONPATH=tools ../3d/venv/bin/python -B -m human_face.profile_map \
+  profile-guide.png cypress-profile.png docs/commander-review/cypress-profile.json \
+  profile-map.html --name Cypress
+```
+
+Use right-facing inputs. [The annotation file](cypress-profile.json) records `[guide x, guide y, model x, model y]` at native size. Remeasure each changed input. `outline` and `structure` connect landmarks in sequence. `measures` gives a label, start, end and either a signed component (`x`, `y`) or straight-line length (`span`). Each detail view uses `[left, top, width, height]` in the guide frame. Select **Overlay** and **Displacements** for arrows from guide to model. Hover or tap either endpoint for the difference. Positive x goes forward and positive y goes down.
+
+For Cypress the visible iris and mouth corner fix scale (1.3054), rotation (2.50° clockwise) and translation. Both anchors match by construction. No local adjustment occurs when zooming. Relative to the line from iris to mouth corner, the upper rim to lobe axis tilts forward by 12.2° in the guide and 4.5° in Cypress. The straight-line ear spans are close: 91.5% and 91.0% of the anchor distance. The upper rim projects about 37 guide pixels farther forward and the lobe about 7. Check the tilt, folds and attachment before resizing the ear.
+
+To check sensitivity, I added independent uniform offsets between −2 and +2 native pixels to each coordinate of both anchors in both images, then repeated the alignment 10,000 times (NumPy `default_rng(37)`, shape `(10000, 2, 4)`). The middle 90% of upper rim horizontal offsets ran from +29 to +44 guide pixels. This tests registration sensitivity only. The inferred anatomy, projection and hand estimates carry additional uncertainty. Preserve frontal identity when testing changes in 3D.

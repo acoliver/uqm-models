@@ -7,7 +7,7 @@
 <style>
 :root{color-scheme:dark;--bg:#0b1017;--panel:#111923;--line:#263543;--muted:#9aaab8;--text:#e8f0f5;--cyan:#54d9ef;--orange:#ffad62;--green:#9ce3ca}
 *{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% -15%,#1b2b37 0,transparent 48%),var(--bg);color:var(--text);font:14px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif}
-main{width:min(1440px,100%);margin:auto;padding:clamp(16px,3vw,34px)}header{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:22px}h1{font-size:clamp(25px,4vw,37px);letter-spacing:-.045em;margin:0;font-weight:680}header p{margin:6px 0 0;color:var(--muted)}.eyebrow{color:var(--green);font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
+main{width:min(1440px,100%);margin:auto;padding:clamp(16px,3vw,34px)}header{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:22px}h1{font-size:clamp(25px,4vw,37px);letter-spacing:-.045em;margin:0;font-weight:680}header p{margin:6px 0 0;color:var(--muted)}.profile-badge{display:inline-block;color:#071218;background:var(--orange);font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:5px 9px;border-radius:6px;margin:0 0 8px}.eyebrow{color:var(--green);font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
 .toolbar{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:12px 14px;margin-bottom:14px;border:1px solid var(--line);border-radius:12px;background:#101720}.group{display:flex;align-items:center;gap:5px}.group label,.blend label{color:var(--muted);font-size:12px;margin-right:4px}.toolbar button{font:inherit;font-size:12px;color:#b9c7d1;background:#17222d;border:1px solid #2a3947;border-radius:7px;padding:7px 10px;cursor:pointer}.toolbar button:hover{border-color:#668092;color:white}.toolbar button.active{background:#233b48;color:#e6fbff;border-color:#418294}.divider{height:25px;width:1px;background:var(--line);margin:0 3px}.blend{display:flex;align-items:center;gap:8px;min-width:180px}.blend input{width:115px;accent-color:var(--orange)}.blend output{font-variant-numeric:tabular-nums;color:var(--orange);font-size:12px;width:32px}.toggles{margin-left:auto;display:flex;align-items:center;gap:13px}.toggles label{font-size:12px;color:#c0ccd5;white-space:nowrap;cursor:pointer}.toggles input{accent-color:#7ed9e6;vertical-align:-2px}
 .faces{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.face-card{background:var(--panel);border:1px solid var(--line);border-radius:13px;overflow:hidden;min-width:0}.face-head{display:flex;align-items:center;justify-content:space-between;padding:12px 15px;border-bottom:1px solid #202d39}.face-name{font-weight:650}.key{display:flex;align-items:center;gap:7px;color:var(--muted);font-size:11px}.dot{width:8px;height:8px;border-radius:50%;background:var(--cyan)}.dot.orange{background:var(--orange)}.stage{position:relative;background-color:#0b1118;padding:10px}.stage canvas{display:block;width:100%;height:auto;aspect-ratio:263/305;touch-action:manipulation}.tooltip{position:absolute;z-index:2;pointer-events:none;display:none;min-width:130px;padding:8px 10px;background:#0b1219ed;border:1px solid #3b5363;border-radius:8px;box-shadow:0 5px 20px #0008;font-size:11px}.tooltip strong{display:block;font-size:12px;color:#fff}.tooltip span{color:#a9bbc7;font-variant-numeric:tabular-nums}.faces.overlay .face-card:nth-child(2){display:none}.faces.overlay .face-card:first-child{grid-column:1/-1}.faces.overlay .stage{max-width:720px;margin:auto;width:100%}
 .summary{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(280px,.8fr);gap:14px;margin-top:14px}.note,.metrics{border:1px solid var(--line);border-radius:12px;background:#101720;padding:14px 16px}.note h2,.metrics h2{font-size:13px;margin:0 0 8px;letter-spacing:.02em}.note p{color:#aab9c4;font-size:12px;margin:0;max-width:680px}.note b{color:#dce8ed;font-weight:600}.metrics table{width:100%;border-collapse:collapse;font-size:12px;font-variant-numeric:tabular-nums}.metrics th,.metrics td{text-align:right;padding:5px 4px;border-bottom:1px solid #202d39}.metrics tr:last-child td{border-bottom:0}.metrics th:first-child,.metrics td:first-child{text-align:left}.metrics th{color:#8ea0ae;font-size:10px;font-weight:650;text-transform:uppercase;letter-spacing:.08em}.delta{color:var(--green)}.hint{margin-top:10px;color:#728492;font-size:11px}.empty{color:#81919e;font-size:12px}
@@ -28,37 +28,60 @@ main{width:min(1440px,100%);margin:auto;padding:clamp(16px,3vw,34px)}header{disp
 <article class="face-card"><div class="face-head"><span class="face-name" id="nameA">Drawing</span><span class="key"><i class="dot"></i> landmarks</span></div><div class="stage"><canvas id="canvasA" aria-label="Drawing portrait with landmarks"></canvas><div class="tooltip"></div></div></article>
 <article class="face-card"><div class="face-head"><span class="face-name" id="nameB">Cypress</span><span class="key"><i class="dot orange"></i> landmarks</span></div><div class="stage"><canvas id="canvasB" aria-label="Model portrait with landmarks"></canvas><div class="tooltip"></div></div></article>
 </section>
-<section class="summary"><aside class="note"><h2>Reading this view</h2><p>Coordinates and displacements use <b>drawing pixels</b>: viewer-right and down are positive. Iris centers are pinned; manual ears and hairline anchors are estimated. Detector uncertainty and small differences are expected. Measurements describe a <b>frontal projection only</b>. Hover or tap a point to compare its ID and model-minus-drawing offset.</p><div class="hint">Cyan = drawing · Orange = model · diamonds = hand-marked points</div></aside><section class="metrics"><h2>Measurements</h2><div id="metricTable" class="empty">No measurements provided.</div></section></section>
+<section class="summary"><aside class="note"><h2 id="noteTitle">Reading this view</h2><p id="noteCopy">Coordinates and displacements use drawing pixels: viewer-right and down are positive. Iris centers are pinned. The frontal marks describe only a 2D projection. Manual anchors are estimated. Detector uncertainty and small differences are expected. Hover or tap a point to compare its ID and model-minus-drawing offset.</p><div class="hint" id="noteHint">Cyan = drawing · Orange = model · diamonds = hand-marked points</div></aside><section class="metrics"><h2>Measurements</h2><div id="metricTable" class="empty">No measurements provided.</div></section></section>
 </main>
 <script>
 (() => {
 'use strict';
 const DATA = __LANDMARK_DATA__;
 const {width:W,height:H,a,b,manual,metrics} = DATA;
+const profile = DATA.profile || null;
 const $ = id => document.getElementById(id);
 const faces = $('faces');
 const canvases = [$('canvasA'), $('canvasB')];
 const sides = [a.concat(manual.map(m=>m.a)), b.concat(manual.map(m=>m.b))];
 const colors = ['#54d9ef','#ffad62'];
 const names = [DATA.referenceName, DATA.candidateName];
-const images = [DATA.reference,DATA.candidate].map(src=>{
-  const im = new Image(); im.src = src; return im;
-});
+const images = [new Image(), new Image()];
 const signed = v => (v < -.005 ? '' : '+') + (Math.abs(v)<.005 ? 0 : v).toFixed(2);
 let overlay = false, selected = -1, region = 'full';
 const enabled = key => $(key+'Toggle').checked;
-const ipd = Math.hypot(a[473][0]-a[468][0],a[473][1]-a[468][1]);
 const views = {full:[0,0,W,H]};
-for (const [key,id,span,height] of [['eyes',468,2.55,1.15],['mouth',13,1.9,1.6],['hair',10,3.4,2]]) {
-  const w = Math.min(W,span*ipd), h = Math.min(H,height*ipd);
-  const x = (a[468][0]+a[473][0])/2 - w/2;
-  const y = key==='hair' ? 0 : a[id][1]-h/2;
-  views[key] = [Math.max(0,Math.min(W-w,x)), Math.max(0,Math.min(H-h,y)), w,h];
+if (profile) {
+  Object.assign(views,profile.views);
+  document.title='Profile landmark comparison';
+  function linkedView() {
+    const key=location.hash.slice(1);
+    return Object.hasOwn(views,key) ? key : 'full';
+  }
+  region=linkedView();
+  window.addEventListener('hashchange',()=>{region=linkedView();update();});
+  $('canvasA').setAttribute('aria-label','AI-inferred profile with hand-marked landmarks');
+  $('zoomGroup').replaceChildren(...[['full','Full head'],['ear','Ear'],['face','Face'],['hair','Hair'],['neck','Jaw & neck']].filter(([key])=>Object.hasOwn(views,key)).map(([key,label],i)=>{
+    const button=document.createElement('button');button.type='button';button.dataset.zoom=key;button.textContent=label;if(!i)button.className='active';return button;
+  }));
+  $('gridToggle').parentElement.lastChild.textContent=` ${profile.step} px grid`;
+  $('meshToggle').parentElement.lastChild.textContent=' Structure';
+  $('noteTitle').textContent='Profile estimates and alignment';
+  $('noteCopy').textContent=`${profile.alignment} Offsets use guide pixels. Positive values point right or down. Arrows run from the guide to the model.`;
+  $('noteHint').textContent='Cyan = reference · Orange = candidate · hollow or dashed marks = uncertain estimates';
+  const eyebrow=document.querySelector('header .eyebrow');
+  eyebrow.className='profile-badge';
+  eyebrow.textContent='AI-inferred profile · hand-marked estimates';
+  document.querySelector('header h1').textContent='Profile landmark comparison';
+  document.querySelector('header p').textContent=`${a.length} paired points. ${profile.guide} Hover or tap a point to compare.`;
+} else {
+  const ipd = Math.hypot(a[473][0]-a[468][0],a[473][1]-a[468][1]);
+  for (const [key,id,span,height] of [['eyes',468,2.55,1.15],['mouth',13,1.9,1.6],['hair',10,3.4,2]]) {
+    const w=Math.min(W,span*ipd),h=Math.min(H,height*ipd),x=(a[468][0]+a[473][0])/2-w/2;
+    const y=key==='hair'?0:a[id][1]-h/2;
+    views[key]=[Math.max(0,Math.min(W-w,x)),Math.max(0,Math.min(H-h,y)),w,h];
+  }
 }
 function line(ctx,p,q) {ctx.moveTo(...p); ctx.lineTo(...q);}
 function landmarks(ctx,side,unit) {
   const points = sides[side];
-  for (const [key,edges,width,alpha] of [['mesh',DATA.edges,.7,.3],['feature',DATA.features,1.5,.86]]) {
+  for (const [key,edges,width,alpha] of (profile ? [['mesh',DATA.edges,1.1,.62],['feature',DATA.features,1.8,.95]] : [['mesh',DATA.edges,.7,.3],['feature',DATA.features,1.5,.86]])) {
     if (!enabled(key)) continue;
     ctx.beginPath();
     for (const [i,j] of edges) line(ctx,points[i],points[j]);
@@ -68,14 +91,17 @@ function landmarks(ctx,side,unit) {
   points.forEach(([x,y],i)=>{
     if (!enabled('points') && selected!==i) return;
     ctx.beginPath();
-    if (i<a.length) ctx.arc(x,y,1.65*unit,0,Math.PI*2);
+    if (i<a.length) ctx.arc(x,y,(profile?2.7:1.65)*unit,0,Math.PI*2);
     else {
       const r=5*unit;
       ctx.moveTo(x,y-r);ctx.lineTo(x+r,y);ctx.lineTo(x,y+r);ctx.lineTo(x-r,y);ctx.closePath();
     }
-    ctx.fillStyle=colors[side];ctx.fill(); ctx.strokeStyle='#08141b';ctx.lineWidth=.6*unit;ctx.stroke();
+    const uncertain=profile && profile.uncertain.includes(i);
+    ctx.fillStyle=colors[side];if(!uncertain)ctx.fill();ctx.strokeStyle=uncertain?'#fff2df':'#08141b';ctx.lineWidth=(uncertain?1.35:.6)*unit;
+    if(uncertain) ctx.setLineDash([3*unit,2*unit]);
+    ctx.stroke();ctx.setLineDash([]);
     if (selected===i) {
-      ctx.beginPath();ctx.arc(x,y,7*unit,0,Math.PI*2);ctx.strokeStyle='white';ctx.lineWidth=1.5*unit;ctx.stroke();
+      ctx.beginPath();ctx.arc(x,y,profile?8*unit:7*unit,0,Math.PI*2);ctx.strokeStyle='white';ctx.lineWidth=1.5*unit;ctx.stroke();
     }
   });
 }
@@ -105,8 +131,9 @@ function render() {
     if (overlay) {ctx.globalAlpha=Number($('blend').value)/100;ctx.drawImage(images[1],0,0,W,H);ctx.globalAlpha=1;}
     if (enabled('grid')) {
       ctx.beginPath();
-      for(let j=0;j<W;j+=10) line(ctx,[j,0],[j,H]);
-      for(let j=0;j<H;j+=10) line(ctx,[0,j],[W,j]);
+      const step=profile?profile.step:10;
+      for(let j=0;j<W;j+=step) line(ctx,[j,0],[j,H]);
+      for(let j=0;j<H;j+=step) line(ctx,[0,j],[W,j]);
       ctx.strokeStyle='#deeeff38';ctx.lineWidth=.75*unit;ctx.stroke();
     }
     landmarks(ctx,i,unit);
@@ -130,9 +157,9 @@ canvases.forEach((canvas,i)=>{
     if(old!==selected) render();
     if(best<0) return;
     const tip=canvas.nextElementSibling, title=document.createElement('strong'), info=document.createElement('span');
-    title.textContent=best<a.length ? `Point ${best}` : manual[best-a.length].label+' (est.)';
+    title.textContent=profile ? `${profile.labels[best]}${profile.uncertain.includes(best)?' · uncertain':''}` : best<a.length ? `Point ${best}` : manual[best-a.length].label+' (est.)';
     const [dx,dy]=sides[1][best].map((v,d)=>v-sides[0][best][d]);
-    info.textContent=`Δx ${signed(dx)} · Δy ${signed(dy)} px`;
+    info.textContent=`Δx ${signed(dx)} · Δy ${signed(dy)} ${profile?'guide px':'px'}`;
     tip.replaceChildren(title,info);tip.style.display='block';
     tip.style.left=Math.max(4,Math.min(r.width-tip.offsetWidth+14,ev.clientX-r.left+22))+'px';
     tip.style.top=Math.max(4,Math.min(r.height-tip.offsetHeight+14,ev.clientY-r.top+22))+'px';
@@ -155,12 +182,16 @@ function update(){
   render();
 }
 document.querySelectorAll('button').forEach(btn=>btn.onclick=()=>{
-  if(btn.dataset.mode) overlay=btn.dataset.mode==='overlay'; else region=btn.dataset.zoom;
+  if(btn.dataset.mode) overlay=btn.dataset.mode==='overlay'; else {
+    region=btn.dataset.zoom;
+    if(profile) location.hash=region;
+  }
   update();
 });
 document.querySelectorAll('input').forEach(input=>input.oninput=update);
 const table=document.createElement('table');
-for(const row of [['Measure (px)',...names,'Δ'],...metrics.map(m=>[m.label,m.a.toFixed(2),m.b.toFixed(2),signed(m.b-m.a)])]){
+const digits=profile?0:2;
+for(const row of [[profile?'Guide px':'Measure (px)',...names,'Δ'],...metrics.map(m=>[m.label,m.a.toFixed(digits),m.b.toFixed(digits),profile ? String(Math.round(m.b)-Math.round(m.a)) : signed(m.b-m.a)])]){
   const tr=table.insertRow();
   row.forEach((text,index)=>{
     const cell=document.createElement(tr.rowIndex?'td':'th');cell.textContent=text;
@@ -168,8 +199,15 @@ for(const row of [['Measure (px)',...names,'Δ'],...metrics.map(m=>[m.label,m.a.
   });
 }
 $('metricTable').replaceChildren(table);
-Promise.all(images.map(im=>im.decode())).then(()=>{
+const loaded=images.map((im,i)=>new Promise((resolve,reject)=>{
+  im.onload=resolve;
+  im.onerror=reject;
+  im.src=i===0?DATA.reference:DATA.candidate;
+}));
+Promise.all(loaded).then(()=>{
   update();new ResizeObserver(render).observe(faces);
+}).catch(()=>{
+  faces.textContent='The portrait images could not be displayed. Reload this file to try again.';
 });
 })();
 </script>
