@@ -1,0 +1,74 @@
+{
+  "schema": "humanoid-spec.v1",
+  "name": "test-build",
+  "stature_cm": {
+    "value": 175.5,
+    "low": 174.5,
+    "high": 176.5,
+    "source": "observed"
+  },
+  "sex": "male",
+  "segments_cm": {
+    "shoulder_breadth": {
+      "value": 41.0,
+      "low": 40.0,
+      "high": 42.0,
+      "source": "observed"
+    }
+  },
+  "girths_cm": {
+    "neck": {
+      "value": 40.7,
+      "low": 38.7,
+      "high": 42.7,
+      "source": "observed"
+    },
+    "chest": {
+      "value": 109.8,
+      "low": 104.3,
+      "high": 115.3,
+      "source": "observed"
+    },
+    "hips": {
+      "value": 105.6,
+      "low": 100.3,
+      "high": 110.9,
+      "source": "observed"
+    },
+    "wrist": {
+      "value": 18.6,
+      "low": 17.7,
+      "high": 19.5,
+      "source": "observed"
+    },
+    "calf": {
+      "value": 46.2,
+      "low": 43.9,
+      "high": 48.5,
+      "source": "observed"
+    },
+    "ankle": {
+      "value": 25.1,
+      "low": 23.8,
+      "high": 26.4,
+      "source": "observed"
+    }
+  },
+  "breadths_cm": {
+    "chest_depth": {
+      "value": 27.4,
+      "low": 26.0,
+      "high": 28.8,
+      "source": "observed"
+    }
+  },
+  "trunk_width_cm": {
+    "belly": {
+      "value": 34.4,
+      "low": 32.7,
+      "high": 36.1,
+      "source": "observed"
+    }
+  },
+  "references": []
+}

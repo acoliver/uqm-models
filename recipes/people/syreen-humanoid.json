@@ -1,0 +1,100 @@
+{
+  "schema": "humanoid-spec.v1",
+  "name": "syreen",
+  "stature_cm": {
+    "value": 172,
+    "low": 168,
+    "high": 176,
+    "source": "inferred"
+  },
+  "sex": "female",
+  "segments_cm": {
+    "upper_arm": {
+      "value": 27.9,
+      "low": 26.0,
+      "high": 29.8,
+      "source": "prior"
+    },
+    "forearm": {
+      "value": 27.3,
+      "low": 24.8,
+      "high": 29.8,
+      "source": "prior"
+    },
+    "shoulder_spacing": {
+      "value": 30.0,
+      "low": 28.0,
+      "high": 32.5,
+      "source": "inferred"
+    }
+  },
+  "girths_cm": {
+    "neck": {
+      "value": 32,
+      "low": 30,
+      "high": 34,
+      "source": "inferred"
+    },
+    "bust": {
+      "value": 90,
+      "low": 86,
+      "high": 94,
+      "source": "inferred"
+    },
+    "underbust": {
+      "value": 69,
+      "low": 66,
+      "high": 73,
+      "source": "inferred"
+    },
+    "waist": {
+      "value": 67,
+      "low": 62,
+      "high": 72,
+      "source": "inferred"
+    },
+    "hips": {
+      "value": 101,
+      "low": 97,
+      "high": 105,
+      "source": "inferred"
+    },
+    "biceps": {
+      "value": 27,
+      "low": 24.5,
+      "high": 29.5,
+      "source": "inferred"
+    },
+    "forearm": {
+      "value": 24,
+      "low": 22,
+      "high": 26,
+      "source": "inferred"
+    },
+    "wrist": {
+      "value": 15.2,
+      "low": 14,
+      "high": 16.5,
+      "source": "inferred"
+    },
+    "thigh": {
+      "value": 55,
+      "low": 50,
+      "high": 60,
+      "source": "inferred"
+    },
+    "calf": {
+      "value": 35,
+      "low": 32,
+      "high": 38,
+      "source": "inferred"
+    }
+  },
+  "references": [
+    {
+      "image": "characters/races/syreen/hero.png",
+      "view": "front",
+      "role": "posed"
+    }
+  ]
+}

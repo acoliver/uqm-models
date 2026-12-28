@@ -1,0 +1,397 @@
+{
+ "schema": "humanoid-pose.v1",
+ "name": "neutral",
+ "free": [
+  "r_clavicle_ry",
+  "r_clavicle_rz",
+  "r_uparm_twist",
+  "r_uparm_ry",
+  "r_uparm_rz",
+  "r_elbow_bend",
+  "r_lowarm_twist",
+  "r_wrist_ry",
+  "r_wrist_rz",
+  "l_clavicle_ry",
+  "l_clavicle_rz",
+  "l_uparm_twist",
+  "l_uparm_ry",
+  "l_uparm_rz",
+  "l_elbow_bend",
+  "l_lowarm_twist",
+  "l_wrist_ry",
+  "l_wrist_rz",
+  "r_upleg_twist",
+  "r_upleg_ry",
+  "r_upleg_rz",
+  "r_knee_bend",
+  "r_lowleg_twist",
+  "r_foot_bend",
+  "l_upleg_twist",
+  "l_upleg_ry",
+  "l_upleg_rz",
+  "l_knee_bend",
+  "l_lowleg_twist",
+  "l_foot_bend",
+  "spine_bend0",
+  "spine_bend1",
+  "l_relax",
+  "r_relax"
+ ],
+ "terms": [
+  {
+   "type": "direction",
+   "segment": [
+    "r_uparm",
+    "r_lowarm"
+   ],
+   "direction": [
+    -0.53,
+    -0.847,
+    -0.045
+   ],
+   "sigma_deg": 3.0
+  },
+  {
+   "type": "direction",
+   "segment": [
+    "r_lowarm",
+    "r_wrist"
+   ],
+   "direction": [
+    -0.49,
+    -0.849,
+    0.198
+   ],
+   "sigma_deg": 3.0
+  },
+  {
+   "type": "direction",
+   "segment": [
+    "l_uparm",
+    "l_lowarm"
+   ],
+   "direction": [
+    0.53,
+    -0.847,
+    -0.045
+   ],
+   "sigma_deg": 3.0
+  },
+  {
+   "type": "direction",
+   "segment": [
+    "l_lowarm",
+    "l_wrist"
+   ],
+   "direction": [
+    0.49,
+    -0.849,
+    0.198
+   ],
+   "sigma_deg": 3.0
+  },
+  {
+   "type": "rest",
+   "parameter": "r_clavicle_ry",
+   "weight": 1.0,
+   "value": 0.0,
+   "sigma": 0.1
+  },
+  {
+   "type": "rest",
+   "parameter": "r_clavicle_rz",
+   "weight": 1.0,
+   "value": 0.0,
+   "sigma": 0.1
+  },
+  {
+   "type": "rest",
+   "parameter": "r_uparm_twist",
+   "weight": 0.05
+  },
+  {
+   "type": "rest",
+   "parameter": "r_uparm_ry",
+   "weight": 0.05
+  },
+  {
+   "type": "rest",
+   "parameter": "r_uparm_rz",
+   "weight": 0.05
+  },
+  {
+   "type": "rest",
+   "parameter": "r_elbow_bend",
+   "weight": 0.05
+  },
+  {
+   "type": "rest",
+   "parameter": "r_lowarm_twist",
+   "weight": 0.05
+  },
+  {
+   "type": "rest",
+   "parameter": "r_wrist_ry",
+   "weight": 0.05
+  },
+  {
+   "type": "rest",
+   "parameter": "r_wrist_rz",
+   "weight": 0.05
+  },
+  {
+   "type": "rest",
+   "parameter": "l_clavicle_ry",
+   "weight": 1.0,
+   "value": 0.0,
+   "sigma": 0.1
+  },
+  {
+   "type": "rest",
+   "parameter": "l_clavicle_rz",
+   "weight": 1.0,
+   "value": 0.0,
+   "sigma": 0.1
+  },
+  {
+   "type": "rest",
+   "parameter": "l_uparm_twist",
+   "weight": 0.05
+  },
+  {
+   "type": "rest",
+   "parameter": "l_uparm_ry",
+   "weight": 0.05
+  },
+  {
+   "type": "rest",
+   "parameter": "l_uparm_rz",
+   "weight": 0.05
+  },
+  {
+   "type": "rest",
+   "parameter": "l_elbow_bend",
+   "weight": 0.05
+  },
+  {
+   "type": "rest",
+   "parameter": "l_lowarm_twist",
+   "weight": 0.05
+  },
+  {
+   "type": "rest",
+   "parameter": "l_wrist_ry",
+   "weight": 0.05
+  },
+  {
+   "type": "rest",
+   "parameter": "l_wrist_rz",
+   "weight": 0.05
+  },
+  {
+   "type": "rest",
+   "parameter": "r_upleg_twist",
+   "weight": 0.05
+  },
+  {
+   "type": "rest",
+   "parameter": "r_upleg_ry",
+   "weight": 0.05
+  },
+  {
+   "type": "rest",
+   "parameter": "r_upleg_rz",
+   "weight": 0.05
+  },
+  {
+   "type": "rest",
+   "parameter": "r_knee_bend",
+   "weight": 1.0,
+   "value": 0.0,
+   "sigma": 0.05
+  },
+  {
+   "type": "rest",
+   "parameter": "r_lowleg_twist",
+   "weight": 0.05
+  },
+  {
+   "type": "rest",
+   "parameter": "r_foot_bend",
+   "weight": 0.05
+  },
+  {
+   "type": "rest",
+   "parameter": "l_upleg_twist",
+   "weight": 0.05
+  },
+  {
+   "type": "rest",
+   "parameter": "l_upleg_ry",
+   "weight": 0.05
+  },
+  {
+   "type": "rest",
+   "parameter": "l_upleg_rz",
+   "weight": 0.05
+  },
+  {
+   "type": "rest",
+   "parameter": "l_knee_bend",
+   "weight": 1.0,
+   "value": 0.0,
+   "sigma": 0.05
+  },
+  {
+   "type": "rest",
+   "parameter": "l_lowleg_twist",
+   "weight": 0.05
+  },
+  {
+   "type": "rest",
+   "parameter": "l_foot_bend",
+   "weight": 0.05
+  },
+  {
+   "type": "direction",
+   "segment": [
+    "r_foot",
+    "r_upleg"
+   ],
+   "direction": [
+    0.117,
+    0.993,
+    0.028
+   ],
+   "sigma_deg": 2.0
+  },
+  {
+   "type": "direction",
+   "segment": [
+    "r_foot",
+    "r_ball"
+   ],
+   "direction": [
+    -0.099,
+    -0.359,
+    0.928
+   ],
+   "sigma_deg": 2.0
+  },
+  {
+   "type": "direction",
+   "segment": [
+    "l_foot",
+    "l_upleg"
+   ],
+   "direction": [
+    -0.117,
+    0.993,
+    0.028
+   ],
+   "sigma_deg": 2.0
+  },
+  {
+   "type": "direction",
+   "segment": [
+    "l_foot",
+    "l_ball"
+   ],
+   "direction": [
+    0.099,
+    -0.359,
+    0.928
+   ],
+   "sigma_deg": 2.0
+  },
+  {
+   "type": "direction",
+   "segment": [
+    "root",
+    "c_neck"
+   ],
+   "direction": [
+    0.0,
+    0.998,
+    -0.058
+   ],
+   "sigma_deg": 2.0
+  },
+  {
+   "type": "rest",
+   "parameter": "spine_bend0",
+   "weight": 0.05
+  },
+  {
+   "type": "rest",
+   "parameter": "spine_bend1",
+   "weight": 0.05
+  },
+  {
+   "type": "rest",
+   "parameter": "l_relax",
+   "value": 1.0,
+   "sigma": 0.1,
+   "weight": 1.0
+  },
+  {
+   "type": "rest",
+   "parameter": "r_relax",
+   "value": 1.0,
+   "sigma": 0.1,
+   "weight": 1.0
+  }
+ ],
+ "coupled": {
+  "l_relax": {
+   "limits": [
+    0.0,
+    1.5
+   ],
+   "drives": {
+    "l_index1_rz": 0.21,
+    "l_index2_rz": 0.252,
+    "l_index3_rz": 0.126,
+    "l_middle1_rz": 0.27,
+    "l_middle2_rz": 0.324,
+    "l_middle3_rz": 0.162,
+    "l_ring1_rz": 0.33,
+    "l_ring2_rz": 0.396,
+    "l_ring3_rz": 0.198,
+    "l_pinky1_rz": 0.36,
+    "l_pinky2_rz": 0.432,
+    "l_pinky3_rz": 0.216,
+    "l_thumb2_rz": 0.15,
+    "l_thumb3_rz": 0.15,
+    "l_ring1_ry": 0.1,
+    "l_pinky1_ry": 0.1,
+    "l_thumb0_ry": -0.35
+   }
+  },
+  "r_relax": {
+   "limits": [
+    0.0,
+    1.5
+   ],
+   "drives": {
+    "r_index1_rz": 0.21,
+    "r_index2_rz": 0.252,
+    "r_index3_rz": 0.126,
+    "r_middle1_rz": 0.27,
+    "r_middle2_rz": 0.324,
+    "r_middle3_rz": 0.162,
+    "r_ring1_rz": 0.33,
+    "r_ring2_rz": 0.396,
+    "r_ring3_rz": 0.198,
+    "r_pinky1_rz": 0.36,
+    "r_pinky2_rz": 0.432,
+    "r_pinky3_rz": 0.216,
+    "r_thumb2_rz": 0.15,
+    "r_thumb3_rz": 0.15,
+    "r_ring1_ry": 0.1,
+    "r_pinky1_ry": 0.1,
+    "r_thumb0_ry": -0.35
+   }
+  }
+ }
+}

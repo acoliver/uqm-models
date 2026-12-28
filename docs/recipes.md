@@ -36,7 +36,7 @@ Observed in the source workspace at migration time:
 
 These are observed versions, not a lockfile. The environment is machine-specific and no package installation is performed by this repository. Obtain dependencies separately in an isolated environment, then record the actual resolved wheel versions and platform. The Hunyuan source has `requirements.txt` with unpinned names and is not bundled here. Upstream repository URL: `git@github.com:Tencent-Hunyuan/Hunyuan3D-2.git`. Checkout the recorded commit rather than the moving default branch. The exact model repository ID is case-sensitive: `tencent/Hunyuan3D-2mini` (lowercase `tencent`, uppercase `H` and `D`). In this checkout, model files are expected beneath the external model root `tencent/Hunyuan3D-2mini` when using the upstream default cache layout, or at the directory named by `UQM_HY3D_MODEL_DIR`. Set up the Hunyuan source externally at its pinned commit, then expose its `hy3d/` directory to the same Python interpreter used by the recipe, for example with `PYTHONPATH=/path/to/Hunyuan3D-2/hy3d:${PYTHONPATH:-}`. Verify `python -c 'import hy3dgen'` with that interpreter before invoking generation. Do not copy upstream implementation into M.
 
-Other external imports vary by entry point: PyTorch, Hunyuan3D `hy3dgen`, PIL, NumPy, trimesh, SciPy, xatlas, PyYAML, safetensors, OpenCV, Blender's Python modules, and Blender's `aud` module. The source environment also has `BLENDER_USER_RESOURCES` set to the existing Blender user directory for add-ons. Confirm imports for the actual entrypoint before running it. Do not install anything as part of this recipe migration.
+Other external imports vary by entry point: PyTorch, Hunyuan3D `hy3dgen`, PIL, NumPy, trimesh, SciPy, ipctk (observed 1.6.2; the crease contact in `tools/humanoid/contact.py`), xatlas, PyYAML, safetensors, OpenCV, Blender's Python modules, and Blender's `aud` module. The source environment also has `BLENDER_USER_RESOURCES` set to the existing Blender user directory for add-ons. Confirm imports for the actual entrypoint before running it. Do not install anything as part of this recipe migration.
 
 ### Pinned model files and fetch
 
@@ -117,6 +117,49 @@ export UQM_3D_ROOT="$R/tmp/3d"
   --out "$M/tools/.wrap_body_test"
 ```
 Remove `.wrap_body_test` after the run. The migrated test honors `UQM_3D_ROOT`; it never writes to the original human blend.
+
+### Humanoid character specs
+
+`recipes/people/*-humanoid.json` files with schema `humanoid-spec.v1` describe one character for `tools/humanoid/`. `tools/humanoid/spec.py` validates them. Each measurement is in centimetres and has `value`, `low`, `high` and a `source` of `observed`, `inferred` or `prior`. Record a target read from a painting as `inferred`, with a range that covers the reading error.
+
+| Section | What it sets |
+|---|---|
+| `segments_cm` | Bone lengths and joint positions. `shoulder_spacing` is the distance between the shoulder joint centres; `shoulder_breadth` is the distance between the acromia. |
+| `girths_cm` | Tape girths, measured on the finished skin with its muscles. `bust` and `underbust` are level cuts of the torso at 0.72 and 0.60 of the height from hip to shoulder joints. Give both together in place of `chest`, with `bust` the larger. |
+| `breadths_cm` | Optional silhouette widths and depths that size muscles no tape girth measures: `back_width`, `chest_depth`, `deltoid_reach`. `back_width` is the width of the trunk without the arms at 0.65 of the height from hip to shoulder joints. |
+| `trunk_front_cm` | Optional side-view profile: how far the front of the trunk lies ahead of its front at hip height. `lower_belly`, `belly`, `waist`, `ribs` and `chest` sit at 0.15, 0.30, 0.40, 0.55 and 0.80 of the height from hip to shoulder joints. Negative values lie behind the hip line. The body shape fits this and the two rows below on the rest pose, before muscles are added. Girths alone leave the belly free to move forward. |
+| `trunk_width_cm` | Optional front-view widths of the trunk without the arms. `lower_belly`, `belly`, `waist` and `ribs` sit at the same heights as in `trunk_front_cm`. Girths alone let the trunk trade width for depth. |
+| `trunk_depth_cm` | Optional side-view depths near the midline, from front to back: `waist` at 0.40 and `chest` at 0.80 of the height from hip to shoulder joints. A painted side view shows the silhouette, which muscles beside the midline make deeper, so subtract that difference. With a waist girth and width but no depth, the fit may meet the width and fall short of the girth. |
+| `muscle_sizes_cm` | Optional explicit sizes for `rectus_abdominis`, `external_oblique` and `erector_spinae`, which no target measures. Without them the fit takes these sizes from how muscular the limbs and neck are. |
+| `head_shapes` | Optional face: `values` holds 20 head shape weights of the body model, each within 3 of zero, and `source` says where they came from. Slimming the neck changes these shapes as little as it can. |
+
+`tools/humanoid/fit.py` shapes the body and sizes its muscles in one solve, so a ribcage cannot use up a chest girth before the muscles are sized. Each target counts by its own range. Two priors in `tools/humanoid/priors.py` settle what the targets leave open: the size of a lightly muscled ribcage for that stature and sex, from ANSUR II, and trunk muscles that match the limbs and neck. A fitted `Character` lists targets outside their range in `conflicts`, sizes at a limit in `on_bounds`, and the body's overall muscle level in `muscularity`.
+
+`recipes/people/muscles-humanoid.json` holds the shared muscle table. Neck muscles and the brachialis in `muscles` are paths between attachments. Trunk, hip and the other limb muscles in `outline_muscles` are outlines drawn on the skin; `tools/humanoid/muscle.py` describes their coordinates. A limb outline is drawn round one bone: degrees (0 front, 90 outer side, 180 back, 270 or -90 inner side), then the fraction along the bone. Fractions below 0 or above 1 run past a joint. The outlines were placed by eye from anatomy. A limb muscle also keeps an attachment path, which only gives its length: the muscle thickens as the path shortens, so a bent elbow raises the biceps. Each muscle's size is its peak thickness in centimetres. `size_bounds_cm` only limits the search. `reference_size_cm` is the size at muscularity 1, the top of a scale that no real body reaches. For trunk muscles that no target measures it is judgement, because no published thickness was found that matches this definition. For limb muscles it was worked out on MHR's default body. Work the limb values out again after a change to a limb outline. Where muscles overlap, the thickest one shows.
+
+Body fat softens muscle relief. The fit estimates the percentage from the fitted skin with the US Navy girth formulas, turns it into a fat thickness for the trunk and each limb, and spreads the muscles' growth over that distance. A body with fat is then fitted a second time, so its girths still hold. No spec field sets this. `tools/humanoid/priors.py` gives the sources and says which parts are judgement. Pose reports list `body_fat_percent` and `fat_cover_cm`.
+
+`groove_depth_cm` limits how far the skin may sit below the rims of a narrow valley between outlined muscles. The rims are searched along straight lines `groove_line_cm` wide that reach `groove_reach_cm` to each side of a point. Very sharp edges (`border_cm`, `round_cm`) make the two mesh levels differ: the girth fit uses LOD 1 and renders use LOD 0, and the muscle tests limit that difference.
+
+`recipes/people/poses/*.json` files with schema `humanoid-pose.v1` each describe one pose as a list of free joint parameters and a list of terms to meet. `tools/humanoid/pose.py` documents the format.
+
+`Character.solve(goal, contact=True)` in `tools/humanoid/character.py` solves a pose, separates skin that presses together in creases, and returns a report. The report's `accepted` is true when all of these hold:
+
+- The pose reached its goal terms.
+- No skin crosses other skin, apart from crossings the body already has at rest without muscles.
+- The contact solve settled, and it left no folded faces (`folded_faces`) and turned no faces over (`solver_fault_faces`).
+
+`skinned_turned_faces_left` counts faces that were already turned over before contact. They do not reject a pose, so check them in a render. With `contact=False` the third condition is not checked.
+
+### Humanoid clip export
+
+`python -m tools.humanoid.clip SPEC POSE_GOAL OUTPUT.glb KEYS` solves a pose goal and writes the movement from rest to that pose as a skinned GLB. It needs `MHR_REPO` and `MHR_ASSETS`. The joints carry the movement. Up to four morph shapes per clip carry what joints alone lose: pose corrections, muscles and contact.
+
+`KEYS` is the number of evenly spaced keys to start from. The exporter compares the file with the solver on every key and halfway between keys, and adds keys where the skin is off by more than `--tolerance-mm` (2 by default). It refuses a clip with an unreached goal, unsettled contact, crossings or folded faces. The report gives the largest and 95th percentile errors in metres.
+
+One muscle limit holds for the whole clip, because a limit worked out for each pose switches on and off and makes the skin jump. Still poses keep the limit for their own pose.
+
+The game engine cannot load these files yet. Its glTF reader refuses skins and morph targets.
 
 ### Selected Commander human-rig recipes
 

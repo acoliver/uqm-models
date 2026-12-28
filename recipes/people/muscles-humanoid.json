@@ -1,0 +1,1025 @@
+{
+  "schema": "humanoid-muscles.v2",
+  "reference_stature_m": 1.78,
+  "side_generation": "mirror_x",
+  "groove_depth_cm": 0.8,
+  "groove_reach_cm": 4.0,
+  "groove_line_cm": 1.2,
+  "share_smoothing_cm": 1.5,
+  "normal_smoothing_cm": 1.5,
+  "thickness_smoothing_cm": 0.45,
+  "muscles": [
+    {
+      "name": "brachialis",
+      "side": "bilateral",
+      "region": "upper_arm",
+      "origin": {
+        "kind": "limb",
+        "bone": ["shoulder", "elbow"],
+        "fraction": 0.52,
+        "angle_degrees": 0,
+        "depth": 0.55,
+        "skin_region": "upper_arm"
+      },
+      "insertion": {
+        "kind": "limb",
+        "bone": ["elbow", "wrist"],
+        "fraction": 0.16,
+        "angle_degrees": 0,
+        "depth": 0.55,
+        "skin_region": "forearm"
+      },
+      "belly": {
+        "position": 0.55,
+        "extent": 0.33
+      },
+      "sector": {
+        "center_degrees": 0,
+        "width_degrees": 100
+      },
+      "rest_radius": 0.012,
+      "radius_scale": [0.65, 1.8],
+      "size_bounds_cm": [0, 6],
+      "stations": ["upper_arm"]
+    },
+    {
+      "side": "bilateral",
+      "region": "neck",
+      "sector": {
+        "center_degrees": 0,
+        "width_degrees": 180
+      },
+      "rest_radius": 0.012,
+      "radius_scale": [0.65, 1.8],
+      "size_bounds_cm": [0, 8],
+      "stations": ["neck"],
+      "name": "sternocleidomastoid",
+      "origin": {
+        "kind": "landmark",
+        "landmark": "head",
+        "offset_reference_m": [0.025, -0.025, -0.045]
+      },
+      "insertion": {
+        "kind": "torso",
+        "landmark": "clavicle",
+        "direction": [0.35, 0.0, 0.94],
+        "depth": 0.55
+      },
+      "height_profile": {
+        "rise": [-0.3, 0.8],
+        "fall": [0.8, 1.4]
+      }
+    },
+    {
+      "side": "bilateral",
+      "region": "neck",
+      "sector": {
+        "center_degrees": 0,
+        "width_degrees": 180
+      },
+      "rest_radius": 0.012,
+      "radius_scale": [0.65, 1.8],
+      "size_bounds_cm": [0, 8],
+      "stations": ["neck"],
+      "name": "splenius_capitis",
+      "origin": {
+        "kind": "landmark",
+        "landmark": "head",
+        "offset_reference_m": [0.02, -0.015, -0.05]
+      },
+      "insertion": {
+        "kind": "torso",
+        "landmark": "thorax",
+        "direction": [0.2, 0.0, -0.98],
+        "depth": 0.55
+      },
+      "height_profile": {
+        "rise": [-0.3, 0.8],
+        "fall": [0.8, 1.4]
+      }
+    }
+  ],
+  "outline_muscles": [
+    {
+      "name": "deltoid_anterior",
+      "side": "bilateral",
+      "region": "upper_arm",
+      "chart": "upper_arm",
+      "regions": ["upper_arm", "torso"],
+      "stations": ["deltoid_reach"],
+      "size_bounds_cm": [0, 6],
+      "border_cm": 1.1,
+      "soft_border_cm": 2.8,
+      "crown": 0.6,
+      "round_cm": 2.0,
+      "outlines": [
+        [
+          [-34, -0.04, "soft"],
+          [0, -0.2, "soft"],
+          [48, -0.2],
+          [56, 0.14],
+          [90, 0.55],
+          [52, 0.45],
+          [20, 0.29],
+          [-24, 0.12]
+        ]
+      ]
+    },
+    {
+      "name": "deltoid_lateral",
+      "side": "bilateral",
+      "region": "upper_arm",
+      "chart": "upper_arm",
+      "regions": ["upper_arm", "torso"],
+      "stations": ["deltoid_reach"],
+      "size_bounds_cm": [0, 6],
+      "border_cm": 1.1,
+      "soft_border_cm": 2.8,
+      "crown": 0.6,
+      "round_cm": 2.0,
+      "outlines": [
+        [
+          [48, -0.2, "soft"],
+          [88, -0.2, "soft"],
+          [128, -0.2],
+          [120, 0.16],
+          [90, 0.55],
+          [56, 0.14]
+        ]
+      ]
+    },
+    {
+      "name": "deltoid_posterior",
+      "side": "bilateral",
+      "region": "upper_arm",
+      "chart": "upper_arm",
+      "regions": ["upper_arm", "torso"],
+      "stations": ["deltoid_reach"],
+      "size_bounds_cm": [0, 6],
+      "border_cm": 1.1,
+      "soft_border_cm": 2.8,
+      "crown": 0.6,
+      "round_cm": 2.0,
+      "outlines": [
+        [
+          [128, -0.2, "soft"],
+          [162, -0.2, "soft"],
+          [190, -0.04],
+          [200, 0.08],
+          [172, 0.22],
+          [90, 0.55],
+          [120, 0.16]
+        ]
+      ]
+    },
+    {
+      "name": "pectoralis_major",
+      "side": "bilateral",
+      "region": "torso",
+      "chart": "trunk",
+      "regions": ["torso", "neck"],
+      "stations": ["chest"],
+      "size_bounds_cm": [0, 5],
+      "border_cm": 2.4,
+      "lower_border_cm": 2.6,
+      "medial_border_cm": 1.9,
+      "soft_border_cm": 6.0,
+      "crown": 0.12,
+      "yields_to": ["deltoid_anterior"],
+      "thickness_by_height": [
+        [0.74, 0.65],
+        [0.8, 0.92],
+        [0.84, 1.0],
+        [0.9, 0.8],
+        [0.97, 0.6],
+        [1.04, 0.39],
+        [1.1, 0.2]
+      ],
+      "round_cm": 1.8,
+      "outline_scales": [0.25, 0.6, 1.0],
+      "outlines": [
+        [
+          [0.012, 1.03, "soft"],
+          [0.12, 1.075, "soft"],
+          [0.25, 1.09, "soft"],
+          [0.38, 1.08, "soft"],
+          [0.45, 1.03, "soft"],
+          [0.44, 0.96],
+          [0.42, 0.875, "soft"],
+          [0.385, 0.815, "soft"],
+          [0.32, 0.765, "soft"],
+          [0.245, 0.738, "soft"],
+          [0.165, 0.737, "soft"],
+          [0.095, 0.755, "soft"],
+          [0.042, 0.79],
+          [0.012, 0.85, "medial"]
+        ],
+        [
+          [0.14, 0.9, "soft"],
+          [0.3, 0.97, "soft"],
+          [0.45, 0.96, "soft"],
+          [0.42, 0.875, "soft"],
+          [0.385, 0.815, "soft"],
+          [0.32, 0.765, "soft"],
+          [0.245, 0.738, "soft"],
+          [0.135, 0.742, "soft"]
+        ],
+        [
+          [0.23, 0.9, "soft"],
+          [0.3, 0.97, "soft"],
+          [0.45, 0.96, "soft"],
+          [0.42, 0.875, "soft"],
+          [0.385, 0.815, "soft"],
+          [0.32, 0.765, "soft"],
+          [0.245, 0.738, "soft"],
+          [0.225, 0.742, "soft"]
+        ]
+      ]
+    },
+    {
+      "name": "rectus_abdominis",
+      "side": "bilateral",
+      "region": "torso",
+      "chart": "trunk",
+      "regions": ["torso", "neck"],
+      "stations": [],
+      "size_bounds_cm": [0, 4],
+      "border_cm": 1.3,
+      "soft_border_cm": 2.5,
+      "crown": 0.3,
+      "round_cm": 0.55,
+      "outlines": [
+        [
+          [0.035, 0.728],
+          [0.12, 0.738],
+          [0.225, 0.722],
+          [0.24, 0.69],
+          [0.228, 0.662],
+          [0.035, 0.66]
+        ],
+        [
+          [0.025, 0.632],
+          [0.14, 0.64],
+          [0.255, 0.632],
+          [0.275, 0.585],
+          [0.26, 0.536],
+          [0.14, 0.528],
+          [0.025, 0.53]
+        ],
+        [
+          [0.025, 0.502],
+          [0.14, 0.51],
+          [0.25, 0.502],
+          [0.262, 0.455],
+          [0.245, 0.402],
+          [0.13, 0.392],
+          [0.025, 0.398]
+        ],
+        [
+          [0.025, 0.362],
+          [0.13, 0.372],
+          [0.235, 0.36],
+          [0.23, 0.27],
+          [0.175, 0.185],
+          [0.09, 0.14],
+          [0.025, 0.13]
+        ]
+      ],
+      "reference_size_cm": 1.6
+    },
+    {
+      "name": "external_oblique",
+      "side": "bilateral",
+      "region": "torso",
+      "chart": "trunk",
+      "regions": ["torso", "neck"],
+      "stations": [],
+      "size_bounds_cm": [0, 4],
+      "border_cm": 1.3,
+      "soft_border_cm": 3.0,
+      "crown": 0.25,
+      "outline_scales": [1.0, 0.9, 0.9, 0.9],
+      "yields_to": ["pectoralis_major"],
+      "round_cm": 0.7,
+      "outlines": [
+        [
+          [0.31, 0.56],
+          [0.4, 0.65, "soft"],
+          [0.54, 0.63, "soft"],
+          [0.58, 0.44, "soft"],
+          [0.54, 0.28, "soft"],
+          [0.42, 0.19, "soft"],
+          [0.27, 0.13],
+          [0.305, 0.3],
+          [0.31, 0.45]
+        ],
+        [
+          [0.295, 0.675],
+          [0.34, 0.735],
+          [0.43, 0.775],
+          [0.47, 0.735, "soft"],
+          [0.39, 0.685],
+          [0.32, 0.645]
+        ],
+        [
+          [0.31, 0.59],
+          [0.38, 0.65],
+          [0.49, 0.69],
+          [0.525, 0.645, "soft"],
+          [0.41, 0.585],
+          [0.33, 0.55]
+        ],
+        [
+          [0.31, 0.505],
+          [0.39, 0.56],
+          [0.49, 0.6],
+          [0.515, 0.555, "soft"],
+          [0.42, 0.515],
+          [0.33, 0.475]
+        ]
+      ],
+      "reference_size_cm": 1.2
+    },
+    {
+      "name": "trapezius",
+      "side": "bilateral",
+      "region": "torso",
+      "chart": "trunk",
+      "regions": ["torso", "neck"],
+      "stations": ["upper_back"],
+      "size_bounds_cm": [0, 6],
+      "border_cm": 1.3,
+      "soft_border_cm": 4.0,
+      "medial_border_cm": 3.5,
+      "crown": 0.25,
+      "yields_to": ["deltoid_lateral", "deltoid_posterior"],
+      "thickness_by_height": [
+        [0.55, 0.7],
+        [0.75, 1.0],
+        [0.95, 1.0],
+        [1.08, 0.4],
+        [1.3, 0.25]
+      ],
+      "follows": {
+        "muscle": "pectoralis_major",
+        "ratio": 0.65
+      },
+      "round_cm": 1.5,
+      "outlines": [
+        [
+          [1.01, 1.38, "soft"],
+          [0.8, 1.38, "soft"],
+          [0.56, 1.32, "soft"],
+          [0.43, 1.2, "soft"],
+          [0.4, 1.09, "soft"],
+          [0.5, 1.05, "soft"],
+          [0.69, 1.05, "soft"],
+          [0.765, 0.995, "soft"],
+          [0.805, 0.9, "soft"],
+          [0.855, 0.8, "soft"],
+          [0.915, 0.71, "soft"],
+          [0.975, 0.6, "soft"],
+          [1.01, 0.57, "medial"]
+        ]
+      ]
+    },
+    {
+      "name": "scapular",
+      "side": "bilateral",
+      "region": "torso",
+      "chart": "trunk",
+      "regions": ["torso", "neck"],
+      "stations": [],
+      "size_bounds_cm": [0, 4],
+      "border_cm": 2.0,
+      "crown": 0.55,
+      "yields_to": ["deltoid_posterior"],
+      "follows": {
+        "muscle": "pectoralis_major",
+        "ratio": 0.65
+      },
+      "round_cm": 1.5,
+      "outlines": [
+        [
+          [0.655, 0.99, "soft"],
+          [0.69, 1.035, "soft"],
+          [0.755, 1.04, "soft"],
+          [0.795, 0.99, "soft"],
+          [0.805, 0.86, "soft"],
+          [0.8, 0.77, "soft"],
+          [0.74, 0.7, "soft"],
+          [0.65, 0.7, "soft"],
+          [0.6, 0.76, "soft"],
+          [0.61, 0.855, "soft"]
+        ]
+      ],
+      "soft_border_cm": 4.5
+    },
+    {
+      "name": "latissimus_dorsi",
+      "side": "bilateral",
+      "region": "torso",
+      "chart": "trunk",
+      "regions": ["torso", "neck"],
+      "stations": ["back_width"],
+      "size_bounds_cm": [0, 3.5],
+      "border_cm": 1.6,
+      "soft_border_cm": 9.0,
+      "crown": 0.3,
+      "thickness_by_height": [
+        [0.25, 0.0],
+        [0.4, 0.2],
+        [0.5, 0.5],
+        [0.6, 0.85],
+        [0.65, 0.9],
+        [0.7, 0.76],
+        [0.76, 0.65],
+        [0.84, 0.55],
+        [0.92, 0.42],
+        [1.0, 0.3]
+      ],
+      "yields_to": ["trapezius", "deltoid_posterior"],
+      "round_cm": 1.5,
+      "outlines": [
+        [
+          [0.4, 0.92],
+          [0.52, 0.965, "soft"],
+          [0.66, 0.97, "soft"],
+          [0.78, 0.9, "soft"],
+          [0.87, 0.76],
+          [0.93, 0.66],
+          [0.93, 0.66, "soft"],
+          [0.86, 0.56, "soft"],
+          [0.74, 0.46, "soft"],
+          [0.66, 0.34, "soft"],
+          [0.56, 0.29, "soft"],
+          [0.45, 0.34, "soft"],
+          [0.4, 0.5, "soft"],
+          [0.39, 0.64, "soft"],
+          [0.4, 0.78]
+        ]
+      ]
+    },
+    {
+      "name": "erector_spinae",
+      "side": "bilateral",
+      "region": "torso",
+      "chart": "trunk",
+      "regions": ["torso", "neck"],
+      "stations": [],
+      "size_bounds_cm": [0, 4],
+      "border_cm": 2.0,
+      "medial_border_cm": 2.5,
+      "soft_border_cm": 3.0,
+      "crown": 0.3,
+      "yields_to": ["trapezius"],
+      "round_cm": 1.5,
+      "outlines": [
+        [
+          [0.958, 0.7],
+          [0.84, 0.64],
+          [0.78, 0.5],
+          [0.765, 0.32],
+          [0.79, 0.16, "soft"],
+          [0.9, 0.07, "soft"],
+          [0.958, 0.07, "medial"]
+        ]
+      ],
+      "reference_size_cm": 1.6
+    },
+    {
+      "name": "biceps",
+      "side": "bilateral",
+      "region": "upper_arm",
+      "origin": {
+        "kind": "limb",
+        "bone": ["shoulder", "elbow"],
+        "fraction": 0.08,
+        "angle_degrees": 0,
+        "depth": 0.55,
+        "skin_region": "upper_arm"
+      },
+      "via": [
+        {
+          "kind": "limb",
+          "bone": ["shoulder", "elbow"],
+          "fraction": 0.78,
+          "angle_degrees": 0,
+          "depth": 0.55,
+          "skin_region": "upper_arm"
+        }
+      ],
+      "insertion": {
+        "kind": "limb",
+        "bone": ["elbow", "wrist"],
+        "fraction": 0.22,
+        "angle_degrees": -90.0,
+        "depth": 0.55,
+        "skin_region": "forearm"
+      },
+      "stations": ["biceps"],
+      "size_bounds_cm": [0, 8],
+      "chart": "upper_arm",
+      "regions": ["upper_arm", "forearm"],
+      "border_cm": 2.2,
+      "soft_border_cm": 5.0,
+      "crown": 0.45,
+      "round_cm": 1.3,
+      "outlines": [
+        [
+          [-18, 0.06, "soft"],
+          [24, 0.06, "soft"],
+          [46, 0.34],
+          [52, 0.6],
+          [42, 0.82],
+          [18, 1.0, "soft"],
+          [-18, 1.0, "soft"],
+          [-50, 0.84],
+          [-62, 0.6],
+          [-48, 0.34]
+        ]
+      ],
+      "radius_scale": [0.65, 1.8],
+      "reference_size_cm": 11.5
+    },
+    {
+      "name": "triceps",
+      "side": "bilateral",
+      "region": "upper_arm",
+      "origin": {
+        "kind": "limb",
+        "bone": ["shoulder", "elbow"],
+        "fraction": 0.08,
+        "angle_degrees": 180,
+        "depth": 0.55,
+        "skin_region": "upper_arm"
+      },
+      "via": [
+        {
+          "kind": "limb",
+          "bone": ["shoulder", "elbow"],
+          "fraction": 0.82,
+          "angle_degrees": 180,
+          "depth": 0.55,
+          "skin_region": "upper_arm"
+        }
+      ],
+      "insertion": {
+        "kind": "limb",
+        "bone": ["elbow", "wrist"],
+        "fraction": 0.0,
+        "angle_degrees": 180,
+        "depth": 0.55,
+        "skin_region": "forearm"
+      },
+      "stations": ["biceps"],
+      "size_bounds_cm": [0, 8],
+      "chart": "upper_arm",
+      "regions": ["upper_arm"],
+      "border_cm": 2.2,
+      "soft_border_cm": 5.0,
+      "crown": 0.45,
+      "round_cm": 1.3,
+      "outlines": [
+        [
+          [118, 0.12, "soft"],
+          [180, 0.08, "soft"],
+          [240, 0.12, "soft"],
+          [254, 0.42],
+          [250, 0.7, "soft"],
+          [216, 0.92, "soft"],
+          [150, 0.86, "soft"],
+          [108, 0.66, "soft"],
+          [98, 0.42]
+        ],
+        [
+          [122, 0.14, "soft"],
+          [158, 0.1, "soft"],
+          [173, 0.4],
+          [167, 0.7, "soft"],
+          [142, 0.76, "soft"],
+          [112, 0.64],
+          [100, 0.42]
+        ],
+        [
+          [188, 0.1, "soft"],
+          [224, 0.1, "soft"],
+          [250, 0.42],
+          [246, 0.7, "soft"],
+          [218, 0.92, "soft"],
+          [190, 0.76, "soft"],
+          [181, 0.44]
+        ]
+      ],
+      "radius_scale": [0.65, 1.8],
+      "outline_scales": [0.75, 1.0, 1.0],
+      "reference_size_cm": 11.5
+    },
+    {
+      "name": "brachioradialis",
+      "side": "bilateral",
+      "region": "forearm",
+      "origin": {
+        "kind": "limb",
+        "bone": ["shoulder", "elbow"],
+        "fraction": 0.62,
+        "angle_degrees": 90,
+        "depth": 0.55,
+        "skin_region": "upper_arm"
+      },
+      "insertion": {
+        "kind": "limb",
+        "bone": ["elbow", "wrist"],
+        "fraction": 1,
+        "angle_degrees": 90,
+        "depth": 0.55,
+        "skin_region": "forearm"
+      },
+      "stations": ["forearm"],
+      "size_bounds_cm": [0, 5],
+      "chart": "forearm",
+      "regions": ["upper_arm", "forearm"],
+      "border_cm": 2.0,
+      "soft_border_cm": 4.5,
+      "crown": 0.45,
+      "round_cm": 1.3,
+      "outlines": [
+        [
+          [58, -0.14, "soft"],
+          [84, -0.16, "soft"],
+          [108, 0.0],
+          [108, 0.22],
+          [86, 0.5, "soft"],
+          [58, 0.66, "soft"],
+          [36, 0.46],
+          [32, 0.14]
+        ]
+      ],
+      "radius_scale": [0.7, 1.7],
+      "reference_size_cm": 6.5
+    },
+    {
+      "name": "forearm_flexors",
+      "side": "bilateral",
+      "region": "forearm",
+      "origin": {
+        "kind": "limb",
+        "bone": ["elbow", "wrist"],
+        "fraction": 0.08,
+        "angle_degrees": 0.0,
+        "depth": 0.55
+      },
+      "insertion": {
+        "kind": "limb",
+        "bone": ["elbow", "wrist"],
+        "fraction": 1.0,
+        "angle_degrees": 0,
+        "depth": 0.55
+      },
+      "stations": ["forearm"],
+      "size_bounds_cm": [0, 7],
+      "chart": "forearm",
+      "regions": ["forearm"],
+      "border_cm": 2.0,
+      "soft_border_cm": 4.5,
+      "crown": 0.45,
+      "round_cm": 1.3,
+      "outlines": [
+        [
+          [-52, 0.0, "soft"],
+          [-12, 0.02, "soft"],
+          [24, 0.12],
+          [28, 0.36],
+          [14, 0.62, "soft"],
+          [-16, 0.76, "soft"],
+          [-58, 0.7, "soft"],
+          [-84, 0.42],
+          [-84, 0.12]
+        ]
+      ],
+      "radius_scale": [0.7, 1.7],
+      "reference_size_cm": 9.0
+    },
+    {
+      "name": "forearm_extensors",
+      "side": "bilateral",
+      "region": "forearm",
+      "origin": {
+        "kind": "limb",
+        "bone": ["elbow", "wrist"],
+        "fraction": 0.08,
+        "angle_degrees": 180.0,
+        "depth": 0.55
+      },
+      "insertion": {
+        "kind": "limb",
+        "bone": ["elbow", "wrist"],
+        "fraction": 1.0,
+        "angle_degrees": 180,
+        "depth": 0.55
+      },
+      "stations": ["forearm"],
+      "size_bounds_cm": [0, 7],
+      "chart": "forearm",
+      "regions": ["forearm"],
+      "border_cm": 2.0,
+      "soft_border_cm": 4.5,
+      "crown": 0.45,
+      "round_cm": 1.3,
+      "outlines": [
+        [
+          [118, 0.0, "soft"],
+          [160, 0.0, "soft"],
+          [200, 0.06],
+          [216, 0.26],
+          [206, 0.5],
+          [176, 0.7, "soft"],
+          [136, 0.68, "soft"],
+          [114, 0.42],
+          [112, 0.16]
+        ]
+      ],
+      "radius_scale": [0.7, 1.7],
+      "reference_size_cm": 9.0
+    },
+    {
+      "name": "gluteus_maximus",
+      "side": "bilateral",
+      "region": "torso",
+      "origin": {
+        "kind": "torso",
+        "landmark": "pelvis",
+        "direction": [0, 0, -1],
+        "depth": 0.55
+      },
+      "insertion": {
+        "kind": "limb",
+        "bone": ["hip", "knee"],
+        "fraction": 0.2,
+        "angle_degrees": 180,
+        "depth": 0.55,
+        "skin_region": "thigh"
+      },
+      "stations": ["hip"],
+      "size_bounds_cm": [0, 10],
+      "chart": "trunk",
+      "regions": ["torso", "thigh"],
+      "border_cm": 4.5,
+      "soft_border_cm": 7.0,
+      "crown": 0.45,
+      "round_cm": 2.0,
+      "outlines": [
+        [
+          [0.965, 0.14, "soft"],
+          [0.86, 0.24, "soft"],
+          [0.7, 0.22, "soft"],
+          [0.6, 0.06, "soft"],
+          [0.61, -0.14, "soft"],
+          [0.74, -0.27, "soft"],
+          [0.91, -0.25, "soft"],
+          [0.972, -0.08]
+        ]
+      ],
+      "radius_scale": [0.7, 1.6]
+    },
+    {
+      "name": "quadriceps",
+      "side": "bilateral",
+      "region": "thigh",
+      "origin": {
+        "kind": "limb",
+        "bone": ["hip", "knee"],
+        "fraction": 0.08,
+        "angle_degrees": 0.0,
+        "depth": 0.55
+      },
+      "insertion": {
+        "kind": "limb",
+        "bone": ["hip", "knee"],
+        "fraction": 1.0,
+        "angle_degrees": 0.0,
+        "depth": 0.55
+      },
+      "stations": ["thigh"],
+      "size_bounds_cm": [0, 10],
+      "chart": "thigh",
+      "regions": ["thigh"],
+      "border_cm": 3.2,
+      "soft_border_cm": 7.0,
+      "crown": 0.45,
+      "round_cm": 1.8,
+      "outlines": [
+        [
+          [-44, 0.08, "soft"],
+          [70, 0.1, "soft"],
+          [112, 0.34],
+          [112, 0.62],
+          [76, 0.9, "soft"],
+          [-40, 0.96, "soft"],
+          [-78, 0.8, "soft"],
+          [-80, 0.5],
+          [-66, 0.28, "soft"]
+        ],
+        [
+          [-24, 0.1, "soft"],
+          [18, 0.1, "soft"],
+          [27, 0.35],
+          [24, 0.62],
+          [6, 0.84, "soft"],
+          [-14, 0.8, "soft"],
+          [-26, 0.55],
+          [-30, 0.3]
+        ],
+        [
+          [42, 0.14, "soft"],
+          [78, 0.16, "soft"],
+          [98, 0.38],
+          [92, 0.64],
+          [62, 0.86, "soft"],
+          [36, 0.84, "soft"],
+          [31, 0.55],
+          [33, 0.3]
+        ],
+        [
+          [-40, 0.5, "soft"],
+          [-24, 0.62],
+          [-20, 0.86],
+          [-34, 0.96, "soft"],
+          [-58, 0.92, "soft"],
+          [-74, 0.76],
+          [-64, 0.56, "soft"]
+        ]
+      ],
+      "radius_scale": [0.65, 1.8],
+      "outline_scales": [0.7, 1.0, 1.0, 1.0],
+      "reference_size_cm": 8.9
+    },
+    {
+      "name": "hamstrings",
+      "side": "bilateral",
+      "region": "thigh",
+      "origin": {
+        "kind": "limb",
+        "bone": ["hip", "knee"],
+        "fraction": 0.08,
+        "angle_degrees": 180.0,
+        "depth": 0.55
+      },
+      "insertion": {
+        "kind": "limb",
+        "bone": ["hip", "knee"],
+        "fraction": 1.0,
+        "angle_degrees": 180.0,
+        "depth": 0.55
+      },
+      "stations": ["thigh"],
+      "size_bounds_cm": [0, 9],
+      "chart": "thigh",
+      "regions": ["thigh"],
+      "border_cm": 3.2,
+      "soft_border_cm": 7.0,
+      "crown": 0.45,
+      "round_cm": 1.8,
+      "outlines": [
+        [
+          [110, 0.12, "soft"],
+          [240, 0.12, "soft"],
+          [266, 0.36],
+          [264, 0.66],
+          [244, 0.94, "soft"],
+          [126, 0.92, "soft"],
+          [98, 0.66],
+          [98, 0.36]
+        ],
+        [
+          [126, 0.14, "soft"],
+          [168, 0.14, "soft"],
+          [177, 0.4],
+          [170, 0.68],
+          [142, 0.92, "soft"],
+          [120, 0.88, "soft"],
+          [112, 0.6],
+          [112, 0.34]
+        ],
+        [
+          [190, 0.14, "soft"],
+          [232, 0.16, "soft"],
+          [250, 0.38],
+          [246, 0.66],
+          [234, 0.92, "soft"],
+          [208, 0.92, "soft"],
+          [188, 0.68],
+          [183, 0.4]
+        ]
+      ],
+      "radius_scale": [0.65, 1.8],
+      "outline_scales": [0.7, 1.0, 1.0],
+      "reference_size_cm": 8.0
+    },
+    {
+      "name": "gastrocnemius",
+      "side": "bilateral",
+      "region": "calf",
+      "origin": {
+        "kind": "limb",
+        "bone": ["knee", "ankle"],
+        "fraction": 0.02,
+        "angle_degrees": 180,
+        "depth": 0.55,
+        "skin_region": "calf"
+      },
+      "insertion": {
+        "kind": "limb",
+        "bone": ["knee", "ankle"],
+        "fraction": 0.98,
+        "angle_degrees": 180,
+        "depth": 0.55,
+        "skin_region": "calf"
+      },
+      "stations": ["calf"],
+      "size_bounds_cm": [0, 7],
+      "chart": "calf",
+      "regions": ["calf"],
+      "border_cm": 2.4,
+      "soft_border_cm": 6.0,
+      "crown": 0.45,
+      "round_cm": 1.3,
+      "outlines": [
+        [
+          [122, 0.02, "soft"],
+          [236, 0.02, "soft"],
+          [258, 0.2],
+          [252, 0.44, "soft"],
+          [224, 0.68, "soft"],
+          [156, 0.62, "soft"],
+          [118, 0.46, "soft"],
+          [106, 0.2]
+        ],
+        [
+          [126, 0.02, "soft"],
+          [164, 0.02, "soft"],
+          [176, 0.18],
+          [172, 0.38, "soft"],
+          [150, 0.6, "soft"],
+          [124, 0.46, "soft"],
+          [108, 0.2]
+        ],
+        [
+          [190, 0.02, "soft"],
+          [232, 0.02, "soft"],
+          [258, 0.18],
+          [254, 0.42, "soft"],
+          [226, 0.66, "soft"],
+          [192, 0.5, "soft"],
+          [184, 0.2]
+        ]
+      ],
+      "radius_scale": [0.65, 1.8],
+      "outline_scales": [0.75, 1.0, 1.0],
+      "reference_size_cm": 9.2
+    },
+    {
+      "name": "tibialis_anterior",
+      "side": "bilateral",
+      "region": "calf",
+      "origin": {
+        "kind": "limb",
+        "bone": ["knee", "ankle"],
+        "fraction": 0.04,
+        "angle_degrees": 0,
+        "depth": 0.55,
+        "skin_region": "calf"
+      },
+      "insertion": {
+        "kind": "limb",
+        "bone": ["knee", "ankle"],
+        "fraction": 0.94,
+        "angle_degrees": 0,
+        "depth": 0.55,
+        "skin_region": "calf"
+      },
+      "stations": ["calf"],
+      "size_bounds_cm": [0, 5],
+      "chart": "calf",
+      "regions": ["calf"],
+      "border_cm": 2.4,
+      "soft_border_cm": 6.0,
+      "crown": 0.45,
+      "round_cm": 1.3,
+      "outlines": [
+        [
+          [20, 0.06, "soft"],
+          [50, 0.05, "soft"],
+          [74, 0.18],
+          [72, 0.42],
+          [46, 0.72, "soft"],
+          [14, 0.84, "soft"],
+          [8, 0.5],
+          [10, 0.2]
+        ]
+      ],
+      "radius_scale": [0.7, 1.7],
+      "reference_size_cm": 6.5
+    }
+  ]
+}

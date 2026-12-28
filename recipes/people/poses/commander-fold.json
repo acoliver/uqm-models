@@ -1,0 +1,310 @@
+{
+ "schema": "humanoid-pose.v1",
+ "name": "commander-fold",
+ "camera": {
+  "focal_px": 2360.55,
+  "cx": 554.5,
+  "cy": 145.5,
+  "distance_cm": 240.0,
+  "height_cm": 162.532
+ },
+ "free": [
+  "r_clavicle_ry",
+  "r_clavicle_rz",
+  "r_uparm_twist",
+  "r_uparm_ry",
+  "r_uparm_rz",
+  "r_elbow_bend",
+  "r_lowarm_twist",
+  "r_wrist_ry",
+  "r_wrist_rz",
+  "l_clavicle_ry",
+  "l_clavicle_rz",
+  "l_uparm_twist",
+  "l_uparm_ry",
+  "l_uparm_rz",
+  "l_elbow_bend",
+  "l_lowarm_twist",
+  "l_wrist_ry",
+  "l_wrist_rz"
+ ],
+ "terms": [
+  {
+   "type": "image_point",
+   "joint": "r_lowarm",
+   "pixel": [
+    358,
+    576
+   ],
+   "sigma": 6.0,
+   "inferred": true
+  },
+  {
+   "type": "image_point",
+   "joint": "r_wrist",
+   "pixel": [
+    634,
+    536
+   ],
+   "sigma": 6.0,
+   "inferred": true,
+   "weight": 0.3
+  },
+  {
+   "type": "image_point",
+   "joint": "l_lowarm",
+   "pixel": [
+    754,
+    564
+   ],
+   "sigma": 6.0,
+   "inferred": true
+  },
+  {
+   "type": "image_point",
+   "joint": "l_wrist",
+   "pixel": [
+    495,
+    526
+   ],
+   "sigma": 6.0,
+   "inferred": true
+  },
+  {
+   "type": "separation",
+   "segment": [
+    "l_lowarm",
+    "l_wrist"
+   ],
+   "other": [
+    "r_lowarm",
+    "r_wrist"
+   ],
+   "min_cm": 8.5
+  },
+  {
+   "type": "separation",
+   "segment": [
+    "l_wrist",
+    "l_middle3"
+   ],
+   "other": [
+    "r_uparm",
+    "r_lowarm"
+   ],
+   "min_cm": 7.5
+  },
+  {
+   "type": "separation",
+   "segment": [
+    "r_wrist",
+    "r_middle3"
+   ],
+   "other": [
+    "l_uparm",
+    "l_lowarm"
+   ],
+   "min_cm": 7.5
+  },
+  {
+   "type": "separation",
+   "segment": [
+    "r_wrist",
+    "r_middle3"
+   ],
+   "other": [
+    "l_lowarm",
+    "l_wrist"
+   ],
+   "min_cm": 6.5
+  },
+  {
+   "type": "separation",
+   "segment": [
+    "l_wrist",
+    "l_middle3"
+   ],
+   "other": [
+    "r_lowarm",
+    "r_wrist"
+   ],
+   "min_cm": 6.0
+  },
+  {
+   "type": "separation",
+   "segment": [
+    "l_lowarm",
+    "l_wrist"
+   ],
+   "fixed": [
+    [
+     0.0,
+     108.0,
+     3.0
+    ],
+    [
+     0.0,
+     140.0,
+     3.0
+    ]
+   ],
+   "min_cm": 14.5
+  },
+  {
+   "type": "separation",
+   "segment": [
+    "r_lowarm",
+    "r_wrist"
+   ],
+   "fixed": [
+    [
+     0.0,
+     108.0,
+     3.0
+    ],
+    [
+     0.0,
+     140.0,
+     3.0
+    ]
+   ],
+   "min_cm": 14.5
+  },
+  {
+   "type": "separation",
+   "segment": [
+    "l_wrist",
+    "l_middle3"
+   ],
+   "fixed": [
+    [
+     0.0,
+     108.0,
+     3.0
+    ],
+    [
+     0.0,
+     140.0,
+     3.0
+    ]
+   ],
+   "min_cm": 14.5
+  },
+  {
+   "type": "separation",
+   "segment": [
+    "r_wrist",
+    "r_middle3"
+   ],
+   "fixed": [
+    [
+     0.0,
+     108.0,
+     3.0
+    ],
+    [
+     0.0,
+     140.0,
+     3.0
+    ]
+   ],
+   "min_cm": 14.5
+  },
+  {
+   "type": "in_front",
+   "nearer": "l_lowarm",
+   "farther": "r_wrist",
+   "margin_cm": 6.0
+  },
+  {
+   "type": "rest",
+   "parameter": "r_clavicle_ry",
+   "weight": 0.05
+  },
+  {
+   "type": "rest",
+   "parameter": "r_clavicle_rz",
+   "weight": 0.05
+  },
+  {
+   "type": "rest",
+   "parameter": "r_uparm_twist",
+   "weight": 0.05
+  },
+  {
+   "type": "rest",
+   "parameter": "r_uparm_ry",
+   "weight": 0.05
+  },
+  {
+   "type": "rest",
+   "parameter": "r_uparm_rz",
+   "weight": 0.05
+  },
+  {
+   "type": "rest",
+   "parameter": "r_elbow_bend",
+   "weight": 0.05
+  },
+  {
+   "type": "rest",
+   "parameter": "r_lowarm_twist",
+   "weight": 0.05
+  },
+  {
+   "type": "rest",
+   "parameter": "r_wrist_ry",
+   "weight": 0.05
+  },
+  {
+   "type": "rest",
+   "parameter": "r_wrist_rz",
+   "weight": 0.05
+  },
+  {
+   "type": "rest",
+   "parameter": "l_clavicle_ry",
+   "weight": 0.05
+  },
+  {
+   "type": "rest",
+   "parameter": "l_clavicle_rz",
+   "weight": 0.05
+  },
+  {
+   "type": "rest",
+   "parameter": "l_uparm_twist",
+   "weight": 0.05
+  },
+  {
+   "type": "rest",
+   "parameter": "l_uparm_ry",
+   "weight": 0.05
+  },
+  {
+   "type": "rest",
+   "parameter": "l_uparm_rz",
+   "weight": 0.05
+  },
+  {
+   "type": "rest",
+   "parameter": "l_elbow_bend",
+   "weight": 0.05
+  },
+  {
+   "type": "rest",
+   "parameter": "l_lowarm_twist",
+   "weight": 0.05
+  },
+  {
+   "type": "rest",
+   "parameter": "l_wrist_ry",
+   "weight": 0.05
+  },
+  {
+   "type": "rest",
+   "parameter": "l_wrist_rz",
+   "weight": 0.05
+  }
+ ]
+}

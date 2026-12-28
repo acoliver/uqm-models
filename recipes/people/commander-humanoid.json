@@ -1,0 +1,210 @@
+{
+  "schema": "humanoid-spec.v1",
+  "name": "commander",
+  "stature_cm": {
+    "value": 178,
+    "low": 174,
+    "high": 182,
+    "source": "prior"
+  },
+  "sex": "male",
+  "segments_cm": {
+    "upper_arm": {
+      "value": 28.8,
+      "low": 27.0,
+      "high": 30.6,
+      "source": "prior"
+    },
+    "forearm": {
+      "value": 29.1,
+      "low": 26.8,
+      "high": 31.4,
+      "source": "prior"
+    },
+    "shoulder_breadth": {
+      "value": 42,
+      "low": 39.3,
+      "high": 44.7,
+      "source": "prior"
+    },
+    "shoulder_height": {
+      "value": 143,
+      "low": 141,
+      "high": 145,
+      "source": "inferred"
+    },
+    "shoulder_spacing": {
+      "value": 38.7,
+      "low": 34.3,
+      "high": 43.1,
+      "source": "inferred"
+    }
+  },
+  "girths_cm": {
+    "waist": {
+      "value": 80,
+      "low": 76,
+      "high": 84,
+      "source": "inferred"
+    },
+    "neck": {
+      "value": 44,
+      "low": 41,
+      "high": 47,
+      "source": "inferred"
+    },
+    "biceps": {
+      "value": 41,
+      "low": 37.5,
+      "high": 45,
+      "source": "inferred"
+    },
+    "forearm": {
+      "value": 34,
+      "low": 30,
+      "high": 37.5,
+      "source": "inferred"
+    },
+    "wrist": {
+      "value": 17.3,
+      "low": 15.3,
+      "high": 19.4,
+      "source": "inferred"
+    },
+    "chest": {
+      "value": 110,
+      "low": 103,
+      "high": 118,
+      "source": "inferred"
+    },
+    "hips": {
+      "value": 102,
+      "low": 97,
+      "high": 107,
+      "source": "inferred"
+    },
+    "thigh": {
+      "value": 62,
+      "low": 57,
+      "high": 66,
+      "source": "inferred"
+    },
+    "calf": {
+      "value": 41,
+      "low": 37,
+      "high": 47,
+      "source": "inferred"
+    }
+  },
+  "breadths_cm": {
+    "back_width": {
+      "value": 39.6,
+      "low": 37.4,
+      "high": 41,
+      "source": "inferred"
+    },
+    "chest_depth": {
+      "value": 28,
+      "low": 25,
+      "high": 30.5,
+      "source": "inferred"
+    },
+    "deltoid_reach": {
+      "value": 8.2,
+      "low": 5.7,
+      "high": 10.6,
+      "source": "inferred"
+    }
+  },
+  "trunk_width_cm": {
+    "belly": {
+      "value": 29.1,
+      "low": 27.6,
+      "high": 30.6,
+      "source": "inferred"
+    },
+    "waist": {
+      "value": 29.5,
+      "low": 28.0,
+      "high": 31.0,
+      "source": "inferred"
+    },
+    "ribs": {
+      "value": 32.5,
+      "low": 31.0,
+      "high": 34.0,
+      "source": "inferred"
+    }
+  },
+  "trunk_depth_cm": {
+    "waist": {"value": 20.6, "low": 19.6, "high": 21.6, "source": "inferred"}, "chest": {
+      "value": 23.5,
+      "low": 22.5,
+      "high": 24.5,
+      "source": "inferred"
+    }
+  },
+  "trunk_front_cm": {
+    "belly": {
+      "value": 0.6,
+      "low": -0.4,
+      "high": 1.6,
+      "source": "inferred"
+    },
+    "waist": {
+      "value": 0.7,
+      "low": -0.3,
+      "high": 1.7,
+      "source": "inferred"
+    },
+    "ribs": {
+      "value": 1.4,
+      "low": 0.4,
+      "high": 2.4,
+      "source": "inferred"
+    },
+    "chest": {
+      "value": 2.8,
+      "low": 1.8,
+      "high": 3.8,
+      "source": "inferred"
+    }
+  },
+  "muscle_sizes_cm": {
+    "rectus_abdominis": {
+      "value": 0.8,
+      "low": 0.2,
+      "high": 1.2,
+      "source": "inferred"
+    },
+    "external_oblique": {
+      "value": 0.7,
+      "low": 0.2,
+      "high": 1.1,
+      "source": "inferred"
+    },
+    "erector_spinae": {
+      "value": 0.9,
+      "low": 0.2,
+      "high": 1.2,
+      "source": "inferred"
+    }
+  },
+  "references": [
+    {
+      "image": "characters/races/commander/hero_shirtless.png",
+      "view": "front",
+      "role": "posed"
+    },
+    {
+      "image": "characters/races/commander/hero.png",
+      "view": "front",
+      "role": "clothed"
+    },
+    {
+      "image": "characters/races/commander_body/turnaround.png",
+      "view": "front/side/back",
+      "role": "neutral"
+    }
+  ]
+}
