@@ -1,6 +1,6 @@
 # Commander review: can this fold open into speech?
 
-See the [static portrait checkpoint](portrait.md) for the later head, neck and hair work. The motion trials below use earlier geometry.
+The motion trials below use earlier geometry. For the later static portraits, see the [Carriage views](portrait.md) and the [fitting guide and blind comparisons through Cypress](fitting.md). Cypress remains a private checkpoint.
 
 <a name="mhr"></a>
 
