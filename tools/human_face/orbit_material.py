@@ -77,6 +77,7 @@ class Expression:
     inner_brow_lowering_mm: float = 0.0
     under_eye_fill: float = 0.0
     chin_moderation: float = 0.0
+    engagement: float = 0.
 
 
 NEUTRAL_EXPRESSION = Expression()
@@ -216,6 +217,16 @@ class Portrait:
             corner=smooth((a-10.)/5.)*smooth((31.-a)/7.)*g(y-1554.,7.)
             corner*=smooth((z-72.)/22.)*frontal*visible
             source-=np.clip(expression.mouth_corner_lift_mm,-3.,3.)*corner
+        engagement=np.clip(expression.engagement,0.,1.)
+        if engagement != 0.0:
+            mouth_outer=smooth((a-10.)/4.)*smooth((36.-a)/8.)*g(y-1554.,7.)
+            mouth_outer*=smooth((z-72.)/22.)*frontal*visible
+            right_side=smooth((x+2.)/4.)
+            mouth_lift=.55+right_side
+            source-=engagement*mouth_lift*mouth_outer
+            lower_outer=smooth((a-38.)/4.)*smooth((53.-a)/4.)*g(y-1611.,5.)
+            lower_outer*=smooth((z-75.)/18.)*eye_valid*smooth((1623.-y)/5.)
+            source-=engagement*(.25+.30*right_side)*lower_outer
         if not np.any(source):
             return uv
         displaced=p.copy()

@@ -6,12 +6,12 @@ from scipy.spatial import cKDTree
 # Each row is a cubic from its scalp station to the returned tip. Overlap the
 # descending locks, then turn the central roll back towards the part.
 COMMANDER = (
-    ((-42,1696,97), (-55,1730,123), (-63,1699,136), (-75,1707,122)),
-    ((-32,1705,99), (-34,1750,125), (-56,1696,142), (-74,1712,128)),
-    ((-23,1699,108), (-27,1746,146), (-44,1677,145), (-69,1694,133)),
-    ((-14,1706,107), (-26,1743,137), (-42,1711,141), (-53,1705,121)),
-    ((-5,1700,114), (-12,1733,148), (-32,1717,145), (-48,1704,124)),
-    ((5,1702,113), (-9,1726,140), (-24,1734,144), (-43,1719,118)),
+    ((-42,1696,97), (-49,1727,118), (-66,1683,127), (-70,1706,99)),
+    ((-32,1705,99), (-38,1746,121), (-59,1694,139), (-65,1696,107)),
+    ((-23,1699,108), (-26,1742,141), (-50,1666,143), (-63,1686,115)),
+    ((-14,1706,107), (-31,1749,129), (-41,1720,134), (-50,1691,110)),
+    ((-5,1700,114), (-11,1731,140), (-34,1723,140), (-41,1697,114)),
+    ((5,1702,113), (-4,1725,136), (-22,1738,141), (-39,1727,115)),
     ((13,1700,114), (18,1730,143), (-8,1746,137), (-27,1732,104)),
     ((22,1704,106), (31,1739,138), (3,1751,116), (-16,1739,90)),
     ((30,1702,103), (48,1732,127), (21,1757,100), (9,1738,77)),
@@ -43,7 +43,12 @@ def comb(points, guides):
     path = (basis @ curves)[i]
     delta = points[ids, 0] - curves[i, 0]
     path += delta[:, None, :]*(1.-.38*np.sin(t*np.pi))[None, :, None]
-    weight = strength[:, None]*_ramp(t/.36)*(.91-.19*t**4)
+    # Vary the roll within a family without disturbing the scalp or tip.
+    twist = np.sin(.8*delta[:, 0] + .45*delta[:, 2])[:, None]
+    arch = np.sin(t*np.pi)[None, :]
+    path[:, :, 1] += 2.8*twist*arch
+    path[:, :, 2] += 2.*twist*arch*np.cos(np.pi*t)
+    weight = strength[:, None]*_ramp(t/.36)*(.86-.22*t**4)
     # Let downward-growing fringe families keep their individual return.
     drop = points[ids, 0, 1]-points[ids, -1, 1]
     weight *= _ramp((8.-drop)/7.)[:, None]
@@ -72,6 +77,13 @@ def light(camera, model, rgb, guides):
     edge = _ramp((-camera[ids, :, 0]-26.)/34.)
     # Narrow subgroups break the single polished highlight per lock.
     sub = np.cos(2.4*phase[:, None] + .65*delta[:, 1:2] + .09*model[ids, :, 1])
-    glint *= (.87+.41*sub)*(1.+1.4*edge)
+    # Break the reflection along the arc. Keep the amber edge on the lit
+    # temple and let it recede as the forelock turns toward profile.
+    arc = np.linspace(0., 1., camera.shape[1])
+    breakup = np.cos(arc*(11.+3.*np.sin(i[:, None])) + phase[:, None])
+    lit = _ramp((-model[ids, :, 0]-17.)/27.)
+    glint *= (.78+.52*sub+.30*breakup)*(1.+2.2*edge*lit)
+    glint += 38.*lit*edge*band[:, None]*np.maximum(0., breakup)
+    weight *= .65+.35*_ramp((camera[ids, :, 2]-66.)/46.)
     out[ids] += weight[:, :, None]*(broad + glint[:, :, None]*[1., .61, .33]-rgb[ids])
     return out

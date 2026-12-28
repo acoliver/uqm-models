@@ -58,3 +58,22 @@ class LockFlow(unittest.TestCase):
         q[:, -3:, 1] = 1672.
         rgb = np.full_like(q, 25.)
         np.testing.assert_array_equal(lf.light(q,q,rgb,lf.COMMANDER)[:, -3:], rgb[:, -3:])
+
+    def test_return_has_clear_drop_and_tucks_in_at_the_temple(self):
+        from human_face import lock_flow as lf
+        # The ends should tuck back rather than run horizontally out of the brow.
+        p = np.asarray(lf.COMMANDER[:5])
+        self.assertGreater(p[2, 0, 1] - p[2, 3, 1], 10.)
+        self.assertTrue(np.all(p[:, 3, 2] < 117.))
+        self.assertLess(p[2, 2, 1], p[2, 3, 1] - 9.)
+
+    def test_cross_light_breaks_up_across_the_shaft(self):
+        from human_face import lock_flow as lf
+        # Even on a parallel bundle, adjacent subgroups should peak at
+        # different stations, without relying on arbitrary strand indices.
+        p = self.sample()[1:50]
+        p[:, :, 0] = p[:, :1, 0] - np.linspace(0., 25., 30)
+        c = np.full_like(p, 30.)
+        out = lf.light(p, p, c, lf.COMMANDER)
+        self.assertGreater(np.median(np.ptp(out[:, 11:, 0],axis=1)), 12.)
+        np.testing.assert_array_equal(lf.light(p[::-1], p[::-1], c, lf.COMMANDER)[::-1], out)
