@@ -12,7 +12,7 @@ main{width:min(1440px,100%);margin:auto;padding:clamp(16px,3vw,34px)}header{disp
 .faces{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.face-card{background:var(--panel);border:1px solid var(--line);border-radius:13px;overflow:hidden;min-width:0}.face-head{display:flex;align-items:center;justify-content:space-between;padding:12px 15px;border-bottom:1px solid #202d39}.face-name{font-weight:650}.key{display:flex;align-items:center;gap:7px;color:var(--muted);font-size:11px}.dot{width:8px;height:8px;border-radius:50%;background:var(--cyan)}.dot.orange{background:var(--orange)}.stage{position:relative;background-color:#0b1118;padding:10px}.stage canvas{display:block;width:100%;height:auto;aspect-ratio:263/305;touch-action:manipulation}.tooltip{position:absolute;z-index:2;pointer-events:none;display:none;min-width:130px;padding:8px 10px;background:#0b1219ed;border:1px solid #3b5363;border-radius:8px;box-shadow:0 5px 20px #0008;font-size:11px}.tooltip strong{display:block;font-size:12px;color:#fff}.tooltip span{color:#a9bbc7;font-variant-numeric:tabular-nums}.faces.overlay .face-card:nth-child(2){display:none}.faces.overlay .face-card:first-child{grid-column:1/-1}.faces.overlay .stage{max-width:720px;margin:auto;width:100%}
 .summary{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(280px,.8fr);gap:14px;margin-top:14px}.note,.metrics{border:1px solid var(--line);border-radius:12px;background:#101720;padding:14px 16px}.note h2,.metrics h2{font-size:13px;margin:0 0 8px;letter-spacing:.02em}.note p{color:#aab9c4;font-size:12px;margin:0;max-width:680px}.note b{color:#dce8ed;font-weight:600}.metrics table{width:100%;border-collapse:collapse;font-size:12px;font-variant-numeric:tabular-nums}.metrics th,.metrics td{text-align:right;padding:5px 4px;border-bottom:1px solid #202d39}.metrics tr:last-child td{border-bottom:0}.metrics th:first-child,.metrics td:first-child{text-align:left}.metrics th{color:#8ea0ae;font-size:10px;font-weight:650;text-transform:uppercase;letter-spacing:.08em}.delta{color:var(--green)}.hint{margin-top:10px;color:#728492;font-size:11px}.empty{color:#81919e;font-size:12px}
 @media(max-width:760px){header{align-items:start;flex-direction:column;gap:10px}.faces{grid-template-columns:1fr}.summary{grid-template-columns:1fr}.toggles{margin-left:0;width:100%;flex-wrap:wrap}.divider{display:none}.faces.overlay .face-card:first-child{grid-column:auto}}
-[hidden]{display:none!important}.group{flex-wrap:wrap}.tooltip{max-width:190px}.metrics{min-width:0;overflow-x:auto}.stage canvas{cursor:crosshair}
+[hidden]{display:none!important}.group,.toggles{flex-wrap:wrap}.tooltip{max-width:190px}.metrics{min-width:0;overflow-x:auto}.stage canvas{cursor:crosshair}
 </style>
 </head>
 <body>
@@ -21,14 +21,14 @@ main{width:min(1440px,100%);margin:auto;padding:clamp(16px,3vw,34px)}header{disp
 <nav class="toolbar" aria-label="Viewer controls">
 <div class="group" id="modeGroup"><label>View</label><button type="button" data-mode="split" class="active">Side by side</button><button type="button" data-mode="overlay">Overlay</button></div>
 <div class="divider"></div><div class="blend" hidden><label for="blend">Blend</label><input id="blend" type="range" min="0" max="100" value="50"><output id="blendOut">50%</output></div>
-<div class="divider"></div><div class="group" id="zoomGroup"><label>Zoom</label><button type="button" data-zoom="full" class="active">Full</button><button type="button" data-zoom="eyes">Eyes</button><button type="button" data-zoom="mouth">Mouth</button><button type="button" data-zoom="hair">Hair</button></div>
-<div class="toggles"><label><input id="gridToggle" type="checkbox" checked> 10 px grid</label><label><input id="meshToggle" type="checkbox" checked> Mesh</label><label><input id="featureToggle" type="checkbox" checked> Features</label><label><input id="pointsToggle" type="checkbox" checked> Points</label><label><input id="arrowsToggle" disabled type="checkbox"> Displacements</label></div>
+<div class="divider"></div><div class="group" id="zoomGroup"><label>Zoom</label><button type="button" data-zoom="full" class="active">Full</button><button type="button" data-zoom="eyes">Eyes</button><button type="button" data-zoom="mouth">Mouth</button><button type="button" data-zoom="hair">Hair</button><button type="button" data-zoom="brows">Brows</button><button type="button" data-zoom="cheeks">Cheeks</button><button type="button" data-zoom="chin">Chin</button></div>
+<div class="toggles"><label><input id="gridToggle" type="checkbox"> 10 px grid</label><label><input id="meshToggle" type="checkbox"> Mesh</label><label><input id="featureToggle" type="checkbox" checked> Features</label><label><input id="pointsToggle" type="checkbox" checked> Points</label><label><input id="arrowsToggle" disabled type="checkbox"> Displacements</label><label><input id="colorToggle" type="checkbox" checked> Color</label><label><input id="cleanToggle" type="checkbox"> Clean comparison</label></div>
 </nav>
 <section class="faces" id="faces" aria-label="Matched portraits">
 <article class="face-card"><div class="face-head"><span class="face-name" id="nameA">Drawing</span><span class="key"><i class="dot"></i> landmarks</span></div><div class="stage"><canvas id="canvasA" aria-label="Drawing portrait with landmarks"></canvas><div class="tooltip"></div></div></article>
-<article class="face-card"><div class="face-head"><span class="face-name" id="nameB">Cypress</span><span class="key"><i class="dot orange"></i> landmarks</span></div><div class="stage"><canvas id="canvasB" aria-label="Model portrait with landmarks"></canvas><div class="tooltip"></div></div></article>
+<article class="face-card"><div class="face-head"><span class="face-name" id="nameB">Model</span><span class="key"><i class="dot orange"></i> landmarks</span></div><div class="stage"><canvas id="canvasB" aria-label="Model portrait with landmarks"></canvas><div class="tooltip"></div></div></article>
 </section>
-<section class="summary"><aside class="note"><h2 id="noteTitle">Reading this view</h2><p id="noteCopy">Coordinates and displacements use drawing pixels: viewer-right and down are positive. Iris centers are pinned. The frontal marks describe only a 2D projection. Manual anchors are estimated. Detector uncertainty and small differences are expected. Hover or tap a point to compare its ID and model-minus-drawing offset.</p><div class="hint" id="noteHint">Cyan = drawing · Orange = model · diamonds = hand-marked points</div></aside><section class="metrics"><h2>Measurements</h2><div id="metricTable" class="empty">No measurements provided.</div></section></section>
+<section class="summary"><aside class="note"><h2 id="noteTitle">Reading this view</h2><p id="noteCopy">Coordinates and displacements use drawing pixels: viewer-right and down are positive. Iris centers are pinned. The frontal marks describe only a 2D projection. Diamonds are estimated visible cues. Detector uncertainty and small differences are expected. Hover or tap a point to compare its ID and model-minus-drawing offset.</p><div class="hint" id="noteHint">Cyan = drawing · Orange = model · diamonds = hand-marked points</div></aside><section class="metrics"><h2>Measurements</h2><div id="metricTable" class="empty">No measurements provided.</div></section></section>
 </main>
 <script>
 (() => {
@@ -48,16 +48,11 @@ let overlay = false, selected = -1, region = 'full';
 const enabled = key => $(key+'Toggle').checked;
 const views = {full:[0,0,W,H]};
 if (profile) {
+  $('meshToggle').checked=true;
   Object.assign(views,profile.views);
   document.title='Profile landmark comparison';
-  function linkedView() {
-    const key=location.hash.slice(1);
-    return Object.hasOwn(views,key) ? key : 'full';
-  }
-  region=linkedView();
-  window.addEventListener('hashchange',()=>{region=linkedView();update();});
   $('canvasA').setAttribute('aria-label','AI-inferred profile with hand-marked landmarks');
-  $('zoomGroup').replaceChildren(...[['full','Full head'],['ear','Ear'],['face','Face'],['hair','Hair'],['neck','Jaw & neck']].filter(([key])=>Object.hasOwn(views,key)).map(([key,label],i)=>{
+  $('zoomGroup').replaceChildren(...[['full','Full head'],['ear','Ear'],['face','Face'],['hair','Hair'],['neck','Jaw & neck'],['brows','Brows & eyes'],['cheeks','Cheeks'],['chin','Chin']].filter(([key])=>Object.hasOwn(views,key)).map(([key,label],i)=>{
     const button=document.createElement('button');button.type='button';button.dataset.zoom=key;button.textContent=label;if(!i)button.className='active';return button;
   }));
   $('gridToggle').parentElement.lastChild.textContent=` ${profile.step} px grid`;
@@ -77,7 +72,26 @@ if (profile) {
     const y=key==='hair'?0:a[id][1]-h/2;
     views[key]=[Math.max(0,Math.min(W-w,x)),Math.max(0,Math.min(H-h,y)),w,h];
   }
+  const frontalRegions = {
+    brows: {points:[33,46,52,53,55,65,66,70,105,107,159,160,161,163,246,263,276,282,283,285,295,296,300,334,336,386,387,388,390,466,468,473], padX:.32, padY:.28},
+    cheeks: {points:[33,50,101,118,119,120,121,128,133,147,187,205,206,207,213,234,263,280,330,347,348,349,350,357,376,411,425,426,427,434,454], padX:.38, padY:.3},
+    chin: {points:[13,14,17,61,291,150,149,176,148,152,377,400,378,379], padX:.22, padY:.28}
+  };
+  for (const [key,{points,padX,padY}] of Object.entries(frontalRegions)) {
+    const xs=points.map(i=>a[i][0]), ys=points.map(i=>a[i][1]);
+    const pad=ipd*padX, vertical=ipd*padY;
+    const left=Math.max(0,Math.min(...xs)-pad), top=Math.max(0,Math.min(...ys)-vertical);
+    const right=Math.min(W,Math.max(...xs)+pad), bottom=Math.min(H,Math.max(...ys)+vertical);
+    views[key]=[left,top,right-left,bottom-top];
+  }
 }
+function linkedView() {
+  const key=location.hash.slice(1);
+  return Object.hasOwn(views,key) ? key : 'full';
+}
+region=linkedView();
+window.addEventListener('hashchange',()=>{region=linkedView();update();});
+let cleanComparison=false;
 function line(ctx,p,q) {ctx.moveTo(...p); ctx.lineTo(...q);}
 function landmarks(ctx,side,unit) {
   const points = sides[side];
@@ -116,6 +130,22 @@ function vectors(ctx,unit) {
   });
   ctx.strokeStyle='#fffbd7';ctx.lineWidth=1.1*unit;ctx.stroke();
 }
+function samples(ctx,unit) {
+  if (!DATA.sampling || !enabled('samples')) return;
+  const {radius,patches,levels}=DATA.sampling;
+  ctx.save();ctx.lineWidth=unit;
+  ctx.strokeStyle='#fff7b0';
+  for (const row of levels) {
+    ctx.beginPath();line(ctx,[0,row],[W,row]);ctx.stroke();
+  }
+  for (const [,targets,controls] of patches) {
+    for(const group of [targets,controls]) {
+      ctx.strokeStyle=group===targets?'#fff7b0':'#bd9fff';
+      for(const [x,y] of group) ctx.strokeRect(x-radius,y-radius,2*radius+1,2*radius+1);
+    }
+  }
+  ctx.restore();
+}
 function render() {
   const [x,y,w,h] = views[region];
   canvases.forEach((canvas,i)=>{
@@ -127,17 +157,20 @@ function render() {
     const ctx=canvas.getContext('2d'), unit=w/rect.width;
     // One transform for the images, point grid and vectors, including detail crops.
     ctx.scale(canvas.width/w,canvas.height/h);ctx.translate(-x,-y);
+    ctx.filter=enabled('color')?'none':'grayscale(1)';
     ctx.drawImage(images[i],0,0,W,H);
     if (overlay) {ctx.globalAlpha=Number($('blend').value)/100;ctx.drawImage(images[1],0,0,W,H);ctx.globalAlpha=1;}
-    if (enabled('grid')) {
+    ctx.filter='none';
+    if (!cleanComparison && enabled('grid')) {
       ctx.beginPath();
       const step=profile?profile.step:10;
       for(let j=0;j<W;j+=step) line(ctx,[j,0],[j,H]);
       for(let j=0;j<H;j+=step) line(ctx,[0,j],[W,j]);
       ctx.strokeStyle='#deeeff38';ctx.lineWidth=.75*unit;ctx.stroke();
     }
-    landmarks(ctx,i,unit);
-    if (overlay) {landmarks(ctx,1,unit);if(enabled('arrows')) vectors(ctx,unit);}
+    if (!cleanComparison) landmarks(ctx,i,unit);
+    if (!cleanComparison) samples(ctx,unit);
+    if (!cleanComparison && overlay) {landmarks(ctx,1,unit);if(enabled('arrows')) vectors(ctx,unit);}
   });
 }
 function clearSelection(){
@@ -146,6 +179,7 @@ function clearSelection(){
 }
 canvases.forEach((canvas,i)=>{
   function pick(ev) {
+    if (cleanComparison) return;
     const r=canvas.getBoundingClientRect(), [x,y,w,h]=views[region];
     let best=-1, dist=14;
     for(const side of overlay?[0,1]:[i]) sides[side].forEach(([u,v],id)=>{
@@ -175,6 +209,7 @@ function update(){
   $('arrowsToggle').disabled=!overlay;
   $('nameA').textContent=overlay ? names.join(' → ') : names[0]; $('nameB').textContent=names[1];
   $('blendOut').textContent=$('blend').value+'%';
+  cleanComparison=$('cleanToggle').checked;
   document.querySelectorAll('button').forEach(btn=>{
     const active=btn.dataset.mode ? btn.dataset.mode===(overlay?'overlay':'split') : btn.dataset.zoom===region;
     btn.classList.toggle('active',active);btn.setAttribute('aria-pressed',active);
@@ -184,14 +219,20 @@ function update(){
 document.querySelectorAll('button').forEach(btn=>btn.onclick=()=>{
   if(btn.dataset.mode) overlay=btn.dataset.mode==='overlay'; else {
     region=btn.dataset.zoom;
-    if(profile) location.hash=region;
+    if(location.hash!=='#'+region) location.hash=region;
   }
   update();
 });
+if (DATA.sampling) {
+  const label=document.createElement('label'), input=document.createElement('input');
+  input.type='checkbox';input.id='samplesToggle';label.append(input,' Samples');
+  document.querySelector('.toggles').append(label);
+  $('noteHint').textContent+=' · Samples: yellow patch minus purple control. L* measures lightness; higher a* means redder. Lines sample the detected oval. Pairwise differences include lighting.';
+}
 document.querySelectorAll('input').forEach(input=>input.oninput=update);
 const table=document.createElement('table');
 const digits=profile?0:2;
-for(const row of [[profile?'Guide px':'Measure (px)',...names,'Δ'],...metrics.map(m=>[m.label,m.a.toFixed(digits),m.b.toFixed(digits),profile ? String(Math.round(m.b)-Math.round(m.a)) : signed(m.b-m.a)])]){
+for(const row of [[profile?'Guide px':DATA.sampling?'Measure':'Measure (px)',...names,'Δ'],...metrics.concat(DATA.sections||[]).map(m=>[m.label,m.a.toFixed(digits),m.b.toFixed(digits),profile ? String(Math.round(m.b)-Math.round(m.a)) : signed(m.b-m.a)])]){
   const tr=table.insertRow();
   row.forEach((text,index)=>{
     const cell=document.createElement(tr.rowIndex?'td':'th');cell.textContent=text;

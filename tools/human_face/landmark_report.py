@@ -34,6 +34,52 @@ def measures(points):
     }
 
 
+LEFT_JAW = (172, 136, 150, 149, 176, 148, 152)
+RIGHT_JAW = (397, 365, 379, 378, 400, 377, 152)
+
+
+def jaw_width(points, row):
+    """Intersect both aligned lower oval polylines at one reference y."""
+    def section(indices):
+        x, y = np.asarray(points)[list(indices)].T
+        if not np.all(np.diff(y) > 0) or not y[0] <= row <= y[-1]:
+            raise ValueError('Ambiguous or missing jaw section')
+        return np.interp(row, y, x)
+
+    return section(RIGHT_JAW) - section(LEFT_JAW)
+
+
+def patch_delta(image, samples, controls, radius):
+    """Mean Lab (sRGB, D65) in square patches minus nearby controls."""
+    import cv2
+
+    def average(centers):
+        if not centers or not isinstance(radius, int) or radius < 0:
+            raise ValueError('Invalid patch definition')
+        values = []
+        for x, y in centers:
+            if not (radius <= x < image.width-radius and radius <= y < image.height-radius):
+                raise ValueError('Patch outside image')
+            patch = image.crop((x-radius, y-radius, x+radius+1, y+radius+1))
+            rgb = np.asarray(patch.convert('RGB'), dtype=np.float32) / 255
+            values.append(cv2.cvtColor(rgb, cv2.COLOR_RGB2LAB).mean(axis=(0, 1)))
+        return np.mean(values, axis=0, dtype=float)
+
+    return average(samples) - average(controls)
+
+
+def sections(images, points, spec):
+    rows = []
+    for y in spec['levels']:
+        widths = [jaw_width(p, y) for p in points]
+        rows.append(dict(label=f'Oval width at y={y} (px)', a=widths[0], b=widths[1]))
+    for label, samples, controls in spec['patches']:
+        values = [patch_delta(im, samples, controls, spec['radius']) for im in images]
+        for axis, pair in zip(('L*', 'a*'), np.array(values).T):
+            rows.append(dict(label=f'{label} ({axis})', a=pair[0], b=pair[1]))
+    return rows
+
+
 def manual_pairs(annotations, matrix):
     items = []
     for label, pair in annotations.items():
@@ -66,7 +112,7 @@ def embedded(image):
     return 'data:image/png;base64,' + base64.b64encode(stream.getvalue()).decode('ascii')
 
 
-def report(reference, candidate, detector, name, annotations):
+def report(reference, candidate, detector, name, annotations, sampling=None):
     from mediapipe.tasks.python.vision import FaceLandmarksConnections as links
     from .fit_commander import detect_landmarks
 
@@ -83,7 +129,12 @@ def report(reference, candidate, detector, name, annotations):
         return sorted({tuple(sorted((e.start, e.end))) for group in groups for e in group})
 
     with Image.open(reference) as ref, Image.open(candidate) as model:
-        return dict(width=ref.width, height=ref.height, referenceName='Drawing', candidateName=name,
+        details = {}
+        if sampling:
+            images = [registered(im, transform, ref.size, zoom=1)
+                      for im, transform in ((ref, np.eye(3)), (model, fit['matrix']))]
+            details = dict(sections=sections(images, (a, b), sampling), sampling=sampling)
+        return dict(**details, width=ref.width, height=ref.height, referenceName='Drawing', candidateName=name,
                     reference=embedded(registered(ref, np.eye(3), ref.size)),
                     candidate=embedded(registered(model, fit['matrix'], ref.size)),
                     a=a.tolist(), b=b.tolist(), matrix=fit['matrix'].tolist(),
@@ -98,9 +149,11 @@ def main():
         parser.add_argument(arg, type=Path)
     parser.add_argument('--name', default='Model')
     parser.add_argument('--annotations', type=Path, help='JSON mapping labels to [drawing xy, model xy]')
+    parser.add_argument('--sampling', type=Path, help='Optional registered reference patches and jaw rows')
     args = parser.parse_args()
     marks = json.loads(args.annotations.read_text()) if args.annotations else {}
-    data = report(args.reference, args.candidate, args.detector, args.name, marks)
+    data = report(args.reference, args.candidate, args.detector, args.name, marks,
+                  json.loads(args.sampling.read_text()) if args.sampling else None)
     html = page(data)
     with args.output.open('x', encoding='utf-8') as f:
         f.write(html)
