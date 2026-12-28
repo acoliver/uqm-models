@@ -19,6 +19,8 @@ class EarLandmarks:
     tilt_degrees: float = 7.0
     helix_roll: float = 0.16
     outer_helix_inset: tuple = (2.5, 3.0)
+    plate_retraction: float = 2.0
+    posterior_retraction: float = 3.0
 
 
 DEFAULT = EarLandmarks()
@@ -117,10 +119,24 @@ def field(v, landmarks=DEFAULT):
     # Taper the vertical/lateral plate edges and leave the far side unmodified.
     profile *= gate
     rim_recline = 2.5 * gate * _gauss(np.sqrt(u * u + w * w) - 0.88, 0.28)
+    plate_retract_gate = gate * _smooth((side - landmarks.inner_x - 5.0) / 6.0)
+    plate_retract_gate *= _smooth((u + 0.82) / 0.35) * _smooth((1.10 - u) / 0.35)
+    plate_retract_gate *= _smooth((w + 0.72) / 0.28) * _smooth((0.68 - w) / 0.22)
+    posterior_rim = _smooth((side - landmarks.inner_x - 17.0) / 5.0)
+    posterior_rim *= _smooth((landmarks.outer_x - side) / 4.0)
+    posterior_rim *= _smooth((31.0 - np.abs(y - landmarks.center_y)) / 5.0)
+    posterior_rim *= _smooth((22.0 - np.abs(z - landmarks.center_z)) / 5.0)
+    posterior_rim *= _smooth((u + 0.90) / 0.24) * _smooth((1.78 - u) / 0.32)
+    posterior_rim *= _smooth((w + 1.10) / 0.28) * _smooth((0.82 - w) / 0.32)
     displacement = np.zeros_like(v)
-    displacement[:, 0] = np.sign(x) * (profile - rim_recline)
+    # The plate and posterior arc describe one cartilage surface. Crossfade
+    # the two targets rather than summing their pull at shared vertices.
+    retract = landmarks.plate_retraction * plate_retract_gate * (1.0 - posterior_rim)
+    retract += landmarks.posterior_retraction * posterior_rim
+    displacement[:, 0] = np.sign(x) * (profile - rim_recline - retract)
     rim_set = _smooth((side - 79.0) / 3.0) * _smooth((landmarks.outer_x + 2.0 - side) / 4.0)
     rim_set *= _smooth((np.sqrt(u * u + w * w) - 0.55) / 0.16) * _smooth((w - 0.55) / 0.20)
+    rim_set *= gate
     side_inset = np.where(x >= 0.0, landmarks.outer_helix_inset[0], landmarks.outer_helix_inset[1])
     displacement[:, 0] -= np.sign(x) * side_inset * rim_set
     displacement[:, 1] = -0.24 * u * np.maximum(profile, 0.0) * gate
@@ -170,6 +186,9 @@ def shade(p, n, rgb, *, yaw=0., landmarks=DEFAULT):
     gy = (_cartilage_height(u + dy, w, landmarks) - _cartilage_height(u - dy, w, landmarks)) / (2 * eps)
     gz = (_cartilage_height(u, w + dz, landmarks) - _cartilage_height(u, w - dz, landmarks)) / (2 * eps)
     facing = _smooth(lateral[active] / .52)
-    fold_light = 13.0 * height + 64.0 * (0.55 * gz - 0.76 * gy) / np.sqrt(1.0 + gy * gy + gz * gz)
+    directional = (0.55 * gz - 0.76 * gy) / np.sqrt(1.0 + gy * gy + gz * gz)
+    slope = 64.0 * directional
+    positive_shoulder = 80.0 * -np.expm1(-np.maximum(slope, 0.0) / 80.0)
+    fold_light = 13.0 * height + np.minimum(slope, 0.0) + positive_shoulder
     out[active] += (gate[active] * facing * fold_light)[:, None] * np.array([1.0, 0.76, 0.56])
     return np.clip(out, 0.0, 255.0)

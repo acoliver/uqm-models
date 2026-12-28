@@ -9,6 +9,16 @@ from human_face.cervical import COMMANDER, Profile, field
 
 
 class CervicalFieldTests(unittest.TestCase):
+    def test_profile_keeps_legacy_positional_order_through_jaw_taper(self):
+        # Positional contract of the first section fit (d5bfd5a).
+        jaw = (62., 1544., 71.)
+        stations = ((1485., 0.), (1516., .8), (1540., 0.))
+        profile = Profile((66.,1531.,25.), (34.,1455.,9.), jaw, stations, 7., 8.)
+        self.assertEqual(profile.jaw_corner, jaw)
+        self.assertEqual(profile.section_profile, stations)
+        self.assertEqual(profile.neck_width, 7.0)
+        self.assertEqual(profile.jaw_taper, 8.0)
+
     def test_profile_exposes_named_neck_and_jaw_landmarks(self):
         self.assertIsInstance(COMMANDER, Profile)
         self.assertEqual(COMMANDER.mastoid, (66.0, 1531.0, 25.0))
@@ -62,6 +72,27 @@ class CervicalFieldTests(unittest.TestCase):
         self.assertGreaterEqual(dx[4], dx[3])
         self.assertGreaterEqual(dx[5], dx[4])
         self.assertLessEqual(dx[4] - dx[3], 0.35)
+
+    def test_neck_profile_fills_transition_without_a_1516_hump(self):
+        stations = dict(COMMANDER.section_profile)
+        self.assertAlmostEqual(stations[1495.0], 0.45)
+        self.assertAlmostEqual(stations[1516.0], 0.56)
+        self.assertAlmostEqual(stations[1530.0], 1.0)
+        points = np.array([[57., y, 16.] for y in (1495., 1505., 1516., 1523., 1530.)])
+        dx = field(points)[1][:, 0]
+        self.assertTrue(np.all(np.diff(dx) > 0.0))
+        heights = np.arange(1480., 1506.)
+        lateral = np.column_stack((np.full_like(heights, 57.), heights, np.full_like(heights, 16.)))
+        self.assertLess(np.max(np.abs(np.diff(field(lateral)[1][:, 0]))), .4)
+
+    def test_neck_and_jaw_section_interpolants_have_zero_slope_endpoints(self):
+        from human_face.cervical import _section_interpolator
+
+        for sections in (COMMANDER.section_profile, COMMANDER.jaw_section_profile):
+            spline = _section_interpolator(sections)
+            ys = np.asarray(sections, dtype=float)[:, 0]
+            self.assertAlmostEqual(float(spline.derivative()(ys[0])), 0.0, places=10)
+            self.assertAlmostEqual(float(spline.derivative()(ys[-1])), 0.0, places=10)
 
     def test_lateral_gonion_taper_does_not_move_midline_or_chin(self):
         points = np.array([[61., 1544., 62.], [-61., 1544., 62.],

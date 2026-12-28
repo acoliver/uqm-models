@@ -89,7 +89,7 @@ def cage(vertices, profile, allowed, *, ear=None, neck=None):
     occipital_domain = (absolute_x < 82.0) & (y >= 1556.0) & (y < 1645.0) & (z > -100.0) & (z < 0.0)
     face_domain &= ~protected_eye & (face_scale > 1e-5)
     nape_domain &= nape_scale > 1e-5
-    insertion_domain = (absolute_x < 82.0) & (y >= 1495.0) & (y < 1556.0) & (z > -60.0) & (z < 43.0)
+    insertion_domain = (neck is None) & (absolute_x < 82.0) & (y >= 1495.0) & (y < 1556.0) & (z > -60.0) & (z < 43.0)
     insertion_domain &= (profile.neck_insertion > 0.0) & (insertion > 1e-5)
     domain = (face_domain | nape_domain | occipital_domain | insertion_domain) & allowed
     displacement = np.column_stack((np.sign(x) * dx, dy, face_dz)) * face_scale[:, None]
@@ -97,7 +97,8 @@ def cage(vertices, profile, allowed, *, ear=None, neck=None):
     vault = _band(y - 1591.0, 29.0) * _band(z + 73.0, 28.0) * _band(absolute_x, 64.0)
     displacement[:, 2] -= (4.5 * occipital + 0.93 * vault) * occipital_domain
     displacement[:, 2] += profile.posterior_round * occipital_smoothing * occipital_domain
-    displacement[:, 0] += np.sign(x) * profile.neck_insertion * insertion
+    if neck is None:
+        displacement[:, 0] += np.sign(x) * profile.neck_insertion * insertion
     displacement[:, 2] -= profile.nape_round * nape_break
     displacement[~domain] = 0.0
 

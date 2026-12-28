@@ -11,18 +11,18 @@ class Profile:
 
     mastoid: tuple = (66.0, 1531.0, 25.0)
     sternoclavicular: tuple = (34.0, 1455.0, 9.0)
+    jaw_corner: tuple = (61.0, 1540.0, 69.0)
     section_profile: tuple = (
-        (1495.0, 0.00), (1502.0, 0.34), (1510.0, 0.57),
-        (1516.0, 0.66), (1522.0, 0.79), (1530.0, 1.00),
-        (1540.0, 0.68), (1555.0, 0.00),
+        (1470.0, 0.00), (1482.0, 0.20), (1495.0, 0.45),
+        (1505.0, 0.50), (1516.0, 0.56), (1523.0, 0.75),
+        (1530.0, 1.00), (1540.0, 0.68), (1555.0, 0.00),
     )
+    neck_width: float = 6.8
+    jaw_taper: float = 5.3
     jaw_section_profile: tuple = (
         (1520.0, 0.00), (1530.0, 1.20), (1540.0, 1.50),
         (1550.0, 0.80), (1560.0, 0.62), (1565.0, 0.00),
     )
-    neck_width: float = 6.8
-    jaw_taper: float = 5.3
-    jaw_corner: tuple = (61.0, 1540.0, 69.0)
 
 
 COMMANDER = Profile()
@@ -35,6 +35,20 @@ def _smooth(value):
 
 def _band(value, radius):
     return np.exp(-np.square(value / radius))
+
+
+def _section_interpolator(sections):
+    sections = np.asarray(sections, dtype=np.float64)
+    if (sections.ndim != 2 or sections.shape[1] != 2 or len(sections) < 2
+            or not np.isfinite(sections).all()
+            or np.any(np.diff(sections[:, 0]) <= 0.0)):
+        raise ValueError("sections must contain finite, increasing (y, weight) stations")
+    stations, weights = sections.T
+    if weights[0] != 0 or weights[-1] != 0 or np.any(weights < 0):
+        raise ValueError("nonnegative section weights must taper to zero at both ends")
+    slopes = PchipInterpolator(stations, weights).derivative()(stations)
+    slopes[[0, -1]] = 0.0
+    return CubicHermiteSpline(stations, weights, slopes)
 
 
 def field(vertices, profile=COMMANDER):
@@ -55,22 +69,14 @@ def field(vertices, profile=COMMANDER):
 
     x, y, z = vertices.T
     side = np.abs(x)
+    # Both section families meet stationary skin at their endpoints.
     sections = np.asarray(profile.section_profile, dtype=np.float64)
-    if (sections.ndim != 2 or sections.shape[1] != 2
-            or not np.isfinite(sections).all()
-            or np.any(np.diff(sections[:, 0]) <= 0.0)):
-        raise ValueError("section_profile must contain finite, increasing (y, width) stations")
-
-    # Ease the two endpoints into stationary skin without multiplying the
-    # station curve by a second, steeper window.
-    stations, widths = sections.T
-    if widths[0] != 0 or widths[-1] != 0 or np.any(widths < 0):
-        raise ValueError("nonnegative section weights must taper to zero at both ends")
-    slopes = PchipInterpolator(stations, widths).derivative()(stations)
-    slopes[[0, -1]] = 0
-    spline = CubicHermiteSpline(stations, widths, slopes)
+    spline = _section_interpolator(sections)
+    stations = sections[:, 0]
     normalized_width = spline(np.clip(y, stations[0], stations[-1]))
-    neck_side = _smooth((side - 25.0) / 8.0) * _smooth((75.0 - side) / 9.0)
+    # Keep the inferior extension lateral to the throat at the collar.
+    inner = 25.0 + 17.0 * _smooth((1495.0 - y) / 15.0)
+    neck_side = _smooth((side - inner) / 8.0) * _smooth((75.0 - side) / 9.0)
     # Project the long sternoclavicular-to-mastoid line onto the section.
     base, top = profile.sternoclavicular, profile.mastoid
     if top[1] <= base[1]:
@@ -82,17 +88,10 @@ def field(vertices, profile=COMMANDER):
     neck = profile.neck_width * normalized_width * neck_side * neck_depth
 
     jaw_sections = np.asarray(profile.jaw_section_profile, dtype=np.float64)
-    if (jaw_sections.ndim != 2 or jaw_sections.shape[1] != 2
-            or len(jaw_sections) < 2 or not np.isfinite(jaw_sections).all()
-            or np.any(np.diff(jaw_sections[:, 0]) <= 0.0)):
-        raise ValueError("jaw_section_profile must contain finite, increasing (y, weight) stations")
-    jaw_stations, jaw_weights = jaw_sections.T
-    if jaw_weights[0] != 0 or jaw_weights[-1] != 0 or np.any(jaw_weights < 0):
-        raise ValueError("nonnegative jaw weights must taper to zero at both ends")
+    jaw_spline = _section_interpolator(jaw_sections)
+    jaw_stations = jaw_sections[:, 0]
     corner_x, corner_y, corner_z = profile.jaw_corner
-    jaw_y_stations = jaw_stations + (corner_y - 1540.0)
-    jaw_y = PchipInterpolator(jaw_y_stations, jaw_weights)(
-        np.clip(y, jaw_y_stations[0], jaw_y_stations[-1]))
+    jaw_y = jaw_spline(np.clip(y - (corner_y - 1540.0), jaw_stations[0], jaw_stations[-1]))
     jaw_side = _smooth((side - (corner_x - 26.0)) / 8.0)
     jaw_side *= _smooth(((corner_x + 17.0) - side) / 12.0)
     jaw_depth = _smooth((z - (corner_z - 41.0)) / 10.0)

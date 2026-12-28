@@ -22,6 +22,19 @@ class PortraitFit(unittest.TestCase):
         np.testing.assert_array_equal(m,[1,1,0,0,0]); self.assertGreater(d[0,0],2); self.assertLess(d[1,0],-2)
         np.testing.assert_array_equal(d[~m],0.)
 
+    def test_neck_field_replaces_legacy_insertion_without_stack(self):
+        v = np.array([[57., 1516., 25.], [-57., 1516., 25.]])
+        allowed = np.ones(len(v), dtype=bool)
+        _, legacy = facial_planes.cage(v, facial_planes.COMMANDER, allowed)
+        _, combined = facial_planes.cage(
+            v, facial_planes.COMMANDER, allowed, neck=cervical.COMMANDER)
+        neck_active, neck_delta = cervical.field(v, cervical.COMMANDER)
+        self.assertTrue(np.all(neck_active))
+        np.testing.assert_allclose(combined, neck_delta, atol=1e-10)
+        self.assertGreater(legacy[0, 0], 1.0)
+        self.assertLess(legacy[1, 0], -1.0)
+        self.assertGreater(np.linalg.norm(legacy - combined), 1.0)
+
     def test_guides_descend_to_helix(self):
         p=np.broadcast_to([73.,1650.,21.],(2,30,3)).copy(); p[1,:,0]*=-1
         b={'points':p.copy()}; hair_border.flow(b,pinna.rim_height)

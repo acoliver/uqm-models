@@ -98,6 +98,66 @@ class PinnaTests(unittest.TestCase):
         self.assertAlmostEqual(delta[2, 0], adjusted_delta[2, 0], places=12)
         self.assertGreater(abs(delta[0, 0]), abs(adjusted_delta[0, 0]))
 
+    def test_plate_retraction_is_parameterized_and_spares_attachments(self):
+        points = np.array([[78., 1612., 18.], [78., 1606., 18.],
+                           [83., 1580., 18.], [64., 1612., 18.]])
+        _, baseline = pinna.field(points)
+        reduced = replace(pinna.DEFAULT, plate_retraction=0.0)
+        _, unretracted = pinna.field(points, reduced)
+        self.assertAlmostEqual(baseline[0, 0] - unretracted[0, 0], -2.0, delta=0.5)
+        self.assertAlmostEqual(baseline[1, 0] - unretracted[1, 0], -2.0, delta=0.5)
+        self.assertAlmostEqual(baseline[2, 0], unretracted[2, 0], delta=0.25)
+        self.assertAlmostEqual(baseline[3, 0], unretracted[3, 0], delta=0.25)
+
+    def test_projecting_posterior_helix_is_retracted_gradually_into_plate(self):
+        points = np.array([
+            [87.9, 1617., 3.4], [-87.9, 1617., 3.4],
+            [86., 1630., 7.5], [-86., 1630., 7.5],
+            [83., 1610., 12.], [78., 1610., 12.],
+            [83., 1580., 18.], [64., 1612., 18.],
+        ])
+        _, retracted = pinna.field(points)
+        _, baseline = pinna.field(points, replace(pinna.DEFAULT, posterior_retraction=0.0))
+        amount = np.abs(retracted[:, 0] - baseline[:, 0])
+        self.assertTrue(np.all((amount[:4] >= 2.0) & (amount[:4] <= 3.0)))
+        np.testing.assert_allclose(amount[:4], amount[[0, 0, 2, 2]], atol=1e-10)
+        self.assertGreater(amount[4], amount[5])
+        self.assertLess(amount[5], amount[2])
+        self.assertLess(amount[6], 0.25)
+        self.assertLess(amount[7], 0.25)
+
+    def test_posterior_retraction_fades_at_the_cartilage_boundary(self):
+        p = np.array([[90.9, 1612., 8.], [86., 1636.9, 12.], [86., 1612., -3.9]])
+        delta = pinna.field(p)[1] - pinna.field(p, replace(pinna.DEFAULT, posterior_retraction=0.))[1]
+        self.assertLess(np.max(np.abs(delta)), .01)
+
+    def test_plate_and_rim_retraction_share_one_displacement_budget(self):
+        p = np.array([[83., 1610., 12.], [81., 1606., 18.]])
+        flat = replace(pinna.DEFAULT, posterior_retraction=0., plate_retraction=0.)
+        dx = pinna.field(p, flat)[1][:, 0] - pinna.field(p)[1][:, 0]
+        self.assertTrue(np.all((dx > 1.5) & (dx <= 3.)), dx)
+
+    def test_helix_inset_gate_fades_at_all_local_region_boundaries(self):
+        landmarks = pinna.DEFAULT
+        points = np.array([
+            [landmarks.outer_x - 0.1, 1606., 34.],
+            [87., 1575.1, 34.], [87., 1636.9, 34.],
+            [87., 1606., -3.9], [87., 1606., 39.9],
+        ])
+        _, delta = pinna.field(points, landmarks)
+        no_inset = replace(landmarks, outer_helix_inset=(0.0, 0.0))
+        _, baseline = pinna.field(points, no_inset)
+        self.assertTrue(np.all(np.abs(delta[:, 0] - baseline[:, 0]) < 0.2))
+
+    def test_fold_highlight_is_moderated_without_changing_relief_depth(self):
+        points = np.array([[72., 1610., 18.], [72., 1600., 22.]])
+        normals = np.ones_like(points)
+        rgb = np.full((2, 3), 120.)
+        shaded = pinna.shade(points, normals, rgb)
+        self.assertLess(np.max(shaded - rgb), 48.)
+        _, delta = pinna.field(points)
+        self.assertTrue(np.any(np.abs(delta[:, 0]) > 0.1))
+
     def test_lobe_lower_gate_tracks_lateral_center_z(self):
         landmarks = replace(pinna.DEFAULT, center_z=30.)
         points = np.array([[83., 1580., 18.], [83., 1580., 38.]])
@@ -118,6 +178,18 @@ class PinnaTests(unittest.TestCase):
         self.assertFalse(np.allclose(out[1], rgb[1]))
         np.testing.assert_array_equal(out[2], rgb[2])
         np.testing.assert_array_equal(out[3], rgb[3])
+
+    def test_directional_fold_shading_uses_signed_yarrow_range_with_soft_shoulder(self):
+        y, z = np.meshgrid(np.linspace(1588., 1626., 55),
+                           np.linspace(1., 36., 53), indexing="ij")
+        points = np.column_stack((np.full(y.size, 72.), y.ravel(), z.ravel()))
+        normals = np.tile([1., 0., 0.], (len(points), 1))
+        rgb = np.full_like(points, 120.)
+        change = pinna.shade(points, normals, rgb)[:, 0] - 120.
+        self.assertLess(change.min(), -25.)
+        self.assertGreater(change.max(), 25.)
+        self.assertLess(change.max(), 90.)
+        self.assertGreater(change.max() - change.min(), 65.)
 
     def test_field_rejects_non_vertex_arrays(self):
         with self.assertRaises(ValueError):
