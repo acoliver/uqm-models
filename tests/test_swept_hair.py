@@ -8,6 +8,48 @@ import numpy as np
 from human_face import strand_mesh, swept_hair, swept_light
 
 
+class DividedSweepTests(unittest.TestCase):
+    def test_nested_wave_families_lift_and_return_independently(self):
+        roots = np.array([
+            [-48., 82.], [-42., 83.], [-35., 82.], [-28., 84.],
+            [-21., 83.], [-14., 82.], [-7., 83.], [0., 82.],
+        ])
+        t = np.linspace(0.0, 1.0, 30)[None, :]
+        paths = np.zeros((len(roots), 30, 3), dtype=np.float64)
+        paths[:, :, 0] = roots[:, :1]
+        paths[:, :, 1] = 1680.0
+        paths[:, :, 2] = roots[:, 1:2]
+
+        swept_hair._divided_sweep(paths, roots[:, 0], roots[:, 1], t)
+
+        np.testing.assert_allclose(paths[:, 0, 0], roots[:, 0])
+        self.assertGreater(np.count_nonzero(np.ptp(paths[:, :, 0], axis=1) > 5.0), 4)
+        self.assertGreater(np.count_nonzero(paths[:, 14, 1] > 1680.0), 3)
+        self.assertGreater(np.ptp(paths[:7, -1, 0]), 12.0)
+        self.assertGreater(np.ptp(paths[:7, -1, 1]), 5.0)
+        # A deliberate center-forehead aperture remains between returning hooks.
+        middle = np.abs(roots[:, 0] + 7.0) < 3.0
+        self.assertLess(np.max(paths[middle, 14:27, 1]), 1683.0)
+
+    def test_forelock_controls_can_lift_without_a_downward_tip_wedge(self):
+        roots = np.array([[-42., 83.], [-34., 82.], [-26., 84.], [-18., 83.]])
+        t = np.linspace(0.0, 1.0, 30)[None, :]
+        paths = np.zeros((len(roots), 30, 3), dtype=np.float64)
+        paths[:, :, 0] = roots[:, :1]
+        paths[:, :, 1] = 1680.0
+        paths[:, :, 2] = roots[:, 1:2]
+        controls = dict(swept_hair.PRESETS[swept_hair.COMMANDER])
+        controls.update(wave_lifts=(18.0, 14.0, 10.0, 8.0),
+                        wave_drops=(0.0, 0.0, 0.0, 0.0),
+                        wave_returns=(-5.0, -3.0, -1.0, 0.0))
+
+        swept_hair._divided_sweep(paths, roots[:, 0], roots[:, 1], t, controls)
+
+        self.assertGreater(float(np.median(paths[:, 14, 1] - 1680.0)), 5.0)
+        self.assertGreater(float(np.median(paths[:, -1, 1] - 1680.0)), -1.0)
+        self.assertGreater(float(np.ptp(paths[:, -1, 0])), 8.0)
+
+
 class SweptHairTests(unittest.TestCase):
     @staticmethod
     def synthetic_scalp():

@@ -77,9 +77,36 @@ def flow(bundle, rim_height):
     paths[:,:,1] -= taper
     paths[:,:,2] += .32*taper
 
+    x, y, z = roots.T
+    # Feed the preauricular strip from the temple. Shorten the lowest hairs
+    # while turning the upper ones down, avoiding a detached diagonal patch.
+    edge = _smooth((abs(x)-60.)/6.) * _smooth((75.-abs(x))/5.)
+    edge *= _smooth((z-42.)/7.) * _smooth((69.-z)/9.)
+    edge *= _smooth((y-1587.)/9.) * _smooth((1657.-y)/11.)
+    progress = _smooth((y-1596.)/46.)
+    phase = .23*y + .41*z + .17*x
+    descent = 6. + 8.*progress + 1.4*np.sin(phase)
+    back = 1. + 5.*progress + np.sin(.39*z - .21*y)
+    stroke = roots[:,None] + np.stack((side*(.9 + .35*np.sin(phase)[:,None])*t,
+                                      -descent[:,None]*t, -back[:,None]*t),axis=2)
+    stroke[:,:,0] += side*1.2*np.sin(np.pi*t)
+    pull = edge[:,None]*_smooth((t-.06)/.5)
+    paths += pull[:,:,None]*(stroke-paths)
+    if 'width' in bundle:
+        bundle['width'] *= 1. + edge*(.47 - .58*progress)
+
+    # Stagger the temple tips as they meet the front roll.
+    temple = _smooth((abs(x)-43.)/10.) * _smooth((73.-abs(x))/10.)
+    temple *= _smooth((y-1648.)/20.) * _smooth((1730.-y)/14.)
+    temple *= _smooth((z-27.)/13.) * _smooth((123.-z)/18.)
+    start = _smooth((t-.12)/.36)
+    paths[:,:,0] += side*(1.6*temple)[:,None]*start
+    paths[:,:,1] -= (temple*(2.9+1.1*np.sin(phase)))[:,None]*start
+    if 'width' in bundle:
+        bundle['width'] *= 1. - .16*temple
+
     # Neighbouring front roots turn together. Vary the phase across the
     # hairline and along each lock, with a gentler return on the short side.
-    x, y, z = roots.T
     fringe = (_smooth((z - 48) / 16) * _smooth((52 - np.abs(x)) / 19)
               * _smooth((y - 1632) / 18) * _smooth((1732 - y) / 38))[:, None]
     phase = (.31 * x + .19 * z + .12 * y + .72 * np.sin(.24 * x - .16 * z))[:, None]

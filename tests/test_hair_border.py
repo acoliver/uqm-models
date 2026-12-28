@@ -187,5 +187,65 @@ class HairBorderTests(unittest.TestCase):
         self.assertGreater(np.mean(np.linalg.norm(tip_offset, axis=1)), 3.0)
 
 
+    def test_sideburn_guard_hairs_are_short_contiguous_and_keep_roots(self):
+        roots = [[side * 55.0, 1665.0 + row * 1.5, 42.0 + column * 1.2]
+                 for side in (-1, 1) for row in range(5) for column in range(4)]
+        bundle = _bundle(roots)
+        original = bundle["points"].copy()
+
+        flow(bundle, pinna.rim_height)
+
+        paths = bundle["points"]
+        np.testing.assert_array_equal(paths[:, 0], original[:, 0])
+        delta = paths[:, -1] - original[:, -1]
+        self.assertGreater(np.median(np.linalg.norm(delta, axis=1)), 1.0)
+        self.assertLess(np.median(np.linalg.norm(delta, axis=1)), 12.0)
+        for side in (-1, 1):
+            selected = np.asarray(roots)[:, 0] == side * 55.0
+            self.assertGreater(np.ptp(paths[selected, -1, 1]), 1.0)
+            self.assertLess(np.max(np.abs(paths[selected, -1, 0])), 74.0)
+        self.assertFalse(np.allclose(paths[:, -1], paths[0, -1]))
+
+    def test_temple_flow_staggers_upper_roots(self):
+        roots = [[side * 60.0, 1704.0 + row * 2.0, 82.0 + column * 3.0]
+                 for side in (-1, 1) for row in range(5) for column in range(4)]
+        bundle = _bundle(roots)
+        bundle["width"] = np.full(len(roots), 0.1, dtype=np.float32)
+        original = bundle["points"].copy()
+
+        flow(bundle, pinna.rim_height)
+
+        paths = bundle["points"]
+        delta = paths[:, -1] - original[:, -1]
+        self.assertGreater(np.median(np.linalg.norm(delta, axis=1)), 1.0)
+        self.assertLess(np.median(np.linalg.norm(delta, axis=1)), 12.0)
+        self.assertGreater(np.ptp(paths[:, -1, 1]), 1.0)
+        self.assertTrue(np.all(np.abs(paths[:, :, 0]) > 55.0))
+        self.assertLess(float(np.max(bundle["width"])), 0.1)
+        self.assertGreater(float(np.min(bundle["width"])), 0.08)
+        np.testing.assert_array_equal(paths[:, 0], original[:, 0])
+
+
+class TemporalEdge(unittest.TestCase):
+    def test_sideburn_transition_at_observed_lower_roots(self):
+        # Sample the direction change from above the ear to the preauricular strip.
+        roots = [[s*68.3, y, 54.] for s in (-1,1) for y in (1600.,1616.,1628.,1640.)]
+        bundle = _bundle(roots)
+        p = bundle['points']
+        t = np.linspace(0.,1.,p.shape[1])
+        p[:,:,1] = p[:,0,1:2] - np.tile([12.,10.,6.,3.],2)[:,None]*t
+        p[:,:,2] -= np.tile([1.,3.,8.,13.],2)[:,None]*t
+        original = p.copy()
+        flow(bundle,pinna.rim_height)
+        moved = bundle['points']
+        np.testing.assert_array_equal(moved[:,:2], original[:,:2])
+        for side in np.split(moved,2):
+            dy = side[:,-1,1] - side[:,0,1]
+            self.assertLess(dy[3], -7.)
+            self.assertLess(dy[2], -9.)
+            self.assertGreater(dy[0], -10.)
+            self.assertGreater(np.min(side[:,-1,2]), 45.)
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -35,7 +35,12 @@ PRESETS = {
         "lift_nape": 2.3,
         # Chart station, span, descent, tip turn. The three crests overlap
         # along the part and separate as they fall across the temple.
-        "forelock": ((-17., 45., 23., 5.), (-9., 50., 29., 8.), (-1., 42., 22., 4.)),
+        "forelock": ((-17., 45., 11., 5.), (-9., 53., 29., 8.), (-1., 42., 7., 4.)),
+        "wave_centers": (-48.0, -36.0, -24.0, -14.0),
+        "wave_spans": (7.0, 8.0, 8.0, 7.0),
+        "wave_lifts": (11.0, 9.0, 7.0, 5.0),
+        "wave_drops": (0.0, 2.5, 6.0, 9.0),
+        "wave_returns": (4.0, 3.0, 2.0, 1.0),
         "center_crest_x": (-6.0, 9.0, 32.0),
         "center_crest_back": (65.0, 83.0, 102.0),
         "center_crest_up": 17.0,
@@ -46,6 +51,37 @@ PRESETS = {
 }
 
 smooth = scalp.smooth
+
+
+def _divided_sweep(paths, x, back, t, controls=None):
+    """Shape the forelock as lifted, nested wave families with open returns."""
+    if controls is None:
+        controls = PRESETS[COMMANDER]
+    centers, spans, lift_amounts, drop_amounts, return_amounts = (
+        np.asarray(controls['wave_' + name], dtype=float)
+        for name in ('centers', 'spans', 'lifts', 'drops', 'returns')
+    )
+    family = np.exp(-0.5 * ((x[:, None] - centers[None, :]) / spans[None, :]) ** 2)
+    family /= np.maximum(family.sum(axis=1, keepdims=True), 1e-12)
+    front_gate = smooth((back - 63.0) / 13.0) * smooth((104.0 - back) / 15.0)
+    # The middle forehead is intentionally left open; bands end before the
+    # central crest rather than filling the hairline with a continuous cap.
+    aperture = 1.0 - 0.98 * np.exp(-0.5 * ((x + 7.0) / 6.5) ** 2)
+    left_wave_gate = smooth((-x - 8.0) / 5.0)
+    family *= front_gate[:, None] * aperture[:, None] * left_wave_gate[:, None]
+    phase = 0.22 * x + 0.16 * back
+    v = t.reshape(1, -1)
+    rise = np.sin(np.pi * np.clip(v, 0.0, 1.0))
+    wave_phase = phase[:, None] + np.linspace(0., 2.8, len(centers))[None, :]
+    lateral = np.sum(family[:, None, :] * (
+        7.0 * np.sin(2.0 * np.pi * v[:, :, None] + wave_phase[:, None, :])
+        * rise[:, :, None]
+        + return_amounts[None, None, :] * smooth((v[:, :, None] - 0.72) / 0.28)
+    ), axis=2)
+    lift = np.sum(family * lift_amounts[None, :], axis=1)
+    drop = np.sum(family * drop_amounts[None, :], axis=1)
+    paths[:, :, 0] += lateral
+    paths[:, :, 1] += lift[:, None] * rise - drop[:, None] * smooth((v - 0.55) / 0.45)
 
 
 def _unit(vector):
@@ -298,6 +334,7 @@ def _cohere_temple_tips(bundle, controls=None):
     arc[:, :, 1] += (3.4 * leader)[:, None] * arc_wave
     arc[:, :, 1] -= (.30 * descent)[:, None] * smooth((v-.38)/.42) * (1.-smooth((v-.81)/.19))
     arc[:, :, 2] += (2.3 * group)[:, None] * np.sin(np.pi*v)**2
+    _divided_sweep(arc, x, back, v[0], controls)
     blend = field[ids, None, None]
     bundle['width'][ids] *= 1. + .45 * gate * field[ids]
     bundle['shade'][ids] *= 1. + .20 * leader * field[ids]
