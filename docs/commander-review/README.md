@@ -1,6 +1,6 @@
 # Commander review: can this fold open into speech?
 
-The motion trials below use earlier geometry. For the later static portraits, see the [Carriage views](portrait.md) and the [fitting guide and blind comparisons through Cypress](fitting.md). Cypress remains a private checkpoint.
+**[Compare Cypress with Carriage](cypress.md)** in six views. The [fitting guide](fitting.md) covers the ear, jaw, neck and hair changes. The motion trials below use earlier geometry.
 
 <a name="mhr"></a>
 

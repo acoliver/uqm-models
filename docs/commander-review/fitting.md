@@ -1,6 +1,6 @@
 # Fit and review the Commander portrait
 
-Start each fit from [Carriage](portrait.md). Use Yarrow as the visual control. Cypress (`3618361`) is a private static checkpoint: both reviewers saw a smoother neck and better integrated ears in the rear view. They differed on hair movement. The [motion trials](README.md#mhr) use earlier geometry.
+Start each fit from [Carriage](portrait.md). Use Yarrow as the visual control. Cypress (`3618361`) is a static checkpoint with [stills shared for review](cypress.md). Both reviewers saw a smoother neck and better integrated ears in the rear view. They differed on hair movement. The underlying study and rig evidence remain private; this portrait is not a game replacement. The [motion trials](README.md#mhr) use earlier geometry.
 
 ## Run the 101 portable tests
 
@@ -136,7 +136,7 @@ Private `cache/cypress-provenance.log` records 97,688 generated, 1,976 rejected 
 
 The full blind review timed out. Two narrower reviews followed. The reviewer with sheets and native front/turn views narrowly favored Cypress in front, turn, rear and overall, tied profile and pose, and preferred Yarrow’s hair movement. The native profile/rear/pose reviewer gave Cypress slight edges in profile and rear, Yarrow a slight edge in pose, and called it nearly even overall.
 
-Both recognized the Commander. Remaining concerns are the heavy angular chin, stern expression, simplified ear and lobe, bulky posterior, nape streaks and missing raised, irregular sweep. These static checks establish neither animation nor export readiness. Keep Cypress private; a blind preference gives no release approval.
+Both recognized the Commander. Remaining concerns are the heavy angular chin, stern expression, simplified ear and lobe, bulky posterior, nape streaks and missing raised, irregular sweep. These static checks establish neither animation nor export readiness. The stills are shared for review; a blind preference gives no release approval.
 
 ## Design references
 
