@@ -14,6 +14,7 @@ class CervicalFieldTests(unittest.TestCase):
         self.assertEqual(COMMANDER.mastoid, (66.0, 1531.0, 25.0))
         self.assertLess(COMMANDER.sternoclavicular[1], COMMANDER.mastoid[1])
         self.assertEqual(COMMANDER.sternoclavicular, (34.0, 1455.0, 9.0))
+        self.assertTrue(COMMANDER.jaw_section_profile)
         self.assertEqual(COMMANDER.jaw_corner, (61.0, 1540.0, 69.0))
 
     def test_coupled_section_field_widens_neck_and_tapers_anterior_jaw(self):
@@ -50,6 +51,64 @@ class CervicalFieldTests(unittest.TestCase):
         self.assertGreater(dx[15],3.)
         self.assertLess(abs(np.diff(dx)).max(),.6)
         self.assertLess(dx.max(),9.)
+
+    def test_shoulderward_insertion_is_broad_and_does_not_peak_at_1515(self):
+        ys = np.array([1495., 1502., 1508., 1512., 1515., 1518., 1522.])
+        points = np.column_stack((np.full_like(ys, 57.), ys, np.full_like(ys, 16.)))
+        dx = field(points)[1][:, 0]
+        self.assertGreater(dx[1], 0.0)
+        self.assertGreater(dx[2], dx[1])
+        self.assertGreaterEqual(dx[3], dx[2])
+        self.assertGreaterEqual(dx[4], dx[3])
+        self.assertGreaterEqual(dx[5], dx[4])
+        self.assertLessEqual(dx[4] - dx[3], 0.35)
+
+    def test_lateral_gonion_taper_does_not_move_midline_or_chin(self):
+        points = np.array([[61., 1544., 62.], [-61., 1544., 62.],
+                           [0., 1544., 62.], [0., 1534., 20.]])
+        active, delta = field(points)
+        self.assertTrue(active[:2].all())
+        self.assertLess(delta[0, 0], 0.0)
+        self.assertGreater(delta[1, 0], 0.0)
+        np.testing.assert_array_equal(delta[2:], 0.0)
+
+    def test_jaw_reduction_reaches_lateral_ramus_across_relaxed_section(self):
+        ys = np.array([1535., 1540., 1550., 1560.])
+        zs = np.array([35., 45., 55., 65.])
+        points = np.array([[side * 61., y, z]
+                           for side in (-1., 1.) for y in ys for z in zs])
+        active, delta = field(points)
+        self.assertTrue(active.all())
+        right_reduction = -delta[len(points) // 2:, 0].reshape(len(ys), len(zs))
+        left_reduction = delta[:len(points) // 2, 0].reshape(len(ys), len(zs))
+        np.testing.assert_allclose(right_reduction, left_reduction, atol=1e-12)
+        self.assertGreater(right_reduction[1, 1], 1.5)
+        self.assertGreater(right_reduction[2, 1], 3.5)
+        self.assertGreater(right_reduction[3, 1], 0.0)
+        self.assertLess(np.max(np.abs(np.diff(right_reduction, axis=0))), 4.2)
+        self.assertLess(np.max(np.abs(np.diff(right_reduction, axis=1))), 5.0)
+
+    def test_jaw_reduction_is_profile_parameterized_and_preserves_guard(self):
+        points = np.array([[61., 1550., 45.], [40., 1520., 45.],
+                           [0., 1550., 45.], [61., 1550., 110.]])
+        _, normal = field(points)
+        _, disabled = field(points, Profile(jaw_taper=0.0))
+        self.assertLess(normal[0, 0], 0.0)
+        np.testing.assert_array_equal(disabled, np.zeros_like(disabled))
+        np.testing.assert_array_equal(normal[1:], 0.0)
+
+    def test_jaw_corner_anchors_smooth_depth_taper_through_z96(self):
+        points = np.array([[53., 1540., z] for z in (60., 69., 75., 84., 92., 96., 100.)])
+        active, delta = field(points)
+        self.assertTrue(active[:5].all())
+        self.assertFalse(active[5:].any())
+        self.assertLess(delta[2, 0], -2.0)
+        self.assertLess(delta[4, 0], 0.0)
+        self.assertAlmostEqual(delta[5, 0], 0.0, places=12)
+        self.assertAlmostEqual(delta[6, 0], 0.0, places=12)
+        moved = Profile(jaw_corner=(61.0, 1544.0, 77.0))
+        moved_delta = field(points, moved)[1]
+        self.assertFalse(np.allclose(delta, moved_delta))
 
     def test_section_profile_is_smooth_and_bilateral(self):
         y = np.linspace(1510.0, 1545.0, 71)

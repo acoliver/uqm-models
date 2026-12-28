@@ -15,6 +15,7 @@ class PinnaTests(unittest.TestCase):
         self.assertIsInstance(landmarks, pinna.EarLandmarks)
         with self.assertRaises(FrozenInstanceError):
             landmarks.center_y = 1600
+        self.assertEqual(landmarks.outer_helix_inset, (2.5, 3.0))
         self.assertAlmostEqual(landmarks.center_y, 1606)
         self.assertGreater(landmarks.height_scale, 0)
         self.assertNotEqual(landmarks.tilt_degrees, 0)
@@ -70,6 +71,38 @@ class PinnaTests(unittest.TestCase):
         _, landmarks_delta = pinna.field(landmarks)
         self.assertGreater(landmarks_delta[0, 0], 0.5)
         self.assertLess(landmarks_delta[1, 0], -0.25)
+
+    def test_rim_and_lobule_recline_without_reducing_lobe_drop(self):
+        landmarks = pinna.DEFAULT
+        rim = np.array([[78., landmarks.center_y, landmarks.center_z + 16.]])
+        _, rim_delta = pinna.field(rim, landmarks)
+        self.assertLess(rim_delta[0, 0], -0.4)
+        self.assertGreater(rim_delta[0, 0], -0.9)
+
+        lobe = np.array([[83., 1580., 18.], [83., 1594., 26.]])
+        _, lobe_delta = pinna.field(lobe, landmarks)
+        self.assertLess(lobe_delta[0, 0], 0.8)
+        self.assertGreater(lobe_delta[0, 0], 0.3)
+        self.assertLess(lobe_delta[0, 1], 0.0)
+        self.assertGreater(lobe_delta[1, 1], lobe_delta[0, 1] + 1.0)
+
+    def test_outer_helix_set_is_bilateral_parameterized_and_local(self):
+        points = np.array([[87., 1606., 34.], [-87., 1606., 34.],
+                           [87., 1580., 18.], [87., 1606., 18.]])
+        _, delta = pinna.field(points)
+        self.assertLess(delta[0, 0], -1.0)
+        self.assertGreater(delta[1, 0], 1.0)
+        self.assertNotAlmostEqual(abs(delta[0, 0]), abs(delta[1, 0]), places=2)
+        adjusted = replace(pinna.DEFAULT, outer_helix_inset=(1.0, 1.0))
+        _, adjusted_delta = pinna.field(points, adjusted)
+        self.assertAlmostEqual(delta[2, 0], adjusted_delta[2, 0], places=12)
+        self.assertGreater(abs(delta[0, 0]), abs(adjusted_delta[0, 0]))
+
+    def test_lobe_lower_gate_tracks_lateral_center_z(self):
+        landmarks = replace(pinna.DEFAULT, center_z=30.)
+        points = np.array([[83., 1580., 18.], [83., 1580., 38.]])
+        _, delta = pinna.field(points, landmarks)
+        self.assertGreater(delta[0, 1], delta[1, 1])
 
     def test_fold_shading_changes_front_cartilage_but_not_backside_or_unrelated_points(self):
         p = np.array([[72., 1610., 18.], [72., 1600., 22.],

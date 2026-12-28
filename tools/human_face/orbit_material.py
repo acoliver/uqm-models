@@ -95,6 +95,10 @@ class Portrait:
         cool_bounce=rim_zone*smooth((x-36)/12)*grazing*face_rim
         warm_edge=edge*grazing*smooth((-x-20)/10)
         diffuse=(.43+.61*light+.197*fill)
+        if self.ear is not None:
+            face_light=smooth((y-1492)/38)*smooth((z-18)/54)*smooth((86-a)/17)
+            softened=.54+.46*light+.17*fill
+            diffuse+=.25*face_light*(softened-diffuse)
         body=smooth((1485-y)/90)
         arm=smooth((z-145)/65)*body
         sun=g(y-1410,90)*smooth((a-62)/110)+.8*g(y-1280,55)*smooth((a-126)/80)

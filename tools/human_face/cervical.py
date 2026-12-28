@@ -11,13 +11,18 @@ class Profile:
 
     mastoid: tuple = (66.0, 1531.0, 25.0)
     sternoclavicular: tuple = (34.0, 1455.0, 9.0)
-    jaw_corner: tuple = (61.0, 1540.0, 69.0)
     section_profile: tuple = (
-        (1495.0, 0.00), (1510.0, 0.78), (1518.0, 0.76),
-        (1530.0, 1.00), (1540.0, 0.68), (1555.0, 0.00),
+        (1495.0, 0.00), (1502.0, 0.34), (1510.0, 0.57),
+        (1516.0, 0.66), (1522.0, 0.79), (1530.0, 1.00),
+        (1540.0, 0.68), (1555.0, 0.00),
+    )
+    jaw_section_profile: tuple = (
+        (1520.0, 0.00), (1530.0, 1.20), (1540.0, 1.50),
+        (1550.0, 0.80), (1560.0, 0.62), (1565.0, 0.00),
     )
     neck_width: float = 6.8
-    jaw_taper: float = 4.1
+    jaw_taper: float = 5.3
+    jaw_corner: tuple = (61.0, 1540.0, 69.0)
 
 
 COMMANDER = Profile()
@@ -76,13 +81,23 @@ def field(vertices, profile=COMMANDER):
     neck_depth *= _smooth((z + 38.0) / 27.0) * _smooth((43.0 - z) / 14.0)
     neck = profile.neck_width * normalized_width * neck_side * neck_depth
 
+    jaw_sections = np.asarray(profile.jaw_section_profile, dtype=np.float64)
+    if (jaw_sections.ndim != 2 or jaw_sections.shape[1] != 2
+            or len(jaw_sections) < 2 or not np.isfinite(jaw_sections).all()
+            or np.any(np.diff(jaw_sections[:, 0]) <= 0.0)):
+        raise ValueError("jaw_section_profile must contain finite, increasing (y, weight) stations")
+    jaw_stations, jaw_weights = jaw_sections.T
+    if jaw_weights[0] != 0 or jaw_weights[-1] != 0 or np.any(jaw_weights < 0):
+        raise ValueError("nonnegative jaw weights must taper to zero at both ends")
     corner_x, corner_y, corner_z = profile.jaw_corner
-    jaw_y = _smooth((y - 1518.0) / 7.0) * _smooth((1565.0 - y) / 10.0)
-    jaw_side = _smooth((side - 28.0) / 9.0) * _smooth((75.0 - side) / 10.0)
-    jaw_depth = _smooth((z - 55.0) / 9.0)
-    jaw_corner = _band(side - corner_x, 19.0) * _band(y - corner_y, 20.0)
-    jaw_corner *= _band(z - corner_z, 25.0)
-    taper = profile.jaw_taper * jaw_y * jaw_side * jaw_depth * jaw_corner
+    jaw_y_stations = jaw_stations + (corner_y - 1540.0)
+    jaw_y = PchipInterpolator(jaw_y_stations, jaw_weights)(
+        np.clip(y, jaw_y_stations[0], jaw_y_stations[-1]))
+    jaw_side = _smooth((side - (corner_x - 26.0)) / 8.0)
+    jaw_side *= _smooth(((corner_x + 17.0) - side) / 12.0)
+    jaw_depth = _smooth((z - (corner_z - 41.0)) / 10.0)
+    jaw_depth *= _smooth((corner_z + 27.0 - z) / 27.0)
+    taper = profile.jaw_taper * jaw_y * jaw_side * jaw_depth
 
     displacement = np.zeros_like(vertices)
     displacement[:, 0] = np.sign(x) * (neck - taper)
@@ -91,8 +106,7 @@ def field(vertices, profile=COMMANDER):
     displacement[:, 2] = -0.12 * neck * along
 
     neck_active = (normalized_width > 1e-5) & (neck_side > 1e-5) & (neck_depth > 1e-5)
-    jaw_active = ((jaw_y > 1e-5) & (jaw_side > 1e-5)
-                  & (jaw_depth > 1e-5) & (z > 55.0))
+    jaw_active = (taper > 1e-5) & (profile.jaw_taper > 0.0)
     active = neck_active | jaw_active
     displacement[~active] = 0.0
     return active, displacement

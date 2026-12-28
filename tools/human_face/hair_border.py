@@ -44,12 +44,14 @@ def flow(bundle, rim_height):
     band = ear_root * _smooth((roots[:, 1]-1639)/8) * _smooth((1672-roots[:, 1])/17)
     phase = .27 * root_z + .09 * roots[:, 1]
     fall = _smooth((t-.08)/.92)
-    end_z = root_z - 8 + 3*np.sin(phase)
-    rim = np.broadcast_to(rim_height(np.clip(end_z, 7, 29)), (count,))
+    end_z = np.clip(root_z - 8 + 3*np.sin(phase), 7.0, 29.0)
+    rim = np.broadcast_to(rim_height(end_z), (count,))
     if not np.isfinite(rim).all():
         raise ValueError("nonfinite ear height")
+    end_height = (rim + 4.3 + 2.1*np.sin(phase*1.7)
+                  + .7*np.sin(phase*.61 + .35*np.sin(phase)))
     end = np.column_stack((side[:,0]*(77.5+1.2*np.sin(phase)),
-                           rim+2.2+1.75*np.sin(phase*1.7), end_z))
+                           end_height, end_z))
     guide = roots[:,None] + (end-roots)[:,None]*fall[:,:,None]
     guide[:,:,0] += side * np.sin(np.pi*t)*3
     paths += band[:,None,None] * _smooth(t*3)[:,:,None] * (guide-paths)
@@ -64,17 +66,19 @@ def flow(bundle, rim_height):
     # Neighbouring front roots turn together. Vary the phase across the
     # hairline and along each lock, with a gentler return on the short side.
     x, y, z = roots.T
-    fringe = (_smooth((z - 58) / 20) * _smooth((52 - np.abs(x)) / 19)
+    fringe = (_smooth((z - 48) / 16) * _smooth((52 - np.abs(x)) / 19)
               * _smooth((y - 1632) / 18) * _smooth((1732 - y) / 38))[:, None]
-    phase = (.41 * x + .22 * z + .15 * y + .84 * np.sin(.26*x-.18*z))[:, None]
-    strand = .35 * np.sin((2.7*x + 1.95*z)[:, None])
-    phase += strand
-    bend = fringe * _smooth((t-.06)/.7)
-    crest = np.sin(phase + 5.1*t)
-    fan = np.cos(phase - .7) * _smooth((t-.48)/.52)
-    paths[:,:,0] += bend * (4.8*crest + 4.5*fan + 1.5*strand)
-    paths[:,:,1] += bend * (4.4*np.cos(phase + 4*t) - 3.6*fan + strand)
-    paths[:,:,2] += bend * (2.8*np.sin(phase + 3.8*t) + 2.5)
+    phase = (.31 * x + .19 * z + .12 * y + .72 * np.sin(.24 * x - .16 * z))[:, None]
+    # Preserve the integrated guide's lateral reach. The terminal fan
+    # varies by root location, with no common endpoint or tangent break.
+    bend = fringe * _smooth((t - .08) / .65)
+    arch = np.sin(np.pi * t)
+    fan = _smooth((t - .58) / .42)
+    broad = np.cos(phase + 4.2*t)
+    fine = np.sin((.75*x - .38*z)[:, None] + 2.3*t)
+    paths[:, :, 0] += bend * (6.5*broad + 2.*fine - 2.*fan)
+    paths[:, :, 1] += bend * (4.9*np.sin(phase + 2.8*t) + 1.4*fine + 2.*arch)
+    paths[:, :, 2] += bend * (2.5 + 2.4*np.cos(phase + 3.8*t))
 
     # Retain the groom's established hard silhouette limits through later
     # resampling and collision filtering.

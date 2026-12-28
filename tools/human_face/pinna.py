@@ -18,6 +18,7 @@ class EarLandmarks:
     height_scale: float = 1.0
     tilt_degrees: float = 7.0
     helix_roll: float = 0.16
+    outer_helix_inset: tuple = (2.5, 3.0)
 
 
 DEFAULT = EarLandmarks()
@@ -51,10 +52,12 @@ def _cartilage_height(u, w, landmarks):
     helix *= _smooth((1.12 - radial) / 0.20)
     # Roll the superior helix posteriorly without moving its attachment into the skull.
     helix *= 1.0 + landmarks.helix_roll * np.clip(u, -1.0, 1.0)
+    helix *= 1.0 - 0.78 * _gauss(u + 0.49, 0.13) * _gauss(w - 0.48, 0.15)
 
-    # Conchal floor, antihelix stem and its two separated crura.
+    # Conchal floor, asymmetrically curved antihelix stem and two crura.
     concha = -1.12 * _gauss(u + 0.06, 0.38) * _gauss(w - 0.01, 0.40)
-    stem = 1.45 * _gauss(w - (0.22 + 0.035 * u), 0.105) * _gauss(u + 0.15, 0.62)
+    stem_curve = 0.22 + 0.035 * u + 0.055 * u ** 2 + 0.025 * u ** 3
+    stem = 1.45 * _gauss(w - stem_curve, 0.105) * _gauss(u + 0.15, 0.62)
     split = _smooth((u - 0.02) / 0.32)
     crus_a = 1.18 * _gauss(w - (0.42 - 0.60 * (u - 0.04)), 0.095)
     crus_a *= _gauss(u - 0.48, 0.38) * split
@@ -113,18 +116,23 @@ def field(v, landmarks=DEFAULT):
     profile = _cartilage_height(u, w, landmarks) * landmarks.height_scale
     # Taper the vertical/lateral plate edges and leave the far side unmodified.
     profile *= gate
+    rim_recline = 2.5 * gate * _gauss(np.sqrt(u * u + w * w) - 0.88, 0.28)
     displacement = np.zeros_like(v)
-    displacement[:, 0] = np.sign(x) * profile
+    displacement[:, 0] = np.sign(x) * (profile - rim_recline)
+    rim_set = _smooth((side - 79.0) / 3.0) * _smooth((landmarks.outer_x + 2.0 - side) / 4.0)
+    rim_set *= _smooth((np.sqrt(u * u + w * w) - 0.55) / 0.16) * _smooth((w - 0.55) / 0.20)
+    side_inset = np.where(x >= 0.0, landmarks.outer_helix_inset[0], landmarks.outer_helix_inset[1])
+    displacement[:, 0] -= np.sign(x) * side_inset * rim_set
     displacement[:, 1] = -0.24 * u * np.maximum(profile, 0.0) * gate
     displacement[:, 2] = 0.20 * w * np.maximum(profile, 0.0) * gate
     # The lower attachment rises into the cheek while the unsupported tip
     # hangs below it. The lobe extends beyond the cartilage footprint.
     lower = _gauss(y - landmarks.center_y + 28, 8) * _gauss(z - landmarks.center_z - 11, 11)
     lower *= _smooth((side - landmarks.inner_x) / 6) * _smooth((landmarks.outer_x-side)/8)
-    lower *= _smooth((y-landmarks.center_y+37)/6) * _smooth((landmarks.center_y+27-z)/6)
+    lower *= _smooth((y-landmarks.center_y+37)/6) * _smooth((landmarks.center_z+27-z)/6)
     tip = _smooth((side-landmarks.inner_x-8)/7)
     displacement[:, 1] += (3.9 - 8.4 * tip) * lower
-    displacement[:, 0] += np.sign(x) * (2.5 * tip - 1.25) * lower
+    displacement[:, 0] += np.sign(x) * (2.5 * tip - 1.25 - 2.0) * lower
     mask = ((side > landmarks.inner_x) & (side < landmarks.outer_x)
             & (y > landmarks.center_y - 31.0) & (y < landmarks.center_y + 31.0)
             & (z > landmarks.center_z - 22.0) & (z < landmarks.center_z + 22.0)

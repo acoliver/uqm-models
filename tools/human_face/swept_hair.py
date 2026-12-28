@@ -33,6 +33,9 @@ PRESETS = {
         "lift_crown": 13.2,
         "lift_side": 4.5,
         "lift_nape": 2.3,
+        # Chart station, span, descent, tip turn. The three crests overlap
+        # along the part and separate as they fall across the temple.
+        "forelock": ((-17., 45., 23., 5.), (-9., 50., 29., 8.), (-1., 42., 22., 4.)),
     },
 }
 
@@ -215,7 +218,7 @@ def _keep_above_scalp(bundle, field):
 
 
 
-def _cohere_temple_tips(bundle):
+def _cohere_temple_tips(bundle, controls=None):
     """Blend a turning front wave into the integrated scalp flow."""
     points = bundle["points"]
     x, back = scalp.chart(points[:, 0])[0].T
@@ -229,39 +232,35 @@ def _cohere_temple_tips(bundle):
     layer = bundle["layer"][ids].astype(np.float64)
     scatter = 2.0 * bundle["bc"][ids, 0] - .62
 
-    # A slowly varying ridge phase gives neighboring roots the same broad lift;
-    # the viewer-left side gets the single stronger, asymmetric crest.
-    ridge = np.sin(.105 * x + .047 * back + .35 * np.sin(.06 * back))
-    left_lift = smooth((-x - 3.0) / 32.0)
-    temple = smooth((9.0 - x) / 34.0)
-    crest = 18.0 + 3.0 * ridge + 4.0 * left_lift + 1.2 * layer
-    # Correlated neighboring roots form broad swept leaders. Their bending
-    # phase changes across the rise and temple, producing several interlocking
-    # locks instead of a single isolated hanging strand.
-    group_phase = (.12 * x + .075 * back + .8 * np.sin(.07 * x - .11 * back)
-                   + .28 * np.sin(.12 * x + .09 * back))
-    group = np.sin(group_phase)
-    leader = np.cos(group_phase + .42 * np.sin(.06 * back))
-    fall = -10.5 - 2.0 * temple + 1.8 * group + 1.1 * np.cos(phase)
-    pitch = -22.0 - 5.0 * ridge - 2.8 * left_lift - 1.2 * layer + 1.2 * scatter
-    hero_lock = np.exp(-.5 * ((x + 8.5) / 7.0) ** 2
-                       - .5 * ((back - 87.0) / 8.2) ** 2)
-    fall -= 20.0 * hero_lock
-    pitch -= 42.0 * hero_lock
+    if controls is None:
+        controls = PRESETS[COMMANDER]
+    left_lift = smooth((-x - 3.) / 32.)
+    temple = smooth((9. - x) / 34.)
+    station, span, drop, turn = np.asarray(controls['forelock'], dtype=float).T
+    # Part-relative distance groups roots independently of triangle IDs.
+    across = x + 2.4 * np.sin(.26 * back + .19 * x)
+    weights = np.exp(-.5 * ((across[:, None] - station) / 3.2) ** 2)
+    weights /= np.maximum(weights.sum(axis=1, keepdims=True), 1.e-12)
+    gate = smooth((back - 68.) / 15.) * smooth((103. - back) / 12.)
+    gate *= smooth((x + 32.) / 14.) * smooth((13. - x) / 12.)
+    leader = np.cos(.28 * x + .21 * back + .52 * np.sin(.26*x - .15*back))
+    group = np.sin(.35 * x - .32 * back + .22 * phase)
+    reach = (weights @ span + 3.2 * group + scatter) * gate
+    descent = (weights @ drop + 3.8 * leader + scatter) * gate
+    curl = weights @ turn * gate
+    crest = 18. + 3. * left_lift + 1.2 * layer + 3. * leader
     end = roots + np.column_stack((
-        pitch + 1.5 * group,
-        fall,
-        8.8 + 4.0 * np.sin(phase - .85) + 2.4 * ridge + scatter + 2.5 * group,
+        -21. - 3.*left_lift + 2.*group - (reach - gate * 21.),
+        -10.5 - 1.2*temple + 1.8*group - (descent - gate * 10.),
+        10. + 3. * np.sin(phase - .85) + 2.4 * leader + scatter,
     ))
     control_a = roots + np.column_stack((
-        -5.0 - 1.4 * left_lift - 1.2 * group + 9.0 * hero_lock,
-        crest + 1.2 * group,
-        16.8 + 2.0 * np.sin(phase),
+        -5. + 1.3 * curl - 1.5 * group, crest + 1.2 * group,
+        17. + 2. * np.sin(phase),
     ))
     control_b = roots + np.column_stack((
-        -14.0 - 2.0 * left_lift - 2.0 * group - 17.0 * hero_lock,
-        crest * .86 + .8 * group - 8.0 * hero_lock,
-        18.2 + 2.0 * np.sin(phase - .45),
+        -14. + .09 * reach - 2. * group, crest * .8 - .33 * descent,
+        18. + 2. * np.sin(phase - .45),
     ))
     t = np.linspace(0.0, 1.0, points.shape[1], dtype=np.float64)[None, :, None]
     one_minus_t = 1.0 - t
@@ -273,23 +272,15 @@ def _cohere_temple_tips(bundle):
     # A phase shared by neighbouring roots keeps the bends in broad families.
     v = t[0,:,0][None,:]
     outer = smooth((-x-10.)/16.) * smooth((back-54.)/16.)
-    sweep = v + .052 * leader[:,None] * np.sin(np.pi*v)
-    undulation = np.sin(2*np.pi*sweep)*np.sin(np.pi*v)
-    arc[:,:,0] += (2.0+8.2*outer+7.0*hero_lock)[:,None]*undulation
-    arc[:,:,0] += (3.8*hero_lock)[:,None]*np.sin(np.pi*v)**2
-    arc[:,:,1] += (3.4*leader)[:,None]*undulation - (9.0*hero_lock)[:,None]*smooth((v-.38)/.42)*(1.-smooth((v-.81)/.19))
-    # A few phase-locked dips thicken the short lower sweep without dragging
-    # every neighboring lock into the same diagonal fringe. The narrow gaps
-    # leave irregular breaks before the tips turn outward.
-    dip_zone = smooth((v - .52) / .09) * (1.0 - smooth((v - .83) / .10))
-    dip_phase = .19 * x + .13 * back + .7 * np.sin(.11 * x - .08 * back)
-    dip_lock = .56 + .44 * np.sin((dip_phase + .45 * leader)[:, None] + 2.3 * v)
-    dip_break = .72 + .28 * np.sin((.31 * x - .17 * back)[:, None] + 5.0 * v)
-    arc[:, :, 1] += 5.2 * dip_lock * dip_break * dip_zone
-    arc[:,:,2] += (2.3*group)[:,None]*np.sin(np.pi*v)**2
+    sweep = v + .08 * leader[:, None] * np.sin(np.pi*v)
+    arc_wave = np.sin(2*np.pi*sweep) * np.sin(np.pi*v)
+    arc[:, :, 0] += (2. + 8.2*outer + curl)[:, None] * arc_wave
+    arc[:, :, 1] += (3.4 * leader)[:, None] * arc_wave
+    arc[:, :, 1] -= (.30 * descent)[:, None] * smooth((v-.38)/.42) * (1.-smooth((v-.81)/.19))
+    arc[:, :, 2] += (2.3 * group)[:, None] * np.sin(np.pi*v)**2
     blend = field[ids, None, None]
-    bundle['width'][ids] *= 1.+1.2*hero_lock*field[ids]
-    bundle['shade'][ids] *= 1.+.16*leader*field[ids]
+    bundle['width'][ids] *= 1. + .45 * gate * field[ids]
+    bundle['shade'][ids] *= 1. + .20 * leader * field[ids]
     points[ids] += ((arc - points[ids]) * blend).astype(points.dtype)
     points[ids, 0] = roots.astype(points.dtype)
 
@@ -386,7 +377,7 @@ def style(mesh: Path, rate=1.0, *, preset=COMMANDER, ear=None):
                _build_layer(tips, scalp.chart(tips["p"])[0], field, controls, rng, 2)]
     for i,bundle in enumerate(bundles):
         group_waves(bundle, [3.9,7.8,4.0][i], [.34,.50,.20][i])
-        _cohere_temple_tips(bundle)
+        _cohere_temple_tips(bundle, controls)
         _keep_above_scalp(bundle, field)
         if ear is not None:
             from . import hair_border, pinna
