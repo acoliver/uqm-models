@@ -28,6 +28,7 @@ class EarLandmarks:
     lobe_tip_drop: float = 4.2
     helix_top_rounding: float = 0.18
     crus_extent: float = 0.62
+    lobule_recess: float = 1.85
 
     @property
     def lobe_attachment_y(self):
@@ -180,11 +181,20 @@ def field(v, landmarks=DEFAULT):
     rise = landmarks.lobe_attachment_rise * _smooth((landmarks.lobe_attachment_y - y) / 10.)
     displacement[:, 1] += (rise * (1. - lateral_tip) - landmarks.lobe_tip_drop * lateral_tip) * lower
     displacement[:, 0] += np.sign(x) * (2.5 * lateral_tip - 3.25) * lower
+    # The anterior bridge meets the cheek above and medial to the free edge.
+    # Blend across the junction while leaving the back of the lobe in place.
+    bridge = _gauss(y - landmarks.lobe_tip_y + 3., 6.)
+    bridge *= _smooth((16. - np.abs(y - landmarks.lobe_tip_y + 3.)) / 6.)
+    bridge *= _smooth((side - landmarks.inner_x - 2.) / 6.) * _smooth((landmarks.inner_x + 15. - side) / 5.)
+    bridge *= _smooth((z - landmarks.center_z - 10.) / 6.) * _smooth((landmarks.center_z + 25. - z) / 7.)
+    recess = np.clip(landmarks.lobule_recess, 0., 2.5) * bridge
+    displacement[:, 0] -= np.sign(x) * .65 * recess
+    displacement[:, 1] += recess
     mask = ((side > landmarks.inner_x) & (side < landmarks.outer_x)
             & (y > landmarks.center_y - 31.0) & (y < landmarks.center_y + 31.0)
             & (z > landmarks.center_z - 22.0) & (z < landmarks.center_z + 22.0)
             & (gate > 1e-5))
-    mask |= (lower > .001) | (recline > .001)
+    mask |= (lower > .001) | (recline > .001) | (recess > .001)
     displacement[~mask] = 0.0
     return mask, displacement
 
