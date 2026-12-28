@@ -1,6 +1,6 @@
 # Commander review: can this fold open into speech?
 
-**Static portrait studies:** [landmark method](landmarks.md) · [Fir review and repeatable checks](fir.md) · [Larch comparison and material settings](larch.md) · [Poplar hair and expression](poplar.md) · [Rowan temple and likeness](rowan.md).
+**Static portrait studies:** [landmark method](landmarks.md) · [Fir review and repeatable checks](fir.md) · [Larch comparison and material settings](larch.md) · [Poplar hair and expression](poplar.md) · [Rowan temple and likeness](rowan.md) · [Tern gaze, forelock and neck](tern.md).
 **[Compare Cypress with Carriage](cypress.md)** in six views. The [fitting guide](fitting.md) covers the ear, jaw, neck and hair changes. The motion trials below use earlier geometry.
 
 <a name="mhr"></a>
