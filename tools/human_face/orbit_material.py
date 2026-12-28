@@ -70,6 +70,26 @@ def anatomical_eye_uv(p, yaw=0.0):
     return uv
 
 @dataclass(frozen=True)
+class Expression:
+    """Small expression offsets in mesh millimetres and restrained material weights."""
+    aperture_increase_mm: float = 0.0
+    mouth_corner_lift_mm: float = 0.0
+    inner_brow_lowering_mm: float = 0.0
+    under_eye_fill: float = 0.0
+    chin_moderation: float = 0.0
+
+
+NEUTRAL_EXPRESSION = Expression()
+COMMANDER_EXPRESSION = Expression(
+    aperture_increase_mm=1.55,
+    mouth_corner_lift_mm=1.95,
+    inner_brow_lowering_mm=1.25,
+    under_eye_fill=0.55,
+    chin_moderation=0.30,
+)
+
+
+@dataclass(frozen=True)
 class Portrait:
     """Inject detail(points), noise(x,y,z,scale,seed), sample(image,uv) and the two RGB maps."""
     detail: Callable
@@ -78,6 +98,7 @@ class Portrait:
     reference: np.ndarray
     low: np.ndarray
     ear: object = None
+    expression: Expression = NEUTRAL_EXPRESSION
 
     def surface(self,p,n,ao,yaw=0.):
         x,y,z=p.T
@@ -140,6 +161,7 @@ class Portrait:
         bounce=face*(.19+.81*sat(1-light*1.35))*(.42+.58*sat(.5-n[:,1]))
         rgb+=bounce[:,None]*[20,11,7]
         rgb=np.where(face[:,None]>0,np.minimum(rgb,250.0),rgb)
+        rgb=self._expression_material(p,rgb,yaw)
         # Keep the existing scalar-power precision for skin outside the face.
         power=np.asarray(ao)[:,None]**.88
         rgb*=np.where(face[:,None]>0, np.asarray(ao)[:,None]**(.88-.30*face[:,None]), power)
@@ -147,6 +169,54 @@ class Portrait:
             from . import pinna
             return pinna.shade(p,n,np.clip(rgb,0,255.-3.*(wrap>0)[:,None]), yaw=yaw, landmarks=self.ear)
         return auricle.shade(p,n,np.clip(rgb,0,255.-3.*(wrap>0)[:,None]))
+
+    def _expression_material(self,p,rgb,yaw):
+        expression=self.expression
+        if expression.under_eye_fill == 0.0 and expression.chin_moderation == 0.0:
+            return rgb
+        x,y,z=p.T;a=np.abs(x)
+        front=smooth((y-1492.)/38.)*smooth((z-18.)/54.)*smooth((86.-a)/17.)
+        front*=smooth((55.-abs(float(yaw)))/15.)
+        if expression.under_eye_fill != 0.0:
+            under=oval(a,y,32.,1608.,19.,12.)
+            amount=np.clip(expression.under_eye_fill,0.,1.)*front*under
+            rgb=rgb+amount[:,None]*(np.array([164.,103.,76.])-rgb)*.16
+        if expression.chin_moderation != 0.0:
+            chin=smooth((1548.-y)/12.)*smooth((y-1498.)/18.)
+            chin*=g(a,37.)*smooth((z-75.)/34.)
+            moderation=np.clip(expression.chin_moderation,0.,1.)*front*chin
+            rgb=rgb+moderation[:,None]*np.array([4.,3.,2.])
+        return rgb
+
+    def _expression_uv(self,p,uv,visible,yaw):
+        expression=self.expression
+        if expression == NEUTRAL_EXPRESSION:
+            return uv
+        x,y,z=p.T;a=np.abs(x)
+        frontal=smooth((55.-abs(float(yaw)))/15.)
+        eye_side=-np.sign(yaw) if yaw else 0.
+        eye_facing=1.-smooth((abs(yaw)-25.)/25.)*smooth((3.-x*eye_side)/8.)
+        eye_valid=visible*frontal*eye_facing
+        source=np.zeros(len(p),dtype=float)
+        if expression.aperture_increase_mm != 0.0:
+            aperture=oval(a,y,32.,1625.,20.,11.)*smooth((z-75.)/18.)
+            delta=-np.tanh((y-1625.)/3.)*np.clip(expression.aperture_increase_mm,-3.,3.)*.5
+            source+=delta*aperture*eye_valid
+        if expression.inner_brow_lowering_mm != 0.0:
+            inner=oval(a,y,12.,1640.,12.,8.)*smooth((z-75.)/18.)
+            source+=np.clip(expression.inner_brow_lowering_mm,-3.,3.)*inner*eye_valid
+        if expression.mouth_corner_lift_mm != 0.0:
+            corner=smooth((a-10.)/5.)*smooth((31.-a)/7.)*g(y-1554.,7.)
+            corner*=smooth((z-72.)/22.)*frontal*visible
+            source-=np.clip(expression.mouth_corner_lift_mm,-3.,3.)*corner
+        if not np.any(source):
+            return uv
+        displaced=p.copy()
+        displaced[:,1]+=source
+        # Use only the vertical component. Registration also scales x with height.
+        result=uv.copy()
+        result[:,1]+=register(displaced)[:,1]-register(p)[:,1]
+        return result
 
     def shade(self,p,n,ao,d,yaw=0.0):
         rgb=self.surface(p,n,ao,yaw)
@@ -161,6 +231,7 @@ class Portrait:
             uv[:,1]-=.28*(1-.78*oblique)*(y-1625)*lid
             near=d[np.rint(696+4*(1598-y)).astype(int),np.rint(580+4*x).astype(int)]
             vis=smooth((z-near+2)/2.5)
+            uv=self._expression_uv(q,uv,vis,yaw)
             front=smooth((z-58)/40)*vis
             eye=oval(a,y,32,1625,18+5*oblique,8.8+1.2*oblique);iris=oval(a,y,32,1625,6.7,4.9)
             brow=oval(a,y,32,1640,22,6.9)
@@ -218,6 +289,7 @@ class Portrait:
             grain=self.noise(x+.27*z,y-.20*x,z-.18*y,.74,83)
             fleck=sat((grain+.07)*1.6)**1.5
             amount=beard*(.115+.155*fleck)
+            amount*=1.-np.clip(self.expression.chin_moderation,0.,1.)*chin
             c+=amount[:,None]*([27,30,38]-c)
             c+=np.clip(residual,-30,20)*(front*beard*.38*smooth((z-82)/42))[:,None]
             # A long softbox grazes the cheek and upper neck. Normals are in
