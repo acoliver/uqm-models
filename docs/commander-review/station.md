@@ -1,8 +1,14 @@
 # Tern: Commander station dialogue
 
-[Wide shot](http://127.0.0.1:18742/commander-station-tern/index.html) · [Close-up](http://127.0.0.1:18742/commander-station-tern/index.html#close) · [Search 240 recordings](http://127.0.0.1:18742/commander-station-tern/index.html#station)
+[Wide shot](http://127.0.0.1:18742/commander-station-uniform/index.html) · [Close-up](http://127.0.0.1:18742/commander-station-uniform/index.html#close) · [Search 240 recordings](http://127.0.0.1:18742/commander-station-uniform/index.html#station)
 
-The two `GIVE_FUEL` views match the earlier mechanics clip: 182 frames at 24 fps, 1280 × 720. Pause on a closure, step a frame and switch views at the same time. The station tab loads the 144 MB reel once for seeking because the local server returns whole files even for range requests.
+The two `GIVE_FUEL` views match the earlier mechanics clip: 182 frames at 24 fps, 1280 × 720. Pause on a closure, step a frame and switch views at the same time. The station tab loads the 63.3 MB reel once for seeking because the local server returns whole files even for range requests.
+
+The [review directory](station/) includes the three selected MP4s, chapter data and player. After cloning, run `python3 -m http.server 8080 --bind 127.0.0.1 --directory docs/commander-review/station` from the repository root and visit `http://127.0.0.1:8080/`. The player fetches local media over HTTP. The raw game recordings and intermediate renders remain outside Git.
+
+## Uniform in the wide shot
+
+The [original sprite](../../characters/races/commander/sprite_4x.png) shows a dark belt with wide loops below the crossed arms. The [painting](../../characters/races/commander/hero.png) gives the buckle its rectangular outline and shows the trouser pockets. The first station crop ended above the waistband. The [station fit](../../tools/human_face/station_uniform.py) registers the painted hem, belt and trousers to the torso and softens the red reflection from the planet. This is a fixed-camera costume layer. The first 605 rows of the wide base are unchanged, and the close-up MP4 and chapter table match the prior cut byte for byte.
 
 ## How the recording drives the face
 
@@ -16,26 +22,33 @@ The aligner uses approximate pronunciations and expands numbers and ship referen
 
 ## Checks on the selected cut
 
-- `full/master.log`: 40,413 estimated phones. All 2,806 M, P and B targets reached zero aperture at the nearest anticipated frame. Each track ended at rest.
-- `full/result.json`: 88,355 decoded frames (1:01:21.458), all timestamps within 1 ms. Across 240 source waveforms, the lowest correlation was 0.99657 and all measured offsets were zero samples. This checks audio placement; individual phone times remain estimates.
-- Each chapter had measurable mouth motion. Mean absolute changes between frames were below 0.001 gray levels for the arms and sampled background. `full/views.log` compares 132 decoded face patches against the animation controls, including every repaired line. Maximum mean absolute error: 2.73 levels or less on a 0–255 scale.
+- `uniform/station.log`: 40,413 estimated phones. All 2,806 M, P and B targets reached zero aperture at the nearest anticipated frame. Each track ended at rest.
+- `uniform/result.json`: 88,355 decoded frames (1:01:21.458), all timestamps within 1 ms. Across 240 source waveforms, the lowest correlation was 0.99479 and all measured offsets were zero samples. This checks audio placement; individual phone times remain estimates.
+- Each chapter had measurable mouth motion. Mean absolute changes between frames were below 0.001 gray levels for the arms and sampled background. `uniform/views.log` checks 132 decoded frames, including every repaired line. Maximum mean absolute errors on a 0–255 scale were 2.97 for the face and 2.02 for the uniform.
 
 ## Workstation replay
 
-Run from `scratch/human-lab/pose-system/repair/model-study/facet/radio` with the original checkout, Tern frames, oral meshes, local Ogg files and private Python 3.11 environment. Git holds the speech controls and tests. The workstation holds the drivers, aligned cues, FFmpeg 7.0.2, PocketSphinx 5.1.1, NumPy, SciPy, OpenCV and Numba. Use `full/review` for the selected files. `reel` and `delivery` contain earlier cuts.
+Run from `scratch/human-lab/pose-system/repair/model-study/facet/radio` with the original checkout, Tern frames, oral meshes, local Ogg files and private Python 3.11 environment. Git holds the speech controls and tests. The workstation holds the drivers, aligned cues, FFmpeg 7.0.2, PocketSphinx 5.1.1, NumPy, SciPy, OpenCV and Numba. The station reel uses H.264 CRF 19 with a maximum keyframe interval of 960 frames and 80 kb/s mono AAC. The short views retain the previous settings.
+
+The workstation keeps the original inputs and a second manifest for the uniform. Rebuild the wardrobe from the frozen base, compare it to the reviewed version and render into a fresh directory:
 
 ```sh
 set -e
 . ./env
+export PYTHONPATH="$PWD:$PYTHONPATH"
 sha256sum -c full/workflow.sha256
-NEW=full/replay-01
+sha256sum -c uniform/workflow.sha256
+NEW=uniform/replay-01
 mkdir "$NEW"
-"$P" -B -c 'import finish,sys; finish.verify(); finish.encode.main([sys.argv[1],"station"])' "$NEW"
+"$P" -B uniform/fit.py replay-01/base
+cmp "$NEW/base.png" uniform/after.png
+"$P" -B uniform/build.py "$NEW" pilot
+"$P" -B check_short.py "$NEW" pilot
+"$P" -B uniform/build.py "$NEW" station
 "$P" -B full/check.py "$NEW" full/selected.json "$NEW/check.json"
-"$P" -B encode.py "$NEW" pilot
 ```
 
 ## Reviewed video SHA-256
-- `full/review/station.mp4`: `67e1a7d845efd260bfddc216150de805d1b5e6194e4f235e30088e7a5b888171`
-- `full/review/close.mp4`: `7483ab1e286c0a348b4bb5c2a611d9e368f158ed518c84e34a633cd8a8813bc3`
-- `full/review/pilot.mp4`: `c8f66ce28a9ff8ded64191b94c1d0589469fd6ab6784f50e9fb5ebd067ed1200`
+- [close.mp4](station/close.mp4): `7483ab1e286c0a348b4bb5c2a611d9e368f158ed518c84e34a633cd8a8813bc3`
+- [pilot.mp4](station/pilot.mp4): `ec7f4cac69cb59353ef3b000c9dfaa636ceb58339a4c3650c8a06505a5f50e88`
+- [station.mp4](station/station.mp4): `3bd025ff594d80d51fd7d152c944a3c35780e95d380df49a92685bf4f93a6a6a`
