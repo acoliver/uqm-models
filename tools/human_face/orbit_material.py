@@ -3,6 +3,7 @@ from dataclasses import dataclass
 from typing import Callable
 
 import numpy as np
+from . import daylight as sky
 from . import auricle, mentalis, orbital_planes, portrait_grain
 
 
@@ -106,6 +107,7 @@ class Portrait:
     grain: float = 0.
     portrait_light: float = 0.
     weathering: float = 0.
+    daylight: sky.Light = sky.Light()
 
     def surface(self,p,n,ao,yaw=0.):
         n, cavity = mentalis.relief(p,n,yaw,self.chin)
@@ -351,5 +353,7 @@ class Portrait:
             if self.portrait_light:
                 from . import portrait_key
                 c=portrait_key.apply(q,normal,yaw,c,self.portrait_light)
+            if self.daylight != sky.Light():
+                c=sky.apply(q,normal,yaw,front,c,self.daylight)
             rgb[ids]=np.clip(c,0,255)
         return rgb
