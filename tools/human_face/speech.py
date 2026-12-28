@@ -21,12 +21,13 @@ _TARGETS = {
 _POSE = {key: value for keys, value in _TARGETS.items() for key in keys.split()}
 
 
-def gestures(phones, effort, fps=24):
+def gestures(phones, effort, fps=24, *, bridge_gaps=False):
     """Sample (ARPAbet, start, end) seconds with normalized per-frame effort.
 
     Average targets over adjacent phones with 25 ms anticipation. A short
     bilabial still gets a complete seal on the nearest frame. No resampling
-    of the audio is involved.
+    of the audio is involved. With bridge_gaps, sustained effort outside
+    the alignment drives a small jaw opening without guessing tongue shape.
     """
     effort = np.asarray(effort, dtype=float)
     if effort.ndim != 1 or not np.isfinite(effort).all() or not 0 < fps < np.inf:
@@ -38,9 +39,13 @@ def gestures(phones, effort, fps=24):
     weights = np.zeros(len(time))
     seal = np.zeros(len(time))
     out = np.zeros((len(time), 5))
+    if bridge_gaps:
+        uncovered = effort > .2
     for phone, a, b in phones:
         i, j = np.searchsorted(time, [a - .14, b + .14])
         t = time[i:j]
+        if bridge_gaps:
+            uncovered[i:j] &= (t < a - .04) | (t > b + .04)
         center = (a + b) * .5
         distance = np.maximum(0, np.abs(t - center) - .25 * (b - a))
         weight = np.exp(-.5 * (distance / .036) ** 2)
@@ -56,4 +61,14 @@ def gestures(phones, effort, fps=24):
     out *= np.minimum(1., 5 * power[:, None])
     out[:, 0] *= (.65 + .35 * power) * (1 - seal)
     out[:, 1:3] *= 1 - .7 * seal[:, None]
+    if bridge_gaps:
+        edges = np.flatnonzero(np.diff(np.r_[False, uncovered, False]))
+        for start, stop in edges.reshape(-1, 2):
+            if stop - start < max(3, .16 * fps):
+                continue
+            # Ease both boundaries and preserve any stronger adjacent vowel.
+            steps = np.arange(1, stop - start + 1)
+            ramp = np.minimum(1., np.minimum(steps, steps[::-1]) / (.1 * fps))
+            jaw = .36 * power[start:stop] * ramp * (1 - seal[start:stop])
+            out[start:stop, 0] = np.maximum(out[start:stop, 0], jaw)
     return np.clip(out, 0, 1)
