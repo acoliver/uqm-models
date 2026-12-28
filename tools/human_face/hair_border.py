@@ -73,11 +73,34 @@ def flow(bundle, rim_height):
     # Give the low occipital border a central point following the neck.
     nape = _smooth((-root_z-42)/15)*_smooth((46-np.abs(roots[:,0]))/40)
     nape *= _smooth((1615-roots[:,1])/36)
-    taper = nape[:,None] * (4.2+1.5*np.sin(roots[:,0]*.19+root_z*.08))[:,None] * t**2
+    nape_phase = .13 * roots[:, 0] + .11 * roots[:, 1] + .19 * root_z
+    lower_fade = 1. - .25*_smooth((t-.7)/.3)
+    taper = nape[:,None] * (4.2+1.5*np.sin(nape_phase))[:,None] * t**2 * lower_fade
+    nape_tip = nape[:,None] * _smooth((t-.08)/.3) * (1. - .55*_smooth((t-.7)/.3))
     paths[:,:,1] -= taper
     paths[:,:,2] += .32*taper
-
+    # Follow the rear wave in staggered, overlapping locks rather than ending
+    # every strand on the same horizontal line.
+    nape_sweep = (1.15*np.sin(nape_phase[:,None] + 2.8*t)
+                  + .45*np.sin((.21*roots[:, 0] - .17*roots[:, 1])[:,None] + 3.7*t))
+    paths[:,:,0] += nape_tip * nape_sweep
+    paths[:,:,2] += nape_tip * (.38*np.sin(nape_phase[:,None] + 3.2*t))
+    # Carry the crown's oblique flow through the short rear section. Curve
+    # around the skull rather than pushing tips through its lateral surface.
     x, y, z = roots.T
+    rear = _smooth((-z-37.)/20.) * _smooth((60.-abs(x))/24.)
+    rear *= _smooth((y-1565.)/28.) * _smooth((1645.-y)/26.)
+    active = rear > 0.
+    phase = .18*x[active,None] + .115*(y[active,None]-1600.) + .6*np.sin(.24*z[active,None])
+    arc = rear[active,None]*_smooth((t-.06)/.94)
+    sweep = arc*(-4.4 + 2.6*np.sin(phase + 2.1*t) + .85*np.sin(1.8*phase - 2.5*t))
+    angle = sweep/70.
+    px, _, pz = paths[active].transpose(2,0,1)
+    paths[active,:,0] = px*np.cos(angle) - pz*np.sin(angle)
+    paths[active,:,2] = pz*np.cos(angle) + px*np.sin(angle) - .85*arc
+    if 'width' in bundle:
+        bundle['width'] *= 1. - .18*nape + .30*rear
+
     # Feed the preauricular strip from the temple. Shorten the lowest hairs
     # while turning the upper ones down, avoiding a detached diagonal patch.
     edge = _smooth((abs(x)-60.)/6.) * _smooth((75.-abs(x))/5.)
@@ -93,7 +116,10 @@ def flow(bundle, rim_height):
     pull = edge[:,None]*_smooth((t-.06)/.5)
     paths += pull[:,:,None]*(stroke-paths)
     if 'width' in bundle:
-        bundle['width'] *= 1. + edge*(.47 - .58*progress)
+        upper_taper = (_smooth((np.abs(x)-60.)/6.) * _smooth((75.-np.abs(x))/5.)
+                       * _smooth((z-42.)/7.) * _smooth((69.-z)/9.)
+                       * _smooth((y-1625.)/20.) * _smooth((1675.-y)/18.))
+        bundle['width'] *= 1. + edge*(.47 - .58*progress) - .42*upper_taper
 
     # Stagger the temple tips as they meet the front roll.
     temple = _smooth((abs(x)-43.)/10.) * _smooth((73.-abs(x))/10.)

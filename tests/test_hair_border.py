@@ -206,6 +206,47 @@ class HairBorderTests(unittest.TestCase):
             self.assertLess(np.max(np.abs(paths[selected, -1, 0])), 74.0)
         self.assertFalse(np.allclose(paths[:, -1], paths[0, -1]))
 
+    def test_upper_preauricular_widths_blend_into_tapered_sideburn(self):
+        roots = [[side * 68.0, y, z]
+                 for side in (-1, 1)
+                 for y in (1638., 1644., 1650., 1655.)
+                 for z in (46., 52., 58., 64.)]
+        bundle = _bundle(roots)
+        bundle["width"] = np.full(len(roots), .08, dtype=np.float32)
+
+        flow(bundle, pinna.rim_height)
+
+        widths = bundle["width"].reshape(2, 4, 4)
+        self.assertLess(float(np.median(widths[:, 2:, :])), .08)
+        self.assertLess(float(np.median(widths[:, 3, :])),
+                        float(np.median(widths[:, :2, :])))
+        tips = bundle["points"][:, -1].reshape(2, 4, 4, 3)
+        for side in tips:
+            self.assertGreater(np.ptp(side[:, :, 1]), 1.0)
+            self.assertGreater(np.ptp(side[:, :, 2]), 1.0)
+        np.testing.assert_array_equal(bundle["points"][:, 0], np.asarray(roots, dtype=np.float32))
+
+    def test_nape_rear_wave_forms_slanted_interlocking_tips_with_short_fade(self):
+        roots = [[x, y, z]
+                 for x in (-40., -30., -20., -10., 0., 10., 20., 30., 40.)
+                 for y in (1570., 1580., 1590., 1600., 1610.)
+                 for z in (-72., -66., -60., -54.)]
+        bundle = _bundle(roots)
+        bundle["width"] = np.full(len(roots), .025, dtype=np.float32)
+        original = bundle["points"].copy()
+
+        flow(bundle, lambda z: 1635.0)
+
+        paths = bundle["points"]
+        np.testing.assert_array_equal(paths[:, 0], original[:, 0])
+        self.assertLess(float(np.median(bundle["width"])), .08)
+        nape = paths[:, -1] - original[:, -1]
+        self.assertGreater(np.ptp(nape[:, 0]), 1.0)
+        self.assertGreater(np.ptp(nape[:, 2]), 1.0)
+        self.assertGreater(np.ptp(paths[:, -1, 1]), 2.0)
+        self.assertLess(float(np.median(np.linalg.norm(nape, axis=1))), 7.0)
+        self.assertLess(float(np.max(np.abs(paths[:, 1] - original[:, 1]))), .1)
+
     def test_temple_flow_staggers_upper_roots(self):
         roots = [[side * 60.0, 1704.0 + row * 2.0, 82.0 + column * 3.0]
                  for side in (-1, 1) for row in range(5) for column in range(4)]
