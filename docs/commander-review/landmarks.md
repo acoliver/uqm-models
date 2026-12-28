@@ -43,3 +43,11 @@ Use right-facing inputs. [The annotation file](cypress-profile.json) records `[g
 For Cypress the visible iris and mouth corner fix scale (1.3054), rotation (2.50° clockwise) and translation. Both anchors match by construction. No local adjustment occurs when zooming. Relative to the line from iris to mouth corner, the upper rim to lobe axis tilts forward by 12.2° in the guide and 4.5° in Cypress. The straight-line ear spans are close: 91.5% and 91.0% of the anchor distance. The upper rim projects about 37 guide pixels farther forward and the lobe about 7. Check the tilt, folds and attachment before resizing the ear.
 
 To check sensitivity, I added independent uniform offsets between −2 and +2 native pixels to each coordinate of both anchors in both images, then repeated the alignment 10,000 times (NumPy `default_rng(37)`, shape `(10000, 2, 4)`). The middle 90% of upper rim horizontal offsets ran from +29 to +44 guide pixels. This tests registration sensitivity only. The inferred anatomy, projection and hand estimates carry additional uncertainty. Preserve frontal identity when testing changes in 3D.
+
+### Testing ear placement in 3D
+
+Treat the projected offset as a direction to test. `EarLandmarks.superior_helix_recline` is a posterior displacement in millimetres. Measure across the actual upper rim on both sides, including the apex beyond the inner fold chart. Checking only vertices inside the fold chart missed a failed fit where the top stayed in place. Compare the same points on neutral and held geometry. Keep the upper insertion and the free edge separate.
+
+A second failure came from splitting the lower attachment and lobe by height. In the source mesh their heights differ by less than 0.1 mm. Pulling both down reduced their separation and turned triangles over. Use lateral position to blend `lobe_attachment_rise` and `lobe_tip_drop`, then inspect the space under the tip in front and three-quarter views. The displacement alone cannot establish a visibly free lobe.
+
+To isolate lighting, render the same mesh without hair and compare depth, then switch off only the grazing term locally. This removed the thin orange edge but left the broad loop. Ending the cartilage above the lobule and using that open contour for both geometry and fold shading addressed the loop. Recheck the hair against the displaced mesh separately.

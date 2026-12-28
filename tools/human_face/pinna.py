@@ -21,6 +21,21 @@ class EarLandmarks:
     outer_helix_inset: tuple = (2.5, 3.0)
     plate_retraction: float = 2.0
     posterior_retraction: float = 3.0
+    superior_helix_recline: float = 4.0
+    lobe_attachment_offset: float = -12.0
+    lobe_tip_offset: float = -26.0
+    lobe_attachment_rise: float = 3.9
+    lobe_tip_drop: float = 4.2
+    helix_top_rounding: float = 0.18
+    crus_extent: float = 0.62
+
+    @property
+    def lobe_attachment_y(self):
+        return self.center_y + self.lobe_attachment_offset
+
+    @property
+    def lobe_tip_y(self):
+        return self.center_y + self.lobe_tip_offset
 
 
 DEFAULT = EarLandmarks()
@@ -47,26 +62,26 @@ def _chart(y, z, landmarks):
 
 def _cartilage_height(u, w, landmarks):
     """One signed cartilage profile shared by vertex relief and fold shading."""
-    radial = np.sqrt((u / 1.06) ** 2 + (w / 1.02) ** 2)
-    plate = 0.62 * _gauss(u, 0.92) * _gauss(w, 0.92)
-    helix_width = 0.105 + 0.025 * _smooth((u + 0.4) / 1.1)
-    helix = 1.85 * _gauss(radial - 0.88, helix_width)
-    helix *= _smooth((1.12 - radial) / 0.20)
-    # Roll the superior helix posteriorly without moving its attachment into the skull.
-    helix *= 1.0 + landmarks.helix_roll * np.clip(u, -1.0, 1.0)
-    helix *= 1.0 - 0.78 * _gauss(u + 0.49, 0.13) * _gauss(w - 0.48, 0.15)
+    # u increases upwards, w towards the face. Only the upper and posterior
+    # arcs carry a rolled margin. Cartilage ends before the soft lobule.
+    upper = _smooth((u - .15) / .65)
+    radius = 1.06 + landmarks.helix_top_rounding * upper * .4
+    radial = np.hypot(u / radius, (w + .08 * upper) / (1.02 + .07 * u))
+    plate = .62 * _gauss(u, .92) * _gauss(w, .92)
+    roll = _smooth((u + .78 - .86 * _smooth((w + .65) / .78)) / .36)
+    helix = 1.72 * _gauss(radial - .88, .125 + .05 * upper) * roll
+    helix *= 1. + landmarks.helix_roll * upper
+    root = _gauss(u - .12 - .22 * w, .102) * _gauss(w - .53, .36)
+    helix += 1.08 * root * _smooth((w - .86 + landmarks.crus_extent) / .20)
 
-    # Conchal floor, asymmetrically curved antihelix stem and two crura.
-    concha = -1.12 * _gauss(u + 0.06, 0.38) * _gauss(w - 0.01, 0.40)
-    stem_curve = 0.22 + 0.035 * u + 0.055 * u ** 2 + 0.025 * u ** 3
-    stem = 1.45 * _gauss(w - stem_curve, 0.105) * _gauss(u + 0.15, 0.62)
-    split = _smooth((u - 0.02) / 0.32)
-    crus_a = 1.18 * _gauss(w - (0.42 - 0.60 * (u - 0.04)), 0.095)
-    crus_a *= _gauss(u - 0.48, 0.38) * split
-    crus_b = 1.08 * _gauss(w - (-0.16 + 0.38 * (u - 0.04)), 0.090)
-    crus_b *= _gauss(u - 0.48, 0.37) * split
-    fossa = -0.66 * _gauss(u - 0.32, 0.30) * _gauss(w - 0.01, 0.22)
-    scapha = -0.48 * _gauss(u - 0.35, 0.50) * _gauss(w - 0.65, 0.18)
+    concha = -1.18 * _gauss(u + .10, .38) * _gauss(w - .12, .34)
+    stem_curve = -.35 + .68 * (u - .03)**2
+    stem = 1.5 * _gauss(w - stem_curve, .14) * _gauss(u + .12, .55)
+    split = _smooth((u - .03) / .24) * _smooth((.81 - u) / .31)
+    crus_a = 1.12 * _gauss(w + .32 - .91 * (u - .15), .12) * split
+    crus_b = .86 * _gauss(w + .32 + .29 * (u - .15), .12) * split
+    fossa = -.68 * _gauss(u - .46, .23) * _gauss(w + .19, .18)
+    scapha = -.43 * _gauss(u - .21, .55) * _gauss(w + .64, .15)
 
     tragus = 1.10 * _gauss(u + 0.38, 0.18) * _gauss(w - 0.78, 0.18)
     antitragus = 0.73 * _gauss(u + 0.63, 0.20) * _gauss(w + 0.36, 0.19)
@@ -104,6 +119,17 @@ def _region_gate(side, y, z, landmarks):
             * _smooth((landmarks.center_z + 22.0 - z) / 7.0))
 
 
+def _superior_recline(side, y, z, landmarks):
+    """Smooth posterior retreat of the superior helix, in world millimetres."""
+    dy = y - landmarks.center_y
+    support = _smooth(dy / 13.) * _smooth((42. - dy) / 10.)
+    support *= _smooth((z - landmarks.center_z + 26.) / 14.)
+    support *= _smooth((landmarks.center_z + 21. - z) / 16.)
+    support *= _smooth((side - landmarks.inner_x - 8.0) / 8.0)
+    support *= _smooth((landmarks.outer_x + 1.0 - side) / 7.0)
+    return np.clip(landmarks.superior_helix_recline, 0.0, 5.0) * support
+
+
 def field(v, landmarks=DEFAULT):
     """Return ``(mask, delta)`` for a bilateral cartilage relief over vertices."""
     v = np.asarray(v, dtype=np.float64)
@@ -113,12 +139,15 @@ def field(v, landmarks=DEFAULT):
         raise ValueError("v must contain only finite coordinates")
     x, y, z = v.T
     side = np.abs(x)
+    recline = _superior_recline(side, y, z, landmarks)
     u, w = _chart(y, z, landmarks)
     gate = _region_gate(side, y, z, landmarks)
     profile = _cartilage_height(u, w, landmarks) * landmarks.height_scale
     # Taper the vertical/lateral plate edges and leave the far side unmodified.
     profile *= gate
     rim_recline = 2.5 * gate * _gauss(np.sqrt(u * u + w * w) - 0.88, 0.28)
+    # The open anterior root merges into the head without the full rolled inset.
+    rim_recline *= 1. - .56 * _smooth((w - .42) / .33) * _smooth((.41 - u) / .41)
     plate_retract_gate = gate * _smooth((side - landmarks.inner_x - 5.0) / 6.0)
     plate_retract_gate *= _smooth((u + 0.82) / 0.35) * _smooth((1.10 - u) / 0.35)
     plate_retract_gate *= _smooth((w + 0.72) / 0.28) * _smooth((0.68 - w) / 0.22)
@@ -140,20 +169,22 @@ def field(v, landmarks=DEFAULT):
     side_inset = np.where(x >= 0.0, landmarks.outer_helix_inset[0], landmarks.outer_helix_inset[1])
     displacement[:, 0] -= np.sign(x) * side_inset * rim_set
     displacement[:, 1] = -0.24 * u * np.maximum(profile, 0.0) * gate
-    displacement[:, 2] = 0.20 * w * np.maximum(profile, 0.0) * gate
-    # The lower attachment rises into the cheek while the unsupported tip
-    # hangs below it. The lobe extends beyond the cartilage footprint.
-    lower = _gauss(y - landmarks.center_y + 28, 8) * _gauss(z - landmarks.center_z - 11, 11)
-    lower *= _smooth((side - landmarks.inner_x) / 6) * _smooth((landmarks.outer_x-side)/8)
-    lower *= _smooth((y-landmarks.center_y+37)/6) * _smooth((landmarks.center_z+27-z)/6)
-    tip = _smooth((side-landmarks.inner_x-8)/7)
-    displacement[:, 1] += (3.9 - 8.4 * tip) * lower
-    displacement[:, 0] += np.sign(x) * (2.5 * tip - 1.25 - 2.0) * lower
+    displacement[:, 2] = 0.20 * w * np.maximum(profile, 0.0) * gate - recline
+    # Rise gently at the attachment and retain a soft, unsupported lobule.
+    # The base and free edge start at almost the same height. Distinguish
+    # them by distance from the head, rather than by their input elevation.
+    lower = _gauss(y - landmarks.lobe_tip_y + 2., 8.) * _gauss(z - landmarks.center_z - 11., 11.)
+    lower *= _smooth((side - landmarks.inner_x) / 6.) * _smooth((landmarks.outer_x - side) / 8.)
+    lower *= _smooth((y - landmarks.center_y + 37.) / 6.) * _smooth((landmarks.center_z + 27. - z) / 6.)
+    lateral_tip = _smooth((side - landmarks.inner_x - 8.) / 6.8)
+    rise = landmarks.lobe_attachment_rise * _smooth((landmarks.lobe_attachment_y - y) / 10.)
+    displacement[:, 1] += (rise * (1. - lateral_tip) - landmarks.lobe_tip_drop * lateral_tip) * lower
+    displacement[:, 0] += np.sign(x) * (2.5 * lateral_tip - 3.25) * lower
     mask = ((side > landmarks.inner_x) & (side < landmarks.outer_x)
             & (y > landmarks.center_y - 31.0) & (y < landmarks.center_y + 31.0)
             & (z > landmarks.center_z - 22.0) & (z < landmarks.center_z + 22.0)
             & (gate > 1e-5))
-    mask |= lower > 0.001
+    mask |= (lower > .001) | (recline > .001)
     displacement[~mask] = 0.0
     return mask, displacement
 
@@ -178,7 +209,8 @@ def shade(p, n, rgb, *, yaw=0., landmarks=DEFAULT):
     active = (gate > 1e-5) & visible
     if not np.any(active):
         return out
-    u, w = _chart(y[active], z[active], landmarks)
+    offset = _superior_recline(side[active], y[active], z[active], landmarks)
+    u, w = _chart(y[active], z[active] + offset, landmarks)
     height = _cartilage_height(u, w, landmarks) * landmarks.height_scale
     eps = 0.018
     dy = eps / landmarks.y_radius
@@ -188,7 +220,7 @@ def shade(p, n, rgb, *, yaw=0., landmarks=DEFAULT):
     facing = _smooth(lateral[active] / .52)
     directional = (0.55 * gz - 0.76 * gy) / np.sqrt(1.0 + gy * gy + gz * gz)
     slope = 64.0 * directional
-    positive_shoulder = 80.0 * -np.expm1(-np.maximum(slope, 0.0) / 80.0)
-    fold_light = 13.0 * height + np.minimum(slope, 0.0) + positive_shoulder
+    positive_shoulder = 72.0 * -np.expm1(-np.maximum(slope, 0.0) / 72.0)
+    fold_light = 7.0 * height + np.minimum(slope, 0.0) + positive_shoulder
     out[active] += (gate[active] * facing * fold_light)[:, None] * np.array([1.0, 0.76, 0.56])
     return np.clip(out, 0.0, 255.0)

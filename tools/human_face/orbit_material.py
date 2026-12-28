@@ -86,6 +86,14 @@ class Portrait:
         light=sat(n@[-.51,.61,.61]);fill=sat(n@[.81,.23,.39])
         edge=sat(n@[-.92,.37,-.20])**3
         grazing=smooth((.34-n[:,2])/.22)
+        if self.ear is not None:
+            # Concave ear folds also present grazing normals. Keep the
+            # silhouette kicker off these sheltered folds, preserving diffuse.
+            ear=self.ear
+            shelter=smooth((a-ear.inner_x)/7)*smooth((ear.outer_x-a)/5)
+            shelter*=smooth((1.65-abs(y-ear.center_y)/ear.y_radius)/.45)
+            shelter*=smooth((1.28-abs(z-ear.center_z)/ear.z_radius)/.42)
+            grazing*=1.-.84*shelter
         cool=sat(n@[.965,.20,-.13])**3
         facing=sat(n@[-.285,.34,.896])
         lateral=smooth((a-34)/10)*smooth((101-a)/10)

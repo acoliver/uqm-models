@@ -9,6 +9,61 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools" / "human_fa
 import pinna
 
 
+class EarAnatomyControlTests(unittest.TestCase):
+    def test_superior_helix_recedes_on_actual_bilateral_rim_vertices(self):
+        landmarks = pinna.DEFAULT
+        points = np.array([
+            [78.04, 1618.83, 11.03], [-78.04, 1618.83, 11.03],
+            [79.02, 1620.65, 7.67], [-79.02, 1620.65, 7.67],
+            [80.04, 1606., 18.], [-80.04, 1606., 18.],
+            [83., 1580., 18.], [72., 1606., 18.],
+        ])
+        _, baseline = pinna.field(points, replace(landmarks, superior_helix_recline=0.0))
+        _, adjusted = pinna.field(points, landmarks)
+        retreat = baseline[:, 2] - adjusted[:, 2]
+        self.assertTrue(np.all((retreat[:4] >= 3.0) & (retreat[:4] <= 5.0)), retreat)
+        np.testing.assert_allclose(retreat[:4], retreat[[0, 0, 2, 2]], atol=.15)
+        self.assertLess(abs(retreat[4]), .25)
+        self.assertLess(abs(retreat[5]), .25)
+        self.assertLess(abs(retreat[6]), .25)
+        self.assertLess(abs(retreat[7]), .25)
+        self.assertTrue(np.all(adjusted[:4, 2] < -2.8))
+
+    def test_apex_is_inside_support_and_attachment_stays_above_free_tip(self):
+        # The uppermost vertices extend beyond the inner cartilage chart.
+        samples = np.array([[80.59,1636.35,17.31],[79.22,1636.02,21.19],
+                            [82.44,1635.26,12.04],[75.92,1576.33,27.41],
+                            [67.67,1576.27,33.52]])
+        for side in (1, -1):
+            _, delta = pinna.field(samples * [side, 1, 1])
+            self.assertTrue(np.all(delta[:3, 2] < -2.0), delta)
+            self.assertGreater(delta[4, 1] - delta[3, 1], 5.)
+            self.assertGreater(delta[3, 1], -4.6)
+
+    def test_open_tail_and_bifurcation(self):
+        u = np.array([-.94, -.90, -.82, .0, .0, .0, .87])
+        w = np.array([-.04, .24, .44, -.34, .0, .27, .0])
+        h = pinna._cartilage_height(u, w, pinna.DEFAULT)
+        self.assertLess(h[:3].max(), 1.25)
+        self.assertGreater(h[3], max(h[4], h[5]) + .5)
+        self.assertGreater(h[6], 1.2)
+        rounded = replace(pinna.DEFAULT, helix_top_rounding=.45)
+        other = pinna._cartilage_height(u, w, rounded)
+        self.assertGreater(abs(h[6] - other[6]), .15)
+        np.testing.assert_allclose(h[:3], other[:3])
+
+    def test_independent_attachment_and_tip_controls(self):
+        points = np.array([[67.7,1576.,33.5], [76.,1576.,27.4]])
+        base = pinna.DEFAULT
+        _, delta = pinna.field(points, base)
+        _, raised = pinna.field(points, replace(base, lobe_attachment_rise=5.))
+        _, lowered = pinna.field(points, replace(base, lobe_tip_drop=5.2))
+        self.assertGreater(raised[0, 1], delta[0, 1] + .4)
+        self.assertLess(lowered[1, 1], delta[1, 1] - .8)
+        self.assertEqual(raised[1, 1], delta[1, 1])
+        self.assertEqual(lowered[0, 1], delta[0, 1])
+
+
 class PinnaTests(unittest.TestCase):
     def test_default_landmarks_are_immutable_and_expose_pose_controls(self):
         landmarks = pinna.DEFAULT
