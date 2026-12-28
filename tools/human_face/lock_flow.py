@@ -59,7 +59,34 @@ def comb(points, guides):
     ripple = np.sin(1.7*delta[:, 0] + .6*delta[:, 1])
     weight *= 1.-.19*ripple[:, None]**4
     result[ids] += (path-points[ids])*weight[:, :, None]
+    if np.array_equal(curves, COMMANDER):
+        _return_locks(result, t)
     return result
+
+
+def _return_locks(points, t):
+    # Group by the natural endpoint, not the root of the overlying roll.
+    # A late bend gathers the long strays and leaves a short outward hook.
+    x, y, z = points[:, -1].T
+    strength = _ramp((-x-29.)/12.)*_ramp((68.+x)/8.)*_ramp((z-108.)/10.)
+    strength *= _ramp((1688.-y)/9.)*_ramp((points[:, 0, 1]-y-8.)/11.)
+    ids = np.flatnonzero(strength)
+    q = points[ids]
+    centers = np.array([[-51., 1669.5], [-59., 1678.], [-42., 1675.]])
+    _, group = cKDTree(centers).query(q[:, -1, :2])
+    offset = centers[group]-q[:, -1, :2]
+    bend = _ramp((t-.47)/.31)*_ramp((1.-t)/.22)
+    follow = _ramp((t-.48)/.52)
+    w = strength[ids, None]
+    # Stagger tips within each lock and tuck their depth behind the roll.
+    phase = np.sin(.68*q[:, 0, 0]+.31*q[:, 0, 1])
+    offset[:, 1] += 2.4*phase
+    q[:, :, :2] += .71*(w*follow)[:, :, None]*offset[:, None, :]
+    q[:, :, 0] += w*bend*(5.9-1.45*group+.95*phase)[:, None]
+    q[:, :, 1] -= w*bend*(1.7+group-.7*phase)[:, None]
+    tuck = np.maximum(q[:, :, 2]-120., 0.)
+    q[:, :, 2] -= .62*w*follow*tuck
+    points[ids] = q
 
 
 def light(camera, model, rgb, guides):

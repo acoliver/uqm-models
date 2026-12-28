@@ -23,6 +23,7 @@ class Profile:
         (1520.0, 0.00), (1530.0, 1.20), (1540.0, 1.50),
         (1550.0, 0.80), (1560.0, 0.62), (1565.0, 0.00),
     )
+    lower_neck_relief: float = 0.0
 
 
 COMMANDER = Profile()
@@ -86,6 +87,12 @@ def field(vertices, profile=COMMANDER):
     neck_depth = _band(z - neck_center, 36.0)
     neck_depth *= _smooth((z + 38.0) / 27.0) * _smooth((43.0 - z) / 14.0)
     neck = profile.neck_width * normalized_width * neck_side * neck_depth
+    # A compact inward correction eases the lower-side contour without
+    # changing the shoulder, jaw, or the default fitted silhouette.
+    relief_y = _smooth((y - 1504.0) / 16.0) * _smooth((1540.0 - y) / 18.0)
+    relief_z = _smooth((z + 8.0) / 12.0) * _smooth((45.0 - z) / 12.0)
+    lower_neck_relief = (np.clip(profile.lower_neck_relief, 0., 3.) * relief_y * relief_z
+                         * neck_side * neck_depth)
 
     jaw_sections = np.asarray(profile.jaw_section_profile, dtype=np.float64)
     jaw_spline = _section_interpolator(jaw_sections)
@@ -99,7 +106,7 @@ def field(vertices, profile=COMMANDER):
     taper = profile.jaw_taper * jaw_y * jaw_side * jaw_depth
 
     displacement = np.zeros_like(vertices)
-    displacement[:, 0] = np.sign(x) * (neck - taper)
+    displacement[:, 0] = np.sign(x) * (neck - taper - lower_neck_relief)
     # A restrained axial component carries the posterior insertion toward the
     # mastoid without shifting the centerline nape or the anterior jaw plane.
     displacement[:, 2] = -0.12 * neck * along

@@ -95,3 +95,27 @@ class LockFlow(unittest.TestCase):
         q[:, :, 2] = 114.
         mid = lf.comb(q, lf.COMMANDER)[:, 14]
         self.assertGreater(np.std(mid[:, 2]-q[:, 0, 2]), 1.1)
+
+    def test_descending_fringe_gathers_and_bends_without_losing_roots(self):
+        from human_face import lock_flow as lf
+        x = np.linspace(-11., -6., 20)
+        t = np.linspace(0., 1., 30)[None, :]
+        p = np.zeros((len(x), 30, 3))
+        p[:, :, 0] = x[:, None]*(1.+t) - 34.*t
+        p[:, :, 1] = 1697. - 28.*t
+        p[:, :, 2] = 115. + 15.*t
+        q = lf.comb(p, lf.COMMANDER)
+        np.testing.assert_array_equal(q[:, 0], p[:, 0])
+        self.assertLess(q[:, -1, 0].std(), .65*p[:, -1, 0].std())
+        self.assertGreater(q[:, -7, 0].mean()-p[:, -7, 0].mean(), 3.)
+        self.assertLess(q[:, -1, 0].mean()-q[:, -5, 0].mean(), -8.)
+        p[:, :, 0] *= -1.
+        np.testing.assert_array_equal(lf.comb(p, lf.COMMANDER), p)
+
+    def test_return_sits_inside_the_forward_roll(self):
+        from human_face import lock_flow as lf
+        t = np.linspace(0., 1., 30)
+        q = np.stack((-8.-42.*t, 1698.-29.*t, 115.+21.*t), axis=-1)[None]
+        p = lf.comb(q, lf.COMMANDER)
+        self.assertLess(p[0, -1, 2], 130.)
+        self.assertLess(p[0, -5:, 2].max(), 132.)

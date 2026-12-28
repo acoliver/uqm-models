@@ -1,5 +1,6 @@
 import sys
 import unittest
+from dataclasses import replace
 from pathlib import Path
 
 import numpy as np
@@ -84,6 +85,25 @@ class CervicalFieldTests(unittest.TestCase):
         heights = np.arange(1480., 1506.)
         lateral = np.column_stack((np.full_like(heights, 57.), heights, np.full_like(heights, 16.)))
         self.assertLess(np.max(np.abs(np.diff(field(lateral)[1][:, 0]))), .4)
+
+    def test_opt_in_lateral_relief_softens_only_lower_neck_contour(self):
+        points = np.array([
+            [57.0, 1520.0, 16.0], [-57.0, 1520.0, 16.0],
+            [57.0, 1510.0, 16.0], [57.0, 1545.0, 16.0],
+            [64.0, 1475.0, 16.0], [57.0, 1520.0, -20.0],
+        ])
+        _, defaults = field(points)
+        _, explicitly_default = field(points, replace(COMMANDER, lower_neck_relief=0.0))
+        np.testing.assert_array_equal(explicitly_default, defaults)
+
+        relieved = replace(COMMANDER, lower_neck_relief=2.0)
+        active, corrected = field(points, relieved)
+        self.assertTrue(active[:3].all())
+        self.assertLess(corrected[0, 0] - defaults[0, 0], -1.0)
+        self.assertGreater(corrected[1, 0] - defaults[1, 0], 1.0)
+        self.assertLess(abs(corrected[0, 0] + corrected[1, 0]), 1e-12)
+        self.assertLess(abs(corrected[2, 0] - defaults[2, 0]), abs(corrected[0, 0] - defaults[0, 0]))
+        np.testing.assert_array_equal(corrected[3:], defaults[3:])
 
     def test_neck_and_jaw_section_interpolants_have_zero_slope_endpoints(self):
         from human_face.cervical import _section_interpolator
