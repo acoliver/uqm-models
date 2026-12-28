@@ -1,0 +1,12 @@
+{
+  "Left brow crest": [[98, 127], [306, 294]],
+  "Left brow tip": [[117, 135], [364, 328]],
+  "Right brow crest": [[165, 127], [490, 292]],
+  "Right brow tip": [[147, 136], [440, 326]],
+  "Left lid crease": [[99, 157], [313, 375]],
+  "Right lid crease": [[166, 157], [490, 374]],
+  "Under lower lip": [[132, 231], [399, 566]],
+  "Upper chin light": [[124, 247], [375, 606]],
+  "Chin center shadow": [[131, 249], [401, 616]],
+  "Chin base": [[132, 261], [398, 653]]
+}

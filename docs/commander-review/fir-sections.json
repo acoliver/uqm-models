@@ -1,0 +1,13 @@
+{
+  "levels": [230, 240, 250, 256],
+  "radius": 2,
+  "patches": [
+    ["Left brow vs forehead", [[96,132],[104,132]], [[96,121],[104,121]]],
+    ["Right brow vs forehead", [[160,132],[168,132]], [[160,121],[168,121]]],
+    ["Left lid vs skin below", [[99,153]], [[99,161]]],
+    ["Right lid vs skin below", [[165,153]], [[165,161]]],
+    ["Left upper vs lower cheek", [[93,166]], [[93,177]]],
+    ["Right upper vs lower cheek", [[170,166]], [[170,177]]],
+    ["Chin center vs flanks", [[131,249]], [[123,249],[139,249]]]
+  ]
+}

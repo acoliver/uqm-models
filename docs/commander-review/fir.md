@@ -43,3 +43,24 @@ Fir passed 141 portable tests and 22 fitted tests. It covered 95,915 fibers with
 Both geometry audits passed. The exact six-still replay matched, and protected Carriage pose RGB remained unchanged. See the [fitting guide](fitting.md) for the mesh and contact checks. Relevant tests include [pinna](../../tests/test_pinna.py), [portrait fit](../../tests/test_portrait_fit.py), [expression](../../tests/test_expression.py), [rear transition](../../tests/test_rear_transition.py), and [fold lighting](../../tests/test_fold_light.py). Review the corresponding controls alongside their tests before changing a parameter.
 
 This page documents static portrait evidence and geometry checks. It makes no claim about speech, motion performance or export behavior.
+
+## Fir regional comparisons
+
+[Brows](http://127.0.0.1:18742/commander-fir-maps/index.html#brows) · [Cheeks](http://127.0.0.1:18742/commander-fir-maps/index.html#cheeks) · [Chin](http://127.0.0.1:18742/commander-fir-maps/index.html#chin) · [Inferred profile](http://127.0.0.1:18742/commander-fir-maps/profile.html#chin)
+
+Use the two commands in [landmarks](landmarks.md) with Fir PNGs from the matched review and fresh output filenames. For the front use `--name Fir --annotations docs/commander-review/fir-front.json --sampling docs/commander-review/fir-sections.json`. For the side use `docs/commander-review/fir-profile.json` and `--name Fir`. The command-line sampling option uses OpenCV. Use the same detector and image sizes. Only the iris centers drive the front fit. Ten diamonds estimate visible contours and shading, including a very faint chin center. The 83 side pairs use the visible iris and mouth corner. Zoom keeps the same fit. Color switches the display only. Clean comparison hides the marks.
+
+Turn on **Samples** to outline 5 × 5 patches at drawing scale. Yellow minus purple measures local contrast. Values average per-pixel CIELAB from sRGB under D65 after bicubic registration. L* is lightness, a* increases toward red. Left and right are viewer-relative. Lighting, pigment and painted details all contribute.
+
+| Contrast | Drawing L* | Fir L* | Drawing a* | Fir a* |
+|---|---:|---:|---:|---:|
+| Left brow minus forehead | -38.8 | -54.8 | -14.9 | -11.0 |
+| Right brow minus forehead | -33.3 | -40.8 | -19.6 | -12.4 |
+| Right lower lid minus skin below | -2.5 | -16.8 | -2.3 | -4.0 |
+| Left upper minus lower cheek | -0.2 | +14.3 | -1.6 | +3.2 |
+| Right upper minus lower cheek | -6.2 | +8.1 | -2.7 | +5.4 |
+| Chin center minus flanks | -11.6 | -2.5 | -5.7 | -1.4 |
+
+The brow crest to inner dark tip drops about 8/9 px in the drawing and 13/13 in Fir. These are hand estimates of the dark shapes. The detected brow line sits higher overall. Separate the pointed inner shadow from actual hair thickness. Preserve the skin palette while testing the lid shadow and adjacent cheek highlight separately.
+
+At rows 230, 240, 250 and 256 the detected oval spans 113.4, 95.8, 71.8 and 53.1 px in the drawing versus 111.9, 95.8, 72.2 and 53.0 in Fir. The painted chin narrows around a divided highlight. Test a shallow cleft and paired mentalis planes before changing jaw width. The inferred side suggests 18 guide pixels forward from the fold to the chin versus 19.3 in Fir. Varying only the two anchors by ±2 native pixels in both images gave 18.0 to 20.5 for Fir (5th to 95th percentiles, 10,000 uniform draws, seed 37). Guide interpretation and tracing uncertainty remain separate. A single side silhouette cannot establish a central cleft.
