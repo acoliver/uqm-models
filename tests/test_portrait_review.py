@@ -72,6 +72,12 @@ class PortraitReviewTests(unittest.TestCase):
         shared["umber"]["front"] = shared["sienna"]["front"]
         with self.assertRaises(ValueError):
             validate_matched_inputs(shared)
+        hardlinked = self.root / "sienna-turn-hardlink.png"
+        hardlinked.hardlink_to(self.inputs["sienna"]["turn"])
+        hardlinked_views = {name: dict(views) for name, views in self.inputs.items()}
+        hardlinked_views["umber"]["turn"] = hardlinked
+        with self.assertRaises(ValueError):
+            validate_matched_inputs(hardlinked_views)
         mismatched = {name: dict(views) for name, views in self.inputs.items()}
         replacement = self.root / "different-size.png"
         Image.new("RGB", (31, 32)).save(replacement)
@@ -119,6 +125,70 @@ class PortraitReviewTests(unittest.TestCase):
         with self.assertRaises(FileExistsError):
             create_blind_batch(self.inputs, {"original": self.guides["original"]}, out, key, seed=10)
 
+
+    def test_rear_inferred_guide_uses_public_panel_filename(self):
+        out = self.root / "rear-guide-batch"
+        key = self.root / "rear-guide-batch.key"
+        guides = dict(self.guides)
+        rear = self.root / "rear-inferred-source.png"
+        Image.new("RGB", (32, 32), (90, 80, 70)).save(rear)
+        guides["rear-inferred"] = rear
+        create_blind_batch(self.inputs, guides, out, key, seed=11)
+        self.assertTrue((out / "rear-inferred.png").is_file())
+        self.assertFalse((out / "rear-inferred-guide.png").exists())
+
+    def test_rejects_rear_guide_aliasing_candidate_input(self):
+        guides = {"original": self.inputs["sienna"]["front"]}
+        with self.assertRaises(ValueError):
+            create_blind_batch(self.inputs, guides, self.root / "alias-batch", self.root / "alias.key")
+
+    def test_rejects_key_inside_batch(self):
+        out = self.root / "nested-key-batch"
+        with self.assertRaises(ValueError):
+            create_blind_batch(self.inputs, self.guides, out, out / "key.txt")
+
+    def test_failure_cleanup_preserves_unrelated_batch_files(self):
+        from unittest.mock import patch
+        from human_face import portrait_review
+
+        out = self.root / "partial-batch"
+        key = self.root / "partial.key"
+        unrelated = out / "unrelated.txt"
+        original_save = portrait_review._save_png
+
+        def fail_after_unrelated(image, target, *, on_create=None):
+            if target.name == "original-guide.png":
+                unrelated.write_text("keep me")
+                raise RuntimeError("injected write failure")
+            original_save(image, target, on_create=on_create)
+
+        with patch("human_face.portrait_review._save_png", side_effect=fail_after_unrelated):
+            with self.assertRaises(RuntimeError):
+                create_blind_batch(self.inputs, self.guides, out, key, seed=12)
+        self.assertEqual(unrelated.read_text(), "keep me")
+        self.assertFalse(key.exists())
+
+    def test_every_written_png_has_no_metadata_chunks(self):
+        exif = Image.Exif()
+        exif[270] = "identifying-portrait-source"
+        for views in self.inputs.values():
+            for path in views.values():
+                with Image.open(path) as image:
+                    image.save(path, exif=exif, icc_profile=b"identifying-icc-profile")
+                with Image.open(path) as image:
+                    self.assertEqual(image.getexif()[270], "identifying-portrait-source")
+                    self.assertEqual(image.info["icc_profile"], b"identifying-icc-profile")
+        out = self.root / "metadata-batch"
+        create_blind_batch(self.inputs, self.guides, out, self.root / "metadata.key", seed=13)
+        for path in out.glob("*.png"):
+            data = path.read_bytes()
+            chunks = []
+            cursor = 8
+            while cursor < len(data):
+                length = int.from_bytes(data[cursor:cursor + 4], "big")
+                chunks.append(data[cursor + 4:cursor + 8])
+                cursor += 12 + length
+            self.assertEqual(set(chunks), {b"IHDR", b"IDAT", b"IEND"}, path.name)
 
 if __name__ == "__main__":
     unittest.main()

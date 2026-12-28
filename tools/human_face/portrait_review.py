@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import re
 import secrets
+from collections.abc import Callable
 from pathlib import Path
 from statistics import median
 from typing import Mapping
@@ -26,6 +27,7 @@ def validate_matched_inputs(
     labels = tuple(candidates)
     folded_labels = set()
     input_paths = set()
+    input_file_ids = set()
     view_sizes = {}
     for label in labels:
         if not isinstance(label, str) or not _LABEL.fullmatch(label):
@@ -45,6 +47,11 @@ def validate_matched_inputs(
             if path in input_paths:
                 raise ValueError("each candidate/view must use a distinct input file")
             input_paths.add(path)
+            file_stat = path.stat()
+            file_id = (file_stat.st_dev, file_stat.st_ino)
+            if file_id in input_file_ids:
+                raise ValueError("each candidate/view must use a distinct input file")
+            input_file_ids.add(file_id)
             try:
                 with Image.open(path) as image:
                     image.verify()
@@ -150,8 +157,15 @@ def _rgb_copy(source: str | Path) -> Image.Image:
         return image.convert("RGB")
 
 
-def _save_png(image: Image.Image, target: Path) -> None:
-    image.convert("RGB").save(target, format="PNG", optimize=True)
+def _save_png(
+    image: Image.Image, target: Path, *, on_create: Callable[[Path], None] | None = None
+) -> None:
+    rgb = image.convert("RGB")
+    rgb.info.clear()
+    with target.open("xb") as output:
+        if on_create is not None:
+            on_create(target)
+        rgb.save(output, format="PNG", optimize=True)
 
 
 def create_blind_batch(
@@ -170,22 +184,32 @@ def create_blind_batch(
     replaced. This function performs no publishing or network access.
     """
     labels = validate_matched_inputs(candidates)
-    if not set(guides) <= {"original", "inferred"} or "original" not in guides:
-        raise ValueError("guides must contain 'original' and may contain 'inferred'")
+    allowed_guides = {"original", "inferred", "rear-inferred"}
+    if not set(guides) <= allowed_guides or "original" not in guides:
+        raise ValueError(
+            "guides must contain 'original' and may contain 'inferred' and/or 'rear-inferred'"
+        )
+    input_paths = [
+        Path(path).expanduser().resolve()
+        for views in candidates.values()
+        for path in views.values()
+    ]
     guide_paths = {}
-    for name in ("original", "inferred"):
+    for name in ("original", "inferred", "rear-inferred"):
         if name not in guides:
             continue
         path = Path(guides[name]).expanduser().resolve()
         if path.suffix.lower() != ".png" or not path.is_file():
             raise ValueError(f"{name} guide must be an existing PNG")
-        if path in {Path(p).expanduser().resolve() for views in candidates.values() for p in views.values()}:
+        if any(path.samefile(candidate) for candidate in input_paths):
             raise ValueError("guide and candidate inputs must be distinct files")
         with Image.open(path) as image:
             image.verify()
         guide_paths[name] = path
-    if "inferred" in guide_paths and guide_paths["original"] == guide_paths["inferred"]:
-        raise ValueError("original and inferred guides must be distinct files")
+    guide_values = tuple(guide_paths.values())
+    for index, path in enumerate(guide_values):
+        if any(path.samefile(other) for other in guide_values[index + 1:]):
+            raise ValueError("guide inputs must be distinct files")
 
     destination = Path(batch_dir).expanduser().resolve()
     key = Path(key_path).expanduser().resolve()
@@ -207,6 +231,7 @@ def create_blind_batch(
         nonce = f"{seed & 0xFFFFFFFF:08X}"
     codes = tuple(f"{nonce}-{index + 1:02d}" for index in range(len(order)))
     destination.mkdir()
+    created_files: list[Path] = []
     key_created = False
     try:
         with key.open("x", encoding="utf-8") as key_file:
@@ -216,14 +241,15 @@ def create_blind_batch(
                 key_file.write(f"{code}\t{label}\t{source_list}\n")
 
         for guide_name, source in guide_paths.items():
-            _save_png(_rgb_copy(source), destination / f"{guide_name}-guide.png")
+            filename = "rear-inferred.png" if guide_name == "rear-inferred" else f"{guide_name}-guide.png"
+            _save_png(_rgb_copy(source), destination / filename, on_create=created_files.append)
 
         for code, label in zip(codes, order):
             native = {}
             for view in FIVE_VIEWS:
                 image = _rgb_copy(candidates[label][view])
                 native[view] = image
-                _save_png(image, destination / f"{code}-{view}.png")
+                _save_png(image, destination / f"{code}-{view}.png", on_create=created_files.append)
             sheet = Image.new("RGB", (1440, 864), "white")
             draw = ImageDraw.Draw(sheet)
             for index, view in enumerate(FIVE_VIEWS):
@@ -234,13 +260,16 @@ def create_blind_batch(
                 sheet.paste(preview, (x + (480 - preview.width) // 2, y + 28))
                 draw.text((x + 12, y + 8), view, fill="black")
             draw.text((972, 440), code, fill="black")
-            _save_png(sheet, destination / f"{code}-sheet.png")
+            _save_png(sheet, destination / f"{code}-sheet.png", on_create=created_files.append)
 
         return {"batch_dir": destination, "key_path": key, "codes": codes}
     except Exception:
-        for path in destination.iterdir():
-            path.unlink()
-        destination.rmdir()
+        for path in created_files:
+            path.unlink(missing_ok=True)
+        try:
+            destination.rmdir()
+        except OSError:
+            pass
         if key_created and key.exists():
             key.unlink()
         raise
