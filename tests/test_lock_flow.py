@@ -77,3 +77,21 @@ class LockFlow(unittest.TestCase):
         out = lf.light(p, p, c, lf.COMMANDER)
         self.assertGreater(np.median(np.ptp(out[:, 11:, 0],axis=1)), 12.)
         np.testing.assert_array_equal(lf.light(p[::-1], p[::-1], c, lf.COMMANDER)[::-1], out)
+
+    def test_short_side_sweeps_out_before_returning_behind_temple(self):
+        from human_face import lock_flow as lf
+        roots = np.asarray(lf.COMMANDER[-1][0], float)
+        p = np.tile(roots, (30, 1)) + np.linspace(0., 1., 30)[:, None]*[14., 6., -41.]
+        curve = lf.comb(p[None], lf.COMMANDER)[0]
+        # Cross the temple with an exterior arc, clear of the convex scalp.
+        self.assertGreater(curve[14, 2], roots[2]-4.)
+        self.assertGreater(curve[-1, 0], 70.)
+        self.assertLess(curve[14, 1], roots[1]+6.)
+
+    def test_split_wave_varies_depth_within_the_lock(self):
+        from human_face import lock_flow as lf
+        q = self.sample()[300:350]
+        q[:, :, 1] = 1700.  # isolate depth modulation on one level
+        q[:, :, 2] = 114.
+        mid = lf.comb(q, lf.COMMANDER)[:, 14]
+        self.assertGreater(np.std(mid[:, 2]-q[:, 0, 2]), 1.1)

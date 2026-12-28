@@ -434,6 +434,28 @@ def group_waves(bundle, spacing, attraction):
     bundle['shade']*=.9+.22*np.sin(.23*uv[guide,0]+.27*uv[guide,1])
 
 
+def _recover_guided_collisions(points, original_points, ids, bc, vertices, faces):
+    """Recover crossed combed guides toward their preserved pre-comb paths."""
+    from human_face import strand_mesh
+
+    points = np.asarray(points, dtype=np.float32).copy()
+    original_points = np.asarray(original_points, dtype=np.float32)
+    crossed = strand_mesh.collision_mask(points, ids, bc, vertices, faces)
+    # Batch each retry so we build one spatial index per pass, not per hair.
+    pending = np.flatnonzero(crossed & np.any(points != original_points, axis=(1, 2)))
+    for amount in (.5, .25, .125, 0.):
+        if not len(pending):
+            break
+        natural = original_points[pending]
+        trial = natural + amount * (points[pending] - natural)
+        blocked = strand_mesh.collision_mask(trial, ids[pending], bc[pending], vertices, faces)
+        accepted = pending[~blocked]
+        points[accepted] = trial[~blocked]
+        crossed[accepted] = False
+        pending = pending[blocked]
+    return points, crossed
+
+
 def style(mesh: Path, rate=1.0, *, preset=COMMANDER, ear=None, guides=None):
     """Create a deterministic eight-array groom attached to ``mesh``.
 
@@ -472,11 +494,25 @@ def style(mesh: Path, rate=1.0, *, preset=COMMANDER, ear=None, guides=None):
             from . import hair_border, pinna
             hair_border.flow(bundle, lambda z: pinna.rim_height(z, ear))
         _buffer_center_crest(bundle, controls, field)
+        original_points = None
         if guides is not None:
             from . import lock_flow
+            original_points = bundle["points"].copy()
             bundle["points"] = lock_flow.comb(bundle["points"], guides)
         bundle["points"][:, :, 2] = np.clip(bundle["points"][:, :, 2], -79.6, 143.8)
         _resample_oversize_segments(bundle)
+        if original_points is not None:
+            original_bundle = {"points": original_points, "lift": bundle["lift"].copy()}
+            original_bundle["points"][:, :, 2] = np.clip(
+                original_bundle["points"][:, :, 2], -79.6, 143.8
+            )
+            _resample_oversize_segments(original_bundle)
+            bundle["points"], rejected = _recover_guided_collisions(
+                bundle["points"], original_bundle["points"], bundle["ids"],
+                bundle["bc"], vertices, faces,
+            )
+            if np.any(rejected):
+                bundles[i] = bundle = {key: value[~rejected] for key, value in bundle.items()}
         # Measure lift on the stored paths, including any arc resampling.
         samples = bundle['points'].reshape(-1, 3).astype(np.float64)
         base, normals = scalp.unchart(scalp.chart(samples)[0], field)
@@ -484,9 +520,10 @@ def style(mesh: Path, rate=1.0, *, preset=COMMANDER, ear=None, guides=None):
     result = {key: np.concatenate([bundle[key] for bundle in bundles]) for key in bundles[0]}
     # Reject an invalid guide as a unit. Never move a root or trim at the scalp.
     from human_face import strand_mesh
-    crossed = strand_mesh.collision_mask(result['points'], result['ids'], result['bc'], vertices, faces)
-    result = {key: array[~crossed] for key, array in result.items()}
-    if guides is not None:
+    if guides is None:
+        crossed = strand_mesh.collision_mask(result['points'], result['ids'], result['bc'], vertices, faces)
+        return {key: array[~crossed] for key, array in result.items()}
+    else:
         result["width"] = strand_mesh.constrain_fiber_widths(
             result["points"], result["width"], vertices, faces)
     return result

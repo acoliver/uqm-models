@@ -16,7 +16,7 @@ COMMANDER = (
     ((22,1704,106), (31,1739,138), (3,1751,116), (-16,1739,90)),
     ((30,1702,103), (48,1732,127), (21,1757,100), (9,1738,77)),
     ((39,1703,96), (55,1735,114), (44,1746,84), (33,1735,71)),
-    ((48,1696,92), (63,1720,99), (74,1703,72), (66,1685,53)),
+    ((48,1696,92), (60,1696,113), (80,1692,94), (77,1678,68)),
 )
 
 
@@ -48,6 +48,10 @@ def comb(points, guides):
     arch = np.sin(t*np.pi)[None, :]
     path[:, :, 1] += 2.8*twist*arch
     path[:, :, 2] += 2.*twist*arch*np.cos(np.pi*t)
+    # Each lock splits into smaller arcs, in phase with the broken highlights.
+    split = np.sin(1.55*delta[:, 0] + .74*delta[:, 1] + .35*delta[:, 2])[:, None]
+    path[:, :, 2] += 3.2*split*arch
+    path[:, :, 0] += 2.7*split*arch*np.sin(4.*t + i[:, None])
     weight = strength[:, None]*_ramp(t/.36)*(.86-.22*t**4)
     # Let downward-growing fringe families keep their individual return.
     drop = points[ids, 0, 1]-points[ids, -1, 1]
@@ -82,7 +86,9 @@ def light(camera, model, rgb, guides):
     arc = np.linspace(0., 1., camera.shape[1])
     breakup = np.cos(arc*(11.+3.*np.sin(i[:, None])) + phase[:, None])
     lit = _ramp((-model[ids, :, 0]-17.)/27.)
-    glint *= (.78+.52*sub+.30*breakup)*(1.+2.2*edge*lit)
+    split = np.sin(1.55*delta[:, 0] + .74*delta[:, 1] + .35*delta[:, 2])[:, None]
+    fleck = np.sin(16.*arc + 3.*split + .48*delta[:, 2:3])
+    glint *= np.maximum(0., .57+.44*sub+.31*breakup+.39*fleck)*(1.+2.2*edge*lit)
     glint += 38.*lit*edge*band[:, None]*np.maximum(0., breakup)
     weight *= .65+.35*_ramp((camera[ids, :, 2]-66.)/46.)
     out[ids] += weight[:, :, None]*(broad + glint[:, :, None]*[1., .61, .33]-rgb[ids])
