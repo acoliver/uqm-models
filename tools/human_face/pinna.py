@@ -229,8 +229,9 @@ def shade(p, n, rgb, *, yaw=0., landmarks=DEFAULT):
     gz = (_cartilage_height(u, w + dz, landmarks) - _cartilage_height(u, w - dz, landmarks)) / (2 * eps)
     facing = _smooth(lateral[active] / .52)
     directional = (0.55 * gz - 0.76 * gy) / np.sqrt(1.0 + gy * gy + gz * gz)
-    slope = 64.0 * directional
-    positive_shoulder = 72.0 * -np.expm1(-np.maximum(slope, 0.0) / 72.0)
-    fold_light = 7.0 * height + np.minimum(slope, 0.0) + positive_shoulder
+    slope = 92.0 * directional
+    # Bound both sides of the fold without outlining the entire rim.
+    response = -64.0 * np.expm1(-np.abs(slope) / 64.0)
+    fold_light = 10.0 * height + np.copysign(response, slope)
     out[active] += (gate[active] * facing * fold_light)[:, None] * np.array([1.0, 0.76, 0.56])
     return np.clip(out, 0.0, 255.0)
