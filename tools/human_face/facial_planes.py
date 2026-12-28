@@ -23,6 +23,7 @@ class Profile:
     nape_round: float = 1.8
     neck_insertion: float = 2.05
     posterior_round: float = 1.5
+    cheek_breadth: float = 0.0
 
 
 COMMANDER = Profile()
@@ -66,6 +67,11 @@ def cage(vertices, profile, allowed, *, ear=None, neck=None):
     malar_inset = 7.5 * _band(absolute_x - 50.0, 15.0) * _band(y - 1598.0, 22.0) * _band(z - 112.0, 28.0)
     dx = 1.25 * cheek_plane + 0.55 * masseter_arch - 0.55 * temple - malar_inset
     dx -= profile.cheek_taper * lower_cheek
+    # Span the lateral arch and masseter without widening the central chin.
+    side = _smooth((absolute_x - 42.) / 18.) * _smooth((76. - absolute_x) / 7.)
+    side *= _smooth((z - 32.) / 18.) * _smooth((111. - z) / 30.)
+    side *= _smooth((1621. - y) / 23.) * _smooth((y - 1555.) / 16.)
+    dx += np.clip(profile.cheek_breadth, -4., 4.) * side
     dy = -0.35 * (cheek_plane + 0.72 * masseter_arch)
     face_scale = _smooth((absolute_x - 18.0) / 10.0) * _smooth((104.0 - absolute_x) / 24.0)
     face_scale *= _smooth((y - 1555.0) / 11.0) * _smooth((1721.0 - y) / 22.0)

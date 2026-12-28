@@ -105,6 +105,7 @@ class Portrait:
     planes: orbital_planes.OrbitalPlanes = orbital_planes.OrbitalPlanes()
     grain: float = 0.
     portrait_light: float = 0.
+    weathering: float = 0.
 
     def surface(self,p,n,ao,yaw=0.):
         n, cavity = mentalis.relief(p,n,yaw,self.chin)
@@ -344,6 +345,9 @@ class Portrait:
                 c+=grain_strength*accent[:,None]*edge
                 stubble=portrait_grain.whiskers(q)*beard
                 c+=grain_strength*stubble[:,None]*[1.,.83,.68]
+            if self.weathering:
+                from . import field_detail
+                c=field_detail.apply(q,c,yaw,self.weathering)
             if self.portrait_light:
                 from . import portrait_key
                 c=portrait_key.apply(q,normal,yaw,c,self.portrait_light)

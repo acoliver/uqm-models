@@ -56,6 +56,22 @@ class FacialPlanes(unittest.TestCase):
         with self.assertRaises(ValueError):
             apply({**carriage, "trial_mm": np.zeros((2, 3))}, points, np.array(["T"]))
 
+    def test_cheek_breadth_is_lateral_and_preserves_the_lower_chin(self):
+        from dataclasses import replace
+        from human_face import facial_planes as fp
+        p = np.array([[65.,1587.,59.], [-65.,1587.,59.], [60.,1570.,71.],
+                      [62.,1554.,60.], [32.,1625.,120.], [72.,1600.,25.],
+                      [15.,1554.,146.], [65.,1587.,59.]])
+        allowed = np.arange(len(p)) != 7
+        old, a = fp.cage(p, fp.COMMANDER, allowed)
+        new, b = fp.cage(p, replace(fp.COMMANDER, cheek_breadth=3.), allowed)
+        np.testing.assert_array_equal(old, new)
+        np.testing.assert_array_equal(a[3:], b[3:])
+        np.testing.assert_array_equal(a[:, 1:], b[:, 1:])
+        self.assertGreater(b[0,0]-a[0,0], 2.5)
+        self.assertGreater(b[2,0]-a[2,0], 1.)
+        self.assertAlmostEqual(b[0,0], -b[1,0])
+
 
 if __name__ == "__main__":
     unittest.main()
