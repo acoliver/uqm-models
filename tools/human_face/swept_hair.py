@@ -483,6 +483,10 @@ def style(mesh: Path, rate=1.0, *, preset=COMMANDER, ear=None, guides=None):
         bundle['lift'] = np.einsum('ij,ij->i', samples-base, normals).reshape(len(samples)//30,30).astype('f')
     result = {key: np.concatenate([bundle[key] for bundle in bundles]) for key in bundles[0]}
     # Reject an invalid guide as a unit. Never move a root or trim at the scalp.
-    from human_face.strand_mesh import collision_mask
-    crossed = collision_mask(result['points'], result['ids'], result['bc'], vertices, faces)
-    return {key: array[~crossed] for key, array in result.items()}
+    from human_face import strand_mesh
+    crossed = strand_mesh.collision_mask(result['points'], result['ids'], result['bc'], vertices, faces)
+    result = {key: array[~crossed] for key, array in result.items()}
+    if guides is not None:
+        result["width"] = strand_mesh.constrain_fiber_widths(
+            result["points"], result["width"], vertices, faces)
+    return result
