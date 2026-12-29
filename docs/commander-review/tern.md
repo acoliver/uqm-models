@@ -1,6 +1,6 @@
-# Tern: a clearer gaze and a shorter return curl
+# Tern portrait: gaze, forelock and neck
 
-[Watch Tern in uniform](station.md) in the [full station reel](station/station.mp4) or [synchronized player](station/index.html). [Commander asset and workflow map](../commander-map.md).
+The [speaking station result](station.md) uses this Tern portrait with the station uniform and folded-arm pose. Watch the [short wide view](station/pilot.mp4), [matched close-up](station/close.mp4), [full station reel](station/station.mp4), or [searchable player](station/index.html). See the [asset map](../commander-map.md).
 
 
 Both blind reviewers narrowly preferred Tern to [Rowan](rowan.md). They saw a gentler gaze, a more distinctive curved forelock and a smoother neck outline. The painting still has more expressive asymmetry and livelier highlights. The jaw meets the throat abruptly in profile.

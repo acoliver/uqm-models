@@ -1,6 +1,6 @@
 # Fir static portrait review
 
-[Open the local matched review](http://127.0.0.1:18742/commander-fir/index.html). It compares Fir and Cypress against the frontal painting at matched scale. The page is served locally for review.
+The [current speaking result](station.md) is Tern in the station uniform with folded arms. Fir and Cypress are earlier static portrait studies. Their matched review gallery and regional maps are workstation-only and are not included in this checkout; this page retains their evidence and methods.
 
 ## Evidence and limits
 
@@ -44,9 +44,11 @@ Both geometry audits passed. The exact six-still replay matched, and protected C
 
 This page documents static portrait evidence and geometry checks. It makes no claim about speech, motion performance or export behavior.
 
-## Fir regional comparisons
+<a name="fir-regional-comparisons"></a>
 
-[Brows](http://127.0.0.1:18742/commander-fir-maps/index.html#brows) · [Cheeks](http://127.0.0.1:18742/commander-fir-maps/index.html#cheeks) · [Chin](http://127.0.0.1:18742/commander-fir-maps/index.html#chin) · [Inferred profile](http://127.0.0.1:18742/commander-fir-maps/profile.html#chin)
+## Historical Fir regional comparisons
+
+Interactive brow, cheek, chin and inferred-profile maps were served from a workstation and are not included in this checkout. The [landmark procedure](landmarks.md) describes the checked-in registration inputs.
 
 Use the two commands in [landmarks](landmarks.md) with Fir PNGs from the matched review and fresh output filenames. For the front use `--name Fir --annotations docs/commander-review/fir-front.json --sampling docs/commander-review/fir-sections.json`. For the side use `docs/commander-review/fir-profile.json` and `--name Fir`. The command-line sampling option uses OpenCV. Use the same detector and image sizes. Only the iris centers drive the front fit. Ten diamonds estimate visible contours and shading, including a very faint chin center. The 83 side pairs use the visible iris and mouth corner. Zoom keeps the same fit. Color switches the display only. Clean comparison hides the marks.
 

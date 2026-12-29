@@ -1,6 +1,6 @@
 # Rowan: temple continuity and rugged likeness
 
-[Six matched views](http://127.0.0.1:18742/commander-rowan/index.html) · [Temple detail](http://127.0.0.1:18742/commander-rowan/index.html#temple) · [Poplar comparison](poplar.md)
+The [current speaking result](station.md) is Tern in the station uniform with folded arms. Rowan is an earlier static portrait study. Its six-view workstation gallery is not included in this checkout. Continue to the [Poplar comparison](poplar.md).
 
 Rowan restores the viewer-right temple and widens the lower cheeks while preserving Poplar’s half-smile. Starting from [Poplar](poplar.md), use `replace(facial_planes.COMMANDER, cheek_breadth=3.45, cheek_taper=8.4)` and set `Portrait.weathering` to 1. The face controls are in `7c515c9`.
 

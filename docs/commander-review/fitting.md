@@ -1,5 +1,7 @@
 # Fit and review the Commander portrait
 
+The [current speaking result](station.md) is Tern in uniform with folded arms. This page covers separate static portrait fitting evidence.
+
 Start each fit from [Carriage](portrait.md). Use Yarrow as the visual control. Cypress (`3618361`) is a static checkpoint with [stills shared for review](cypress.md). Both reviewers saw a smoother neck and better integrated ears in the rear view. They differed on hair movement. The underlying study and rig evidence remain private; this portrait is not a game replacement. The [motion trials](README.md#mhr) use earlier geometry.
 
 ## Run the 101 portable tests

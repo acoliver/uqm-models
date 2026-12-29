@@ -1,6 +1,6 @@
 # Larch static portrait review
 
-[Drawing, Fir and Larch in the local gallery](http://127.0.0.1:18742/commander-larch/index.html) · [Crossed arms](http://127.0.0.1:18742/commander-larch/index.html#pose) · [Fir diagnostics](fir.md#fir-regional-comparisons)
+The [current speaking result](station.md) is Tern in the station uniform with folded arms. The Drawing/Fir/Larch comparison gallery is workstation-only and is not included in this checkout. The checked-in [Fir diagnostics](fir.md#fir-regional-comparisons) retain the relevant written evidence.
 
 Larch keeps Fir’s expression controls, mesh, groom and cameras. The whole-pose comparison was decisive: a faint smile reads more clearly when the brow has some texture and the cheeks cast less shadow. The frontal artwork anchors the comparison. The side guide is inferred and cannot establish a central cleft.
 

@@ -1,6 +1,8 @@
 # Commander Cypress: static portrait review
 
-Cypress (`3618361`) is shared here as a static portrait checkpoint. The [authentic painting](../../characters/races/commander/hero_shirtless.png) anchors the front view. These images are for review only. The underlying study and rig evidence remain private, and Cypress does not replace the in-game Commander.
+The [current speaking result](station.md) is Tern in the station uniform with folded arms. Cypress is a separate static portrait checkpoint.
+
+The authentic painting [anchors the front view](../../characters/races/commander/hero_shirtless.png). These images are for review only. The underlying study and rig evidence remain private, and Cypress does not replace the in-game Commander.
 
 | View | Carriage | Cypress |
 |---|---|---|

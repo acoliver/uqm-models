@@ -1,12 +1,18 @@
-# Commander human study
+# Commander human study: transfer and motion experiments
 
-See the [Tern station review](commander-review/station.md) for the uniform reel and acting notes. This page covers the earlier transfer and motion experiments.
+## Current speaking-shot result
 
-## Verdict
+The latest reader-facing Commander result is Tern speaking in the station uniform with his arms folded. Start at the [results-first review](commander-review/README.md), see the [wide and close views plus full reel](commander-review/station.md), or read the [portable build and `--say` guide](commander-build.md). That fixed-camera 2.5D result retains Tern's face, uniform and folded pose; the face patch moves, and the physical reaction remains open for review.
 
-The historical cut-and-bridge assembly is rejected. Its seam audit passed the null boundary check, but the assembled neck and shoulder transition failed visual review. That method is never recommended. The current evidence below concerns the continuous-surface transfer and a separate motion demonstration. Neither result establishes general human-modeling performance or approval for production use.
+This study covers separate earlier full-image transfer, Blender rig and motion experiments. Their limitations and failures below apply to those experiments. They do not describe the station pair.
 
-## Reproduce the recorded runs
+## Earlier transfer and motion evidence
+
+### Verdict
+
+The historical cut-and-bridge assembly is rejected. Its seam audit passed the null boundary check, but the assembled neck and shoulder transition failed visual review. That method is not recommended. The evidence below concerns a continuous-surface transfer and a separate motion demonstration. Neither result establishes general human-modeling performance or production approval.
+
+### Reproduce the recorded runs
 
 Run from the model repository root, or set `UQM_MODELS_ROOT` to that directory. `UQM_LOCAL_TOOLS` optionally overrides the provisioned local tools directory; otherwise the examples use the sibling `3d` directory. The commands use existing local Blender, Python, models and resources. They do not download or install anything. The study scenes, renders and logs under `scratch/human-lab/` are local experimental media, outside version-controlled assets and outside the game transfer flow.
 
@@ -52,7 +58,7 @@ Use a fresh output directory, or the existing output marked as owned by the moti
 
 **Observed in the saved renders:** the fold does not achieve hand contact. The left hand stops about 38 mm short of the right upper arm. The right hand overlaps the left forearm in 21 polygon pairs. The wrists do not travel, and the fingers stay open until halfway through the fold, making the approach look flat. The head yaw also shows lower-jaw lag, measured up to about 14 mm in the face region. Combined expression keys have hidden eye and mouth-part crossings. These defects remain open despite the passing motion audit.
 
-## Review the scenes and keyframes
+## Review the historical scenes and keyframes
 
 Open the saved scenes in Blender and inspect the actual renders at the paths below. The comparison sheets are indexes, not substitutes for examining individual views.
 
@@ -63,9 +69,9 @@ Open the saved scenes in Blender and inspect the actual renders at the paths bel
 
 Keep two evidence categories separate during review. Detector coordinates and confidence are image observations. Hidden wrist depth, occluded limb geometry, weak-perspective scale and body segment lengths are inferred from priors. A single image does not determine those quantities.
 
-## Remaining failures and limits
+## Limits of these historical experiments
 
-The earlier `human_assembly` bridge result passed its null-boundary seam check but failed visually at the neck/shoulder join. It remains rejected. For the current continuous transfer, `H/complete/transfer/audit.json` establishes topology and isolated-key behavior, while rendered likeness, extreme combined expressions and motion defects require visual review. The fold's hand gap, overlap, flat finger approach and jaw lag remain unresolved.
+The earlier `human_assembly` bridge result passed its null-boundary seam check but failed visually at the neck/shoulder join. It remains rejected. For the continuous transfer, `H/complete/transfer/audit.json` establishes topology and isolated-key behavior, while rendered likeness, extreme combined expressions and motion defects require visual review. The experiment's fold has a hand gap, overlap, flat finger approach and jaw lag.
 
 The Syreen control did not build. `H/from-image/syreen-build.log` records `build_character: no body pose detected` for `characters/races/syreen/hero.png`. It is a failed control, not evidence of a successful second character or a transferable result. The full-image Commander case is one character and one source image. No general claim follows from these runs.
 

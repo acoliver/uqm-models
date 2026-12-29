@@ -1,8 +1,10 @@
 # MPFB motion: all 168 paired frames
 
-[Return to Motion](README.md#motion) · [Frame 48](#hold) · [Native MHR release atlas](release.md)
+The current speaking result is [Tern in the station uniform](station.md), a fixed-camera 2.5D shot with the arms folded. The frames below document a separate earlier rig experiment.
 
-The two cameras share a clock. Each numbered tile shows front at left and quarter at right. Read four tiles across, then down. Adjacent numbers replace the one-frame controls at 24 fps. Open a sheet for the larger view or compare [four frames at the encoded resolution](images/current-film.webp).
+[Return to historical motion notes](README.md#performance) · [Frame 48](#hold) · [Native MHR release atlas](release.md)
+
+This historical motion experiment uses two cameras on a shared clock. Each numbered tile shows front at left and quarter at right. Read four tiles across, then down. Adjacent numbers replace the one-frame controls at 24 fps. Open a sheet for the larger view or compare [four frames from this experiment at the encoded resolution](images/current-film.webp).
 
 ## Frames 1 to 28
 

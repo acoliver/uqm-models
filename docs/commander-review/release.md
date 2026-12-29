@@ -1,6 +1,8 @@
 # Release atlas: 49 steps, three paths
 
-[Return to the sweep](README.md#release) · [Baseline linear](#baseline) · [Staged candidate](#staged) · [New head + tuck](#new) · [Sample counts](#counts)
+The current speaking result is [Tern in the station uniform](station.md), a fixed-camera 2.5D shot with arms folded. This atlas documents a separate historical 3D rig experiment.
+
+[Return to the historical sweep](README.md#release) · [Baseline linear](#baseline) · [Staged candidate](#staged) · [New head + tuck](#new) · [Sample counts](#counts)
 
 Open a sheet to see the full 480 × 480 views. Read left to right in seven columns, then down. Each number replaces one slider step. Switch sheets at the same number to change camera or trajectory. All six sheets show grey clay under matched cameras.
 

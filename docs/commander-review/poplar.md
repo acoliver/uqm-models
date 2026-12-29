@@ -1,6 +1,6 @@
 # Poplar: the wave and half-smile
 
-[Six matched views](http://127.0.0.1:18742/commander-poplar/index.html) · [Hair at three scales](http://127.0.0.1:18742/commander-locks/index.html) · [Larch baseline](larch.md)
+The [current speaking result](station.md) is Tern in the station uniform with folded arms. Poplar's six-view and hair galleries are workstation-only and are not included in this checkout. Continue to the [Larch baseline](larch.md).
 
 The painting groups fine strokes along broad arcs. Larch has individually visible strands, but their reflections often break across those arcs. Poplar gives neighboring fibers a common path and reflection, then varies the bend and the point where each subgroup catches the light. The descending fringe retains its independent return.
 

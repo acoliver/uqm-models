@@ -1,16 +1,20 @@
 # Tern: Commander station dialogue
 
-**[Watch the current full reel](station/station.mp4)** · [Open the synchronized wide/close-up and 240-recording player](station/index.html) · [Commander asset and workflow map](../commander-map.md)
+![Tern speaking with folded arms in station uniform, zero-based frame index 120 of the reviewed pilot](station/preview.png)
 
-The two `GIVE_FUEL` views match the earlier mechanics clip: 182 frames at 24 fps, 1280 × 720. Pause on a closure, step a frame and switch views at the same time. The station tab loads the 63.3 MB reel once for seeking because the local server returns whole files even for range requests.
+[Short wide pilot](station/pilot.mp4) · [matched close-up](station/close.mp4) · **[full station dialogue reel](station/station.mp4)** · [searchable synchronized player](station/index.html) · [asset map](../commander-map.md) · [portable build](../commander-build.md)
+
+The short `GIVE_FUEL` views are a matched 182-frame pair at 24 fps and 1280 × 720. Tern retains the reviewed face, uniform and folded-arm pose. A 2.5D face patch moves for speech while the head, torso and arms stay fixed. The physical reaction to the news remains open for review. The folded-arm body stays fixed throughout.
+
+The complete reel covers 240 recordings and 88,355 frames. Pause on a closure, step a frame and switch the short views at the same frame. The station tab loads the 63.3 MB reel once for seeking because the local server returns whole files even for range requests.
 
 The [review directory](station/) includes the three selected MP4s, chapter data and player. After cloning, run `python3 -m http.server 8080 --bind 127.0.0.1 --directory docs/commander-review/station` from the repository root and visit `http://127.0.0.1:8080/`. The player fetches local media over HTTP. The raw game recordings and intermediate renders remain outside Git.
 
-## Review status
+## Review status and cues
 
-**Keep the [Tern portrait](tern.md) and uniform from `93fbe5a`.** Only the facial patch moves. The head and body stay fixed, and the Commander delivers “WHAT?” with a deadpan expression. The next acting pass should work on his physical reaction to the news while preserving the timing of the recording.
+**Retain the [Tern portrait](tern.md), uniform and folded-arm pose from `93fbe5a`.** Only the facial patch moves in the speaking views. The head and body stay fixed, and the Commander delivers “WHAT?” with a deadpan expression. The physical reaction to the news remains an open review cue; this page does not claim hero approval.
 
-Two cues to compare in the [chapter list](station/chapters.json): search for `commander-005` at 00:48.042 (another lost lander) and `commander-018` at 03:18.417 (missing energy cores). Both open with an exclamation. The audio checks below measure synchronization; judge the reaction by watching the shot.
+In the full-reel [chapter list](station/chapters.json), compare `commander-005` at 00:48.042 (another lost lander) and `commander-018` at 03:18.417 (missing energy cores). Both open with an exclamation. The audio checks below measure synchronization; judge the reaction by watching the reel.
 
 ## Uniform in the wide shot
 
@@ -34,7 +38,7 @@ The aligner uses approximate pronunciations and expands numbers and ship referen
 
 ## Reproduce the short views
 
-[Rebuild the talking Commander](../commander-build.md): render the 182-frame `GIVE_FUEL` wide shot and close-up, then verify both against the reviewed MP4s. The recipe uses the static Tern pose and animates the face from the recording and its timed cues. The workstation procedure below describes the original full-reel pipeline.
+[Rebuild Tern's two speaking views](../commander-build.md) from the portable recipe and verify them against the reviewed MP4s. Its `--say TEXT` option synthesizes fresh dialogue and phone timing on a dynamic timeline. The recipe covers these short views only. The workstation procedure below describes the separate full-reel pipeline.
 
 ## Workstation replay
 

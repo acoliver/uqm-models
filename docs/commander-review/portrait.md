@@ -1,6 +1,6 @@
 # Commander portrait checkpoint: Carriage
 
-This is the static version reviewed on 27 December 2026. Each lossless WebP preserves the RGB pixels of the delivered PNG. The [original painting](../../characters/races/commander/hero_shirtless.png) supplies the front view (crop `423,0,686,305`). The study used an AI interpretation for the side. Its cheek depth, ear anatomy and neck length are hypotheses.
+The current speaking result is [Tern in the station uniform](station.md), a separate fixed-camera 2.5D shot with folded arms. This page records the static Carriage portrait reviewed on 27 December 2026. Each lossless WebP preserves the RGB pixels of the delivered PNG. The [original painting](../../characters/races/commander/hero_shirtless.png) supplies the front view (crop `423,0,686,305`). The study used an AI interpretation for the side. Its cheek depth, ear anatomy and neck length are hypotheses.
 
 | Front | Three-quarter |
 | --- | --- |
@@ -8,7 +8,7 @@ This is the static version reviewed on 27 December 2026. Each lossless WebP pres
 | Profile | Crossed arms |
 | [![Right-facing profile](images/carriage-profile.webp)](images/carriage-profile.webp) | [![Crossed arms and shirt](images/carriage-pose.webp)](images/carriage-pose.webp) |
 
-The turn shows a clearer rear jaw angle and a distinct neck. The review also identified problems: the cheek looks flat from the side and swollen below the eye, the ear lacks inner folds, the nape turns abruptly, and the hairline and highlights have lost variation. Keep these views as the baseline for the next comparison. The game GLB and the [motion trials](README.md) use different geometry.
+The turn shows a clearer rear jaw angle and a distinct neck. The review also identified problems: the cheek looks flat from the side and swollen below the eye, the ear lacks inner folds, the nape turns abruptly, and the hairline and highlights have lost variation. These are findings for this dated static checkpoint. The game GLB and the [historical motion trials](README.md#historical-fold-motion-and-mouth-experiments) use different geometry.
 
 ## What a clone contains
 

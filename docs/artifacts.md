@@ -26,13 +26,14 @@ Commit the changed binary and any matching manifest changes together. The verifi
 
 ## Commander source lineage
 
-For the current [Tern uniform reel and searchable player](commander-review/station.md), see the Commander review. The earlier speech clip and Blender scene below have separate histories.
+For the Tern uniform reel and searchable player, see the [station review](commander-review/station.md). The separate staged Blender speech scene and its review clip have their own history.
 
-The current working Commander speech scene is `characters/commander/source/Commander_Speaking.blend`. Its recorded progression runs from the tailored base through `arm_mass`, trials `t01` to `t04`, and the latest `t06` scene. The earlier tailored scene remains recoverable from `26b5ed6:characters/commander/source/tailored_speech_01/Commander_Speaking.blend`:
+The staged rig scene `characters/commander/source/Commander_Speaking.blend` records a progression from the tailored base through `arm_mass`, trials `t01` to `t04`, and `t06`. The earlier tailored scene remains recoverable from `26b5ed6:characters/commander/source/tailored_speech_01/Commander_Speaking.blend`:
 
 ```sh
+mkdir -p tmp
 git show 26b5ed6:characters/commander/source/tailored_speech_01/Commander_Speaking.blend \
-  > /tmp/Commander_Speaking-tailored.blend
+  > tmp/Commander_Speaking-tailored.blend
 ```
 
 The separate `characters/commander/speech/Commander_Speaking.mp4` is a review clip. It is not a render matched to the `t06` scene. Other distinct head and rig studies are kept under `reviews/` and can be inspected with `git log -- <path>` and recovered with `git show COMMIT:<path>`.

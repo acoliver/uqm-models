@@ -1,20 +1,24 @@
 # UQM character models
 
-[Latest Commander film: Tern in uniform](docs/commander-review/station/station.mp4) · [play and search in the local station player](docs/commander-review/station/index.html) · [Commander asset and workflow map](docs/commander-map.md).
+## Commander: Tern speaking in station uniform
 
-[Rebuild the talking Commander](docs/commander-build.md): render the 182-frame `GIVE_FUEL` wide shot and close-up, then verify both against the reviewed MP4s.
+![Tern speaking with his arms folded in the station uniform, zero-based frame index 120 of the reviewed pilot](docs/commander-review/station/preview.png)
 
-[Station reel review and status](docs/commander-review/station.md): compare the wide shot and close-up, inspect the folded-arm uniform, and search all 240 recordings.
+The reviewed station work pairs Tern's retained face, uniform and folded-arm pose with a speaking face patch in a fixed-camera 2.5D composite. The torso and arms remain still. The physical reaction to the news remains open for review.
 
-[Earlier Commander portrait checkpoint](docs/commander-review/portrait.md): inspect the four delivered static views and reproduce the head fit and groom with the study inputs.
+**Watch:** [short wide pilot](docs/commander-review/station/pilot.mp4) · [matched close-up](docs/commander-review/station/close.mp4) · [full station dialogue reel](docs/commander-review/station/station.mp4) · [searchable local player](docs/commander-review/station/index.html)
 
-[Illustrated Commander review](docs/commander-review/README.md): compare the concept with the folded pose, arm release and speech trials.
+**Review and reproduce:** [station cues, evidence and status](docs/commander-review/station.md) · [build both views or synthesize fresh dialogue with `--say`](docs/commander-build.md) · [asset and workflow map](docs/commander-map.md) · [illustrated Commander review and historical studies](docs/commander-review/README.md)
 
-Open current glTF models under [characters/races](characters/races). Each character keeps the same `model.glb` path across revisions. Separate props have their own `props.glb`. Zoq, Fot and Pik each have a subdirectory. [Commander working scenes](characters/commander/source) include rig and hair experiments. They are work in progress.
+The two short views are a matched 182-frame, 24 fps, 1280 × 720 `GIVE_FUEL` pair. The portable build reproduces them byte-for-byte from the checked-in image, oral, timing and rendering inputs plus the original external Ogg. On Linux, `--say TEXT` uses stock Flite to synthesize new audio, timed phones and both views without the Ogg. The full reel contains 240 recordings and 88,355 frames; rebuilding it requires the workstation's external recordings and alignment pipeline.
 
-The [Commander human study](docs/commander-study.md) summarizes the historical rejected bridge, current transfer and motion evidence, review paths, and known failures.
+## Models and sources
 
-A full clone contains the meshes, selected editable scenes, source art and eligible race movies and Blender scenes as ordinary Git blobs. No LFS installation or AI weights are needed to open a GLB. The [source guide](docs/sources.md) explains external dependencies. Tools, [generation recipes](docs/recipes.md), production skills and [pinned dependency metadata](recipes/models.json) are included. Keep downloaded weights and software outside this checkout.
+Open current glTF models under [characters/races](characters/races). Each character keeps the same `model.glb` path across revisions. Separate props have their own `props.glb`. Zoq, Fot and Pik each have a subdirectory. [Commander working scenes](characters/commander/source) include rig and hair experiments. They are work in progress and are distinct from the fixed-camera Tern station composite.
+
+The [Commander human study](docs/commander-study.md) documents earlier transfer and motion experiments. The [source guide](docs/sources.md) explains external dependencies. Tools, [generation recipes](docs/recipes.md), production skills and [pinned dependency metadata](recipes/models.json) are included. Keep downloaded weights and software outside this checkout.
+
+A full clone contains the meshes, selected editable scenes, source art and eligible race movies and Blender scenes as ordinary Git blobs. No LFS installation or AI weights are needed to open a GLB.
 
 ## Check a clone
 
@@ -42,8 +46,8 @@ git commit -m 'Refine the Ur-Quan mesh'
 Use `git log --oneline -- <path>` to find revisions. Recover or inspect a prior binary with `git show COMMIT:<path>`, writing it to a fresh location so the current file remains untouched. For example:
 
 ```sh
-git log --oneline -- characters/races/urquan/model.glb
-git show COMMIT:characters/races/urquan/model.glb > /tmp/urquan-model.glb
+mkdir -p tmp
+git show COMMIT:characters/races/urquan/model.glb > tmp/urquan-model.glb
 ```
 
 Use the same workflow for movie, Blender-scene and Commander development sources. For a Blender edit, save to a fresh temporary file, validate it, replace the stable repository path, then run `python3 scripts/record_revision.py <path>` and commit the file with its manifest update. Do not create numbered copies or a release bundle. Enable the pre-commit guard once per clone with `git config --local core.hooksPath .githooks`. It rejects LFS pointers, common checkpoint formats, numbered GLB, MP4 and Blender copies and blobs of 100 MiB or more.

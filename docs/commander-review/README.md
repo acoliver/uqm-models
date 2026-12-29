@@ -1,13 +1,34 @@
-# Commander review: can this fold open into speech?
+# Tern speaking in the station uniform
 
-**[Watch the current Tern station reel](station/station.mp4)** · [Open the searchable player](station/index.html) · [Commander asset and generation map](../commander-map.md)
+![Tern speaking with folded arms in station uniform, zero-based frame index 120 of the reviewed pilot](station/preview.png)
 
-[Rebuild the talking Commander](../commander-build.md): render the 182-frame `GIVE_FUEL` wide shot and close-up, then verify both against the reviewed MP4s.
+**[Watch the short wide pilot](station/pilot.mp4)** · **[Watch the matched close-up](station/close.mp4)** · [Full 240-recording station dialogue reel](station/station.mp4) · [Search and frame-step in the local player](station/index.html)
 
-**[Tern station reel review and status](station.md)**
+Tern keeps the reviewed face, uniform and folded-arm pose. In the matched 182-frame, 24 fps, 1280 × 720 `GIVE_FUEL` pair, a 2.5D face patch animates the speech while the head, torso and arms stay fixed. The folded-arm body remains fixed throughout. The physical reaction to the news remains open for review; no hero approval is recorded.
 
-**Static portrait studies:** [landmark method](landmarks.md) · [Fir review and repeatable checks](fir.md) · [Larch comparison and material settings](larch.md) · [Poplar hair and expression](poplar.md) · [Rowan temple and likeness](rowan.md) · [Tern gaze, forelock and neck](tern.md).
-**[Compare Cypress with Carriage](cypress.md)** in six views. The [fitting guide](fitting.md) covers the ear, jaw, neck and hair changes. The motion trials below use earlier geometry.
+The embedded still is zero-based source frame index **120** of the tracked `pilot.mp4`, a natural mid-speech frame showing the face, uniform and crossed arms. It has no autoplay and loads directly from this repository.
+
+## Review the result
+
+- [Review status, reaction cues, synchronization checks and reel findings](station.md)
+- [Search the complete reel](station/index.html) for any of its 240 recordings; the reviewed reel contains 88,355 frames.
+- In the full reel, compare `commander-005` at 00:48.042 and `commander-018` at 03:18.417 for reactions to bad news. Judge the physical response in the reel.
+
+## Rebuild the two views or synthesize new dialogue
+
+The [portable build guide](../commander-build.md) documents the reproducible `GIVE_FUEL` pair and Linux `--say TEXT` workflow. The fixed-camera recipe rebuilds both short views byte-for-byte from tracked images, oral data, timed phones and rendering code, plus the original external Ogg. `--say` uses stock Flite to create fresh audio, timed phones and wide/close views on a dynamic timeline without that Ogg. Neither workflow rebuilds the complete station reel.
+
+## Commander review guide
+
+- [Asset and workflow map](../commander-map.md)
+- [Tern portrait lineage and comparison](tern.md)
+- [Earlier delivered portrait checkpoint](portrait.md)
+- [Portrait landmarks](landmarks.md) · [Fir](fir.md) · [Larch](larch.md) · [Poplar](poplar.md) · [Rowan](rowan.md) · [Cypress and Carriage](cypress.md) · [fitting guide](fitting.md)
+- [Commander transfer and motion study](../commander-study.md)
+
+## Historical fold, motion and mouth experiments
+
+The material below records earlier 3D rig, fold-release and oral experiments. Its candidate and rejection labels describe those specific historical tests. They do not describe or supersede the Tern station pair above. Existing section anchors are retained for citations.
 
 <a name="mhr"></a>
 
@@ -74,7 +95,7 @@ Both drawings share a 66 px eye span. Coordinates are full-image pixels, x right
 
 These widths come from cuts across the posed arm, perpendicular to the estimated limb axes. Overlap hides part of the forearm boundary. The neutral widths in the next test use different stations and measure the mesh directly.
 
-[Next: fuller arms](#buff-transfer) · [Reference traces](#targets) · [Guide](#guide)
+Within this historical study: [fuller-arm transfer](#buff-transfer) · [reference traces](#targets) · [guide](#guide)
 
 <a name="buff-transfer"></a>
 
@@ -346,7 +367,7 @@ The isolated blink reaches 94.2% closure and jaw opening changes lip gap by 27.1
 
 **Frame 48 · held fold.** The synchronized MPFB demonstration puts front and quarter cameras in one movie. [Step through all 168 frames](motion.md) at 24 fps or [jump to frame 48](motion.md#hold).
 
-| Current MPFB motion · frames 1, 48, 104, 158 | Earlier dressed MPFB speaker · frame 161 |
+| Historical MPFB motion study · frames 1, 48, 104, 158 | Earlier dressed MPFB speaker · frame 161 |
 |---|---|
 | [![Neutral, hold, head turn and open arms](images/current-film.webp)](images/current-film.webp) | [![Dressed speaker from the separate recording](images/speaking-film.webp)](images/speaking-film.webp) |
 | Separate motion test built from a calibrated transfer. Watch the fingertips on approach and the jaw on the turn. | [Existing speaking movie with audio](../../characters/commander/speech/Commander_Speaking.mp4). Independent timing, 182 frames. Use the costume and expression for reference. |

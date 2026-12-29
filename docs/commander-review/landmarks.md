@@ -1,6 +1,6 @@
 # Map a frontal portrait against the drawing
 
-The local [Cypress comparison](http://127.0.0.1:18742/commander-landmarks/index.html) uses the original 263 × 305 crop and the 800 × 960 Cypress front. It needs the review server. The generator also works offline. Run from the models checkout with the same MediaPipe task and Python environment as [the face workflow](../human-face.md):
+The [current speaking result](station.md) is Tern in the station uniform with folded arms. The Cypress comparison gallery is workstation-only and is not included in this checkout. Its generator also works offline. The study uses the original 263 × 305 crop and the 800 × 960 Cypress front. Run from the models checkout with the same MediaPipe task and Python environment as [the face workflow](../human-face.md):
 
 ```sh
 export PYTHONPATH=tools
@@ -26,9 +26,11 @@ I repeated detection with scale and edge padding `(1,0), (.85,0), (1.3,0), (1,.0
 
 The small eye and mouth changes warrant separate expression studies. Chin height alone is inconclusive. Inspect lighting, curvature and profile before changing depth. A front landmark match cannot establish character, hairstyle, ear anatomy or expression quality.
 
-## Map the whole profile
+<a name="map-the-whole-profile"></a>
 
-[Full head](http://127.0.0.1:18742/commander-profile-map/index.html) · [Ear](http://127.0.0.1:18742/commander-profile-map/index.html#ear) · [Hair](http://127.0.0.1:18742/commander-profile-map/index.html#hair) · [Face](http://127.0.0.1:18742/commander-profile-map/index.html#face) · [Jaw and neck](http://127.0.0.1:18742/commander-profile-map/index.html#neck)
+## Historical profile map
+
+The whole-head and ear, hair, face, jaw and neck interactive map is workstation-only and is not included in this checkout. The static evidence and source annotation data remain in this study.
 
 The only original portrait is frontal. The profile guide is an AI interpretation. All 80 pairs were marked by hand, including 21 around the ear. Hollow points indicate especially uncertain correspondences. The rear contour follows the hair; it cannot establish the shape of the skull underneath. The two insertion marks estimate where the visible ear joins the head. The upper rim and free tip have separate marks. Shading can obscure all four.
 
