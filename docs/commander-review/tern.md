@@ -1,8 +1,7 @@
 # Tern: a clearer gaze and a shorter return curl
 
-[Watch Tern in uniform](station.md) in two matched speech clips and the complete station reel.
+[Watch Tern in uniform](station.md) in the [full station reel](station/station.mp4) or [synchronized player](station/index.html). [Commander asset and workflow map](../commander-map.md).
 
-[Painting, Rowan and Tern](http://127.0.0.1:18742/commander-tern/index.html) · [Eyes](http://127.0.0.1:18742/commander-tern/index.html#eyes) · [Forelock](http://127.0.0.1:18742/commander-tern/index.html#wave) · [Neck](http://127.0.0.1:18742/commander-tern/index.html#neck)
 
 Both blind reviewers narrowly preferred Tern to [Rowan](rowan.md). They saw a gentler gaze, a more distinctive curved forelock and a smoother neck outline. The painting still has more expressive asymmetry and livelier highlights. The jaw meets the throat abruptly in profile.
 

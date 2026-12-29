@@ -1,0 +1,14 @@
+[
+  {
+    "id": "commander-001",
+    "path": "sc2/content/addons/3dovoice/commander/commander-001.ogg",
+    "text": "We do have a small amount of Starship fuel which is of no use to our power systems.\nWe will now transport 5 units to your vessel.",
+    "phrase": "GIVE_FUEL",
+    "rate": 11025,
+    "samples": 80992,
+    "segment_timings": [
+      4643
+    ],
+    "speaker": "Commander Hayes"
+  }
+]

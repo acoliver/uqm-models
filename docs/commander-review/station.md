@@ -1,6 +1,6 @@
 # Tern: Commander station dialogue
 
-[Wide shot](http://127.0.0.1:18742/commander-station-uniform/index.html) · [Close-up](http://127.0.0.1:18742/commander-station-uniform/index.html#close) · [Search 240 recordings](http://127.0.0.1:18742/commander-station-uniform/index.html#station)
+**[Watch the current full reel](station/station.mp4)** · [Open the synchronized wide/close-up and 240-recording player](station/index.html) · [Commander asset and workflow map](../commander-map.md)
 
 The two `GIVE_FUEL` views match the earlier mechanics clip: 182 frames at 24 fps, 1280 × 720. Pause on a closure, step a frame and switch views at the same time. The station tab loads the 63.3 MB reel once for seeking because the local server returns whole files even for range requests.
 
@@ -32,9 +32,13 @@ The aligner uses approximate pronunciations and expands numbers and ship referen
 - `uniform/result.json`: 88,355 decoded frames (1:01:21.458), all timestamps within 1 ms. Across 240 source waveforms, the lowest correlation was 0.99479 and all measured offsets were zero samples. This checks audio placement; individual phone times remain estimates.
 - Each chapter had measurable mouth motion. Mean absolute changes between frames were below 0.001 gray levels for the arms and sampled background. `uniform/views.log` checks 132 decoded frames, including every repaired line. Maximum mean absolute errors on a 0–255 scale were 2.97 for the face and 2.02 for the uniform.
 
+## Reproduce the short views
+
+[Rebuild the talking Commander](../commander-build.md): render the 182-frame `GIVE_FUEL` wide shot and close-up, then verify both against the reviewed MP4s. The recipe uses the static Tern pose and animates the face from the recording and its timed cues. The workstation procedure below describes the original full-reel pipeline.
+
 ## Workstation replay
 
-Run from `scratch/human-lab/pose-system/repair/model-study/facet/radio` with the original checkout, Tern frames, oral meshes, local Ogg files and private Python 3.11 environment. Git holds the speech controls and tests. The workstation holds the drivers, aligned cues, FFmpeg 7.0.2, PocketSphinx 5.1.1, NumPy, SciPy, OpenCV and Numba. The station reel uses H.264 CRF 19 with a maximum keyframe interval of 960 frames and 80 kb/s mono AAC. The short views retain the previous settings.
+Run from `scratch/human-lab/pose-system/repair/model-study/facet/radio` with the original checkout, Tern frames, oral meshes, local Ogg files and private Python 3.11 environment. Git holds the speech controls and tests. The workstation holds the full-reel drivers and aligned cues, FFmpeg 7.0.2, PocketSphinx 5.1.1, NumPy, SciPy, OpenCV and Numba. The station reel uses H.264 CRF 19 with a maximum keyframe interval of 960 frames and 80 kb/s mono AAC. The short views retain the previous settings.
 
 The workstation keeps the original inputs and a second manifest for the uniform. Rebuild the wardrobe from the frozen base, compare it to the reviewed version and render into a fresh directory:
 

@@ -1,6 +1,10 @@
 # UQM character models
 
-[Commander station reel](docs/commander-review/station.md): watch Tern in uniform, compare the wide shot and close-up, or search all 240 recordings in the [player included with the clone](docs/commander-review/station/).
+[Latest Commander film: Tern in uniform](docs/commander-review/station/station.mp4) · [play and search in the local station player](docs/commander-review/station/index.html) · [Commander asset and workflow map](docs/commander-map.md).
+
+[Rebuild the talking Commander](docs/commander-build.md): render the 182-frame `GIVE_FUEL` wide shot and close-up, then verify both against the reviewed MP4s.
+
+[Station reel review and status](docs/commander-review/station.md): compare the wide shot and close-up, inspect the folded-arm uniform, and search all 240 recordings.
 
 [Earlier Commander portrait checkpoint](docs/commander-review/portrait.md): inspect the four delivered static views and reproduce the head fit and groom with the study inputs.
 

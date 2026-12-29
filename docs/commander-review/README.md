@@ -1,6 +1,10 @@
 # Commander review: can this fold open into speech?
 
-**[Tern station reel review: uniform and 240 recordings](station.md)** · [review status](station.md#review-status)
+**[Watch the current Tern station reel](station/station.mp4)** · [Open the searchable player](station/index.html) · [Commander asset and generation map](../commander-map.md)
+
+[Rebuild the talking Commander](../commander-build.md): render the 182-frame `GIVE_FUEL` wide shot and close-up, then verify both against the reviewed MP4s.
+
+**[Tern station reel review and status](station.md)**
 
 **Static portrait studies:** [landmark method](landmarks.md) · [Fir review and repeatable checks](fir.md) · [Larch comparison and material settings](larch.md) · [Poplar hair and expression](poplar.md) · [Rowan temple and likeness](rowan.md) · [Tern gaze, forelock and neck](tern.md).
 **[Compare Cypress with Carriage](cypress.md)** in six views. The [fitting guide](fitting.md) covers the ear, jaw, neck and hair changes. The motion trials below use earlier geometry.
