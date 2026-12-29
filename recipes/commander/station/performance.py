@@ -24,9 +24,16 @@ def channels(row,pcm,n):
     sound=np.frombuffer(pcm,dtype="<i2").astype(float)
     times=np.arange(n)/24
     off=np.rint((times+.026)*11025).astype(int)
-    rms=np.sqrt(np.mean(np.pad(sound,(350,6000))[off[:,None]+np.arange(700)]**2,axis=1))
+    right=max(6000,int(off[-1])+700-len(sound)-350) if n else 6000
+    rms=np.sqrt(np.mean(np.pad(sound,(350,right))[off[:,None]+np.arange(700)]**2,axis=1))
     power=gaussian_filter1d(rms,.64)/max(1e-8,np.percentile(rms,86))
-    g=gestures(track(row['id']),np.clip(power**.55-.038,0,1))
+    phones=row.get('phones')
+    generated=phones is not None
+    if not generated:
+        phones=track(row['id'])
+    else:
+        phones=[(phone.upper(),start,end) for phone,start,end in phones]
+    g=gestures(phones,np.clip(power**.55-.038,0,1),bridge_gaps=generated)
     # Use deterministic gaps near a clause break for occasional blinks.
     rng=np.random.default_rng(sum(ord(c)*(i+7) for i,c in enumerate(row['id'])))
     blink=np.zeros(n); i=rng.integers(61,110)

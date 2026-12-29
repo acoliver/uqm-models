@@ -53,6 +53,30 @@ def test_output_must_be_inside_project_and_fresh(tmp_path):
         MODULE.validate_output(project, tmp_path / "outside")
 
 
+def test_say_synthesizes_wave_and_fresh_timed_phones(tmp_path):
+    wav = tmp_path / "speech.wav"
+    pcm, phones = MODULE.synthesize("Sam I am.", wav)
+
+    assert wav.is_file() and wav.stat().st_size > 1000
+    assert len(pcm) > 1000 and len(pcm) % 2 == 0
+    assert phones
+    assert all(len(phone) == 3 and phone[0] for phone in phones)
+    assert phones[0][1] == 0
+    assert all(0 <= start < end for _, start, end in phones)
+    assert phones[-1][2] <= len(pcm) / (2 * 11025)
+    assert {phone for phone, _, _ in phones} & {"S", "AE", "M", "AY"}
+    other_pcm, other_phones = MODULE.synthesize("A second short line.", tmp_path / "other.wav")
+    assert other_pcm and other_phones
+    assert other_phones != phones
+
+
+def test_say_cli_is_separate_from_reviewed_voice_replay():
+    import inspect
+
+    parameters = inspect.signature(MODULE.build_say).parameters
+    assert {"text", "destination", "ffmpeg"} <= set(parameters)
+    assert "--say" in inspect.getsource(MODULE.main)
+
 def test_assemble_views_with_only_the_recipe_inputs(tmp_path):
     """The portable recipe must not depend on a saved station composite."""
     import os

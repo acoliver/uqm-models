@@ -2,7 +2,7 @@
 
 [Wide shot](commander-review/station/pilot.mp4) · [Close-up](commander-review/station/close.mp4) · [Asset map](commander-map.md) · [Full station reel](commander-review/station.md)
 
-[`build_commander.py`](../scripts/build_commander.py) renders the two `GIVE_FUEL` views at 1280 × 720, 24 fps, 182 frames each. It starts from Tern's fixed-camera images. It animates the face, composites the uniform and encodes the original speech. The body stays in the folded-arm pose. Regenerating the underlying portrait or the full 240-recording reel is outside this build.
+[`build_commander.py`](../scripts/build_commander.py) renders the two Commander views at 1280 × 720 and 24 fps. `--voice` replays the reviewed `GIVE_FUEL` source at its fixed 182-frame duration. `--say` synthesizes new dialogue, derives fresh phone timing from that same Flite utterance and pads each render through a short resting tail. Both paths start from Tern's fixed-camera images, animate the face and composite the uniform. The body stays in the folded-arm pose. Regenerating the underlying portrait or the full 240-recording reel is outside this build.
 
 ## Run from the repository root
 
@@ -26,6 +26,17 @@ Choose a fresh output directory inside the checkout for each run. Open `tmp/comm
 ```sh
 python3 scripts/build_commander.py --verify --output tmp/commander-demo
 ```
+
+## Synthesize new dialogue
+
+On Linux, `--say` uses the installed Flite `cmu_us_rms` stock male voice through its shared libraries. It does not read the recorded pilot, catalog, existing phone cues or previous videos. Flite provides both the synthesized waveform and the utterance's timed `Segment` relation. The waveform is resampled from Flite's native rate to 11,025 Hz for the station renderer, while phone intervals remain on the original utterance clock. The output folder must be fresh and inside this checkout.
+
+```sh
+"$COMMANDER_PYTHON" -B scripts/build_commander.py \
+  --say 'Sam I am.' --ffmpeg "$FFMPEG" --output tmp/commander-sam
+```
+
+This writes `wide.mp4`, `close.mp4`, `speech.wav`, `phones.json` and per-view JSON manifests. The manifests include the dynamic frame count and duration. The 12-frame tail is half a second at 24 fps, so the mouth has time to return to rest after short dialogue. Other short English text can be supplied in the same `--say TEXT` argument.
 
 ## How the pictures are made
 

@@ -140,3 +140,47 @@ def build_pilot(voice, destination, Stage):
         manifest = {"id": row["id"], "phrase": row["phrase"], "frames": frames, "fps": FPS,
                     "duration": frames / FPS, "source_pcm_sha256": pcm_sha256(pcm), "audio_samples": len(pcm) // 2}
         (destination / filename.replace(".mp4", ".json")).write_text(json.dumps(manifest, indent=2) + "\n")
+
+
+
+def build_say(pcm, phones, text, destination, Stage):
+    """Render fresh synthesized audio and its Flite Segment alignment."""
+    frames = int(np.ceil(len(pcm) / 2 * FPS / RATE)) + 12
+    end_sample = (frames * RATE + FPS // 2) // FPS
+    outputs = [Path(name) for name in ("wide.mp4", "close.mp4", "wide.json", "close.json", "phones.json", "speech.wav")]
+    require_fresh_outputs(destination, outputs)
+    with tempfile.TemporaryDirectory(dir=os.environ.get("TMPDIR")) as scratch:
+        audio = Path(scratch) / "speech-padded.wav"
+        with wave.open(str(audio), "wb") as out:
+            out.setnchannels(1)
+            out.setsampwidth(2)
+            out.setframerate(RATE)
+            out.writeframes(fit_pcm(pcm, end_sample))
+        for close, filename in ((False, "wide.mp4"), (True, "close.mp4")):
+            stage = Stage(close=close)
+            row = {"id": "generated-dialogue", "phones": phones}
+            iterator = iter(stage.frames(row, np.frombuffer(pcm, dtype="<i2"), frames))
+            x, y, patch = next(iterator)
+            validate_patch(x, y, patch, (HEIGHT, WIDTH))
+
+            def generate():
+                yield patch
+                for px, py, frame in iterator:
+                    validate_patch(px, py, frame, (HEIGHT, WIDTH))
+                    if (px, py) != (x, y):
+                        raise ValueError("Stage patch location changed within a clip")
+                    yield frame
+
+            encode_patch_video(destination / filename, stage.base, generate,
+                               (x, y), patch.shape[:2], frames, audio)
+            manifest = {"text": text, "voice": "Flite cmu_us_rms", "frames": frames,
+                        "fps": FPS, "duration": frames / FPS, "audio_samples": len(pcm) // 2,
+                        "sample_rate": RATE, "phone_track": "phones.json"}
+            (destination / filename.replace(".mp4", ".json")).write_text(
+                json.dumps(manifest, indent=2) + "\n")
+    with wave.open(str(destination / "speech.wav"), "wb") as out:
+        out.setnchannels(1)
+        out.setsampwidth(2)
+        out.setframerate(RATE)
+        out.writeframes(pcm)
+    (destination / "phones.json").write_text(json.dumps({"text": text, "phones": phones}, indent=2) + "\n")
