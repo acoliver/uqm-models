@@ -12,6 +12,12 @@ The reviewed station work pairs Tern's retained face, uniform and folded-arm pos
 
 The two short views are a matched 182-frame, 24 fps, 1280 × 720 `GIVE_FUEL` pair. The portable build reproduces them byte-for-byte from the checked-in image, oral, timing and rendering inputs plus the original external Ogg. On Linux, `--say TEXT` uses stock Flite to synthesize new audio, timed phones and both views without the Ogg. The full reel contains 240 recordings and 88,355 frames; rebuilding it requires the workstation's external recordings and alignment pipeline.
 
+## Syreen: Talana portrait study
+
+[Review the two performances and comparisons](docs/syreen-review/README.md) · [open the local player](docs/syreen-review/index.html) · [render a frame](recipes/syreen/portrait/README.md) · [upstream authoring research](recipes/syreen/authoring/README.md)
+
+This is an unapproved character study. The pose, face and hair still need visual review. The game assets under `characters/races/syreen` are unchanged.
+
 ## Models and sources
 
 Open current glTF models under [characters/races](characters/races). Each character keeps the same `model.glb` path across revisions. Separate props have their own `props.glb`. Zoq, Fot and Pik each have a subdirectory. [Commander working scenes](characters/commander/source) include rig and hair experiments. They are work in progress and are distinct from the fixed-camera Tern station composite.

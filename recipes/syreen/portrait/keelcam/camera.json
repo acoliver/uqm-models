@@ -1,0 +1,33 @@
+{
+  "projection": "orthographic",
+  "frame_px": [
+    972,
+    428
+  ],
+  "matrix": [
+    [
+      0.5156626506024097,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      -0.5078285762520784,
+      0.17364817766693033
+    ],
+    [
+      -0.0,
+      0.08954387956800745,
+      0.984807753012208
+    ],
+    [
+      546.0963855421687,
+      209.4698795180723,
+      0.0
+    ]
+  ],
+  "convention": "row vector [X,Y,Z,1] @ matrix -> [pixelX,pixelY,depth]",
+  "depth_order": "larger depth is nearer the camera (Umbra raster depth convention)",
+  "source_pose": "daybreakfit/curve/day-bed.npz",
+  "camera_basis": "daybreakfit/umbra/day/cameras.json front; pixel scale 428/830"
+}

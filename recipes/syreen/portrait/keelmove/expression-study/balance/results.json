@@ -1,0 +1,11 @@
+{
+  "corner_bias_003_0_mm": 0.18949017073236973,
+  "right_minus_left_seam_040_0_mm": -0.4616819948050761,
+  "left_seam_change_mm": 0.0,
+  "projected_vertex_697_displacement_mm_at_yaw_0": 2.199964267921169,
+  "normal_constraints": {
+    "native_states": 211,
+    "minimum_signed_area_ratio": 0.3663868161696346,
+    "required_minimum_signed_area_ratio": 0.15
+  }
+}

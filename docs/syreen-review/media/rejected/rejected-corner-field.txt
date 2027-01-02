@@ -1,0 +1,39 @@
+Rejected: lower rim vertices 2743 and 3483 are central. Raising them creates two spikes. See lips.jpg.
+
+oral.py
+    # The native bridge ends at a coarse upper/lower pair on each side. A
+    # compact 3D field around the lower corner softens the visible notch while
+    # carrying the change into its incident contour ring.
+    for corner, side in ((2743, 1.0), (3483, -1.0)):
+        corner_distance = np.linalg.norm(points - points[corner], axis=1)
+        corner_field = np.exp(-0.5 * np.square(corner_distance / 8.0))
+        lateral = np.clip((side * (points[:, 0] - seam[0]) - 0.5) / 3.5, 0.0, 1.0)
+        lateral = lateral * lateral * (3.0 - 2.0 * lateral)
+        lower_rim = np.clip((seam[1] - points[:, 1] - 1.0) / 3.0, 0.0, 1.0)
+        lower_rim = lower_rim * lower_rim * (3.0 - 2.0 * lower_rim)
+        delta[:, 1] += (8.0 * activation * (1.0 - float(smirk)) *
+                        corner_field * lateral * lower_rim * core).astype(delta.dtype)
+
+test_oral.py
+    def test_live_vowel_rounds_native_side_corners_without_touching_closures(self):
+        for key, frame, upper, lower in (
+                ("003", 14, 2744, 2743), ("040", 3, 2744, 2743),
+                ("003", 14, 3399, 3483), ("040", 3, 3399, 3483)):
+            local, _, jaw = oral._head_local(key, frame)
+            correction = oral._speech_lip_delta(local, jaw)
+            native_gap = float(local[upper, 1] - local[lower, 1])
+            corrected_gap = float((local + correction)[upper, 1] -
+                                  (local + correction)[lower, 1])
+            self.assertGreater(native_gap, 5.0, (key, frame, upper, lower))
+            self.assertGreater(correction[lower, 1] - correction[upper, 1], 0.7,
+                               (key, frame, upper, lower))
+            self.assertLess(corrected_gap, native_gap - 0.7,
+                            (key, frame, upper, lower))
+
+        local, _, jaw = oral._head_local("040", 3)
+        correction = oral._speech_lip_delta(local, jaw)
+        for anchor, neighbor in ((2743, 2742), (3483, 3484)):
+            self.assertLess(abs(correction[anchor, 1] - correction[neighbor, 1]), 1.5)
+        closed, _, closed_jaw = oral._head_local("003", 16)
+        np.testing.assert_array_equal(oral._speech_lip_delta(closed, closed_jaw),
+                                      np.zeros_like(closed))

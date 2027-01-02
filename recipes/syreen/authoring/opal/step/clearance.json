@@ -1,0 +1,144 @@
+{
+  "threshold_mm": 3.0,
+  "measurement": "two-way vertex-to-opposing-triangle Euclidean surface distance",
+  "poses": {
+    "Daybreakfit": {
+      "right_foot_to_left_shin": {
+        "threshold_mm": 3.0,
+        "source_vertices_within_threshold": 42,
+        "opposing_vertices_within_threshold": 9,
+        "source_spread_mm_xyz": [
+          150.7266845703125,
+          38.38299560546875,
+          69.91727447509766
+        ],
+        "opposing_spread_mm_xyz": [
+          125.41180419921875,
+          37.1993408203125,
+          72.98550415039062
+        ],
+        "opposing_direction_xyz": [
+          0.6011314932669213,
+          -0.09279083820577182,
+          -0.7937447877924942
+        ],
+        "source_distance_min_mm": 0.271198779077954,
+        "opposing_distance_min_mm": 0.5576608120200165
+      },
+      "right_foot_to_left_foot": {
+        "threshold_mm": 3.0,
+        "source_vertices_within_threshold": 0,
+        "opposing_vertices_within_threshold": 0,
+        "source_spread_mm_xyz": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "opposing_spread_mm_xyz": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "opposing_direction_xyz": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "source_distance_min_mm": 13.120694423617245,
+        "opposing_distance_min_mm": 12.454095013878296
+      }
+    },
+    "bendline/best": {
+      "right_foot_to_left_shin": {
+        "threshold_mm": 3.0,
+        "source_vertices_within_threshold": 0,
+        "opposing_vertices_within_threshold": 0,
+        "source_spread_mm_xyz": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "opposing_spread_mm_xyz": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "opposing_direction_xyz": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "source_distance_min_mm": 31.0326899237461,
+        "opposing_distance_min_mm": 37.3676734773122
+      },
+      "right_foot_to_left_foot": {
+        "threshold_mm": 3.0,
+        "source_vertices_within_threshold": 0,
+        "opposing_vertices_within_threshold": 0,
+        "source_spread_mm_xyz": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "opposing_spread_mm_xyz": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "opposing_direction_xyz": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "source_distance_min_mm": 44.749693335676746,
+        "opposing_distance_min_mm": 44.728971825921356
+      }
+    },
+    "bendrest/delta": {
+      "right_foot_to_left_shin": {
+        "threshold_mm": 3.0,
+        "source_vertices_within_threshold": 38,
+        "opposing_vertices_within_threshold": 6,
+        "source_spread_mm_xyz": [
+          147.8055419921875,
+          35.4342041015625,
+          67.0740737915039
+        ],
+        "opposing_spread_mm_xyz": [
+          124.16546630859375,
+          31.0919189453125,
+          69.41130065917969
+        ],
+        "opposing_direction_xyz": [
+          0.8261797272835112,
+          0.11298110161453548,
+          -0.5519622531511634
+        ],
+        "source_distance_min_mm": 0.0641105806173566,
+        "opposing_distance_min_mm": 0.7588978226446966
+      },
+      "right_foot_to_left_foot": {
+        "threshold_mm": 3.0,
+        "source_vertices_within_threshold": 0,
+        "opposing_vertices_within_threshold": 0,
+        "source_spread_mm_xyz": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "opposing_spread_mm_xyz": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "opposing_direction_xyz": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "source_distance_min_mm": 14.035794613877318,
+        "opposing_distance_min_mm": 13.571540496738422
+      }
+    }
+  }
+}

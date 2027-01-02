@@ -1,0 +1,2028 @@
+{
+  "schema_version": 1,
+  "source": "syreen-040.ogg",
+  "duration_seconds": 7.262766,
+  "fps": 24,
+  "viseme_status": "approximate",
+  "viseme_note": "Mouth values are stylized broad viseme estimates driven by the recovered transcript and manually estimated word intervals; no facial or phoneme motion was recovered from the audio.",
+  "timing_note": "Word and caption boundaries are approximate waveform-guided estimates; the source audio performance is unchanged. Whisper validates the words, not these boundaries.",
+  "mouth_value_range": [
+    0,
+    1
+  ],
+  "frames": [
+    {
+      "frame": 0,
+      "time": 0.0,
+      "word": "Ah,",
+      "mouth": {
+        "aperture": 0.658,
+        "rounding": 0.12,
+        "spread": 0.32,
+        "smile": 0.18
+      }
+    },
+    {
+      "frame": 1,
+      "time": 0.041667,
+      "word": "Ah,",
+      "mouth": {
+        "aperture": 0.687,
+        "rounding": 0.12,
+        "spread": 0.32,
+        "smile": 0.18
+      }
+    },
+    {
+      "frame": 2,
+      "time": 0.083333,
+      "word": "Ah,",
+      "mouth": {
+        "aperture": 0.7,
+        "rounding": 0.12,
+        "spread": 0.32,
+        "smile": 0.18
+      }
+    },
+    {
+      "frame": 3,
+      "time": 0.125,
+      "word": "Ah,",
+      "mouth": {
+        "aperture": 0.689,
+        "rounding": 0.12,
+        "spread": 0.32,
+        "smile": 0.18
+      }
+    },
+    {
+      "frame": 4,
+      "time": 0.166667,
+      "word": "Ah,",
+      "mouth": {
+        "aperture": 0.661,
+        "rounding": 0.12,
+        "spread": 0.32,
+        "smile": 0.18
+      }
+    },
+    {
+      "frame": 5,
+      "time": 0.208333,
+      "word": "Ah,",
+      "mouth": {
+        "aperture": 0.631,
+        "rounding": 0.12,
+        "spread": 0.32,
+        "smile": 0.18
+      }
+    },
+    {
+      "frame": 6,
+      "time": 0.25,
+      "word": "Ah,",
+      "mouth": {
+        "aperture": 0.616,
+        "rounding": 0.12,
+        "spread": 0.32,
+        "smile": 0.18
+      }
+    },
+    {
+      "frame": 7,
+      "time": 0.291667,
+      "word": "Ah,",
+      "mouth": {
+        "aperture": 0.625,
+        "rounding": 0.12,
+        "spread": 0.32,
+        "smile": 0.18
+      }
+    },
+    {
+      "frame": 8,
+      "time": 0.333333,
+      "word": "Ah,",
+      "mouth": {
+        "aperture": 0.653,
+        "rounding": 0.12,
+        "spread": 0.32,
+        "smile": 0.18
+      }
+    },
+    {
+      "frame": 9,
+      "time": 0.375,
+      "word": null,
+      "mouth": {
+        "aperture": 0.0,
+        "rounding": 0.0,
+        "spread": 0.0,
+        "smile": 0.0
+      }
+    },
+    {
+      "frame": 10,
+      "time": 0.416667,
+      "word": null,
+      "mouth": {
+        "aperture": 0.0,
+        "rounding": 0.0,
+        "spread": 0.0,
+        "smile": 0.0
+      }
+    },
+    {
+      "frame": 11,
+      "time": 0.458333,
+      "word": null,
+      "mouth": {
+        "aperture": 0.0,
+        "rounding": 0.0,
+        "spread": 0.0,
+        "smile": 0.0
+      }
+    },
+    {
+      "frame": 12,
+      "time": 0.5,
+      "word": null,
+      "mouth": {
+        "aperture": 0.0,
+        "rounding": 0.0,
+        "spread": 0.0,
+        "smile": 0.0
+      }
+    },
+    {
+      "frame": 13,
+      "time": 0.541667,
+      "word": null,
+      "mouth": {
+        "aperture": 0.0,
+        "rounding": 0.0,
+        "spread": 0.0,
+        "smile": 0.0
+      }
+    },
+    {
+      "frame": 14,
+      "time": 0.583333,
+      "word": null,
+      "mouth": {
+        "aperture": 0.0,
+        "rounding": 0.0,
+        "spread": 0.0,
+        "smile": 0.0
+      }
+    },
+    {
+      "frame": 15,
+      "time": 0.625,
+      "word": null,
+      "mouth": {
+        "aperture": 0.0,
+        "rounding": 0.0,
+        "spread": 0.0,
+        "smile": 0.0
+      }
+    },
+    {
+      "frame": 16,
+      "time": 0.666667,
+      "word": null,
+      "mouth": {
+        "aperture": 0.0,
+        "rounding": 0.0,
+        "spread": 0.0,
+        "smile": 0.0
+      }
+    },
+    {
+      "frame": 17,
+      "time": 0.708333,
+      "word": null,
+      "mouth": {
+        "aperture": 0.0,
+        "rounding": 0.0,
+        "spread": 0.0,
+        "smile": 0.0
+      }
+    },
+    {
+      "frame": 18,
+      "time": 0.75,
+      "word": null,
+      "mouth": {
+        "aperture": 0.0,
+        "rounding": 0.0,
+        "spread": 0.0,
+        "smile": 0.0
+      }
+    },
+    {
+      "frame": 19,
+      "time": 0.791667,
+      "word": null,
+      "mouth": {
+        "aperture": 0.0,
+        "rounding": 0.0,
+        "spread": 0.0,
+        "smile": 0.0
+      }
+    },
+    {
+      "frame": 20,
+      "time": 0.833333,
+      "word": null,
+      "mouth": {
+        "aperture": 0.0,
+        "rounding": 0.0,
+        "spread": 0.0,
+        "smile": 0.0
+      }
+    },
+    {
+      "frame": 21,
+      "time": 0.875,
+      "word": null,
+      "mouth": {
+        "aperture": 0.0,
+        "rounding": 0.0,
+        "spread": 0.0,
+        "smile": 0.0
+      }
+    },
+    {
+      "frame": 22,
+      "time": 0.916667,
+      "word": "my",
+      "mouth": {
+        "aperture": 0.084,
+        "rounding": 0.18,
+        "spread": 0.45,
+        "smile": 0.18
+      }
+    },
+    {
+      "frame": 23,
+      "time": 0.958333,
+      "word": "my",
+      "mouth": {
+        "aperture": 0.473,
+        "rounding": 0.18,
+        "spread": 0.45,
+        "smile": 0.18
+      }
+    },
+    {
+      "frame": 24,
+      "time": 1.0,
+      "word": "my",
+      "mouth": {
+        "aperture": 0.431,
+        "rounding": 0.18,
+        "spread": 0.45,
+        "smile": 0.18
+      }
+    },
+    {
+      "frame": 25,
+      "time": 1.041667,
+      "word": "my",
+      "mouth": {
+        "aperture": 0.078,
+        "rounding": 0.18,
+        "spread": 0.45,
+        "smile": 0.18
+      }
+    },
+    {
+      "frame": 26,
+      "time": 1.083333,
+      "word": "beautiful",
+      "mouth": {
+        "aperture": 0.064,
+        "rounding": 0.12,
+        "spread": 0.72,
+        "smile": 0.52
+      }
+    },
+    {
+      "frame": 27,
+      "time": 1.125,
+      "word": "beautiful",
+      "mouth": {
+        "aperture": 0.368,
+        "rounding": 0.12,
+        "spread": 0.72,
+        "smile": 0.52
+      }
+    },
+    {
+      "frame": 28,
+      "time": 1.166667,
+      "word": "beautiful",
+      "mouth": {
+        "aperture": 0.369,
+        "rounding": 0.12,
+        "spread": 0.72,
+        "smile": 0.52
+      }
+    },
+    {
+      "frame": 29,
+      "time": 1.208333,
+      "word": "beautiful",
+      "mouth": {
+        "aperture": 0.361,
+        "rounding": 0.12,
+        "spread": 0.72,
+        "smile": 0.52
+      }
+    },
+    {
+      "frame": 30,
+      "time": 1.25,
+      "word": "beautiful",
+      "mouth": {
+        "aperture": 0.346,
+        "rounding": 0.12,
+        "spread": 0.72,
+        "smile": 0.52
+      }
+    },
+    {
+      "frame": 31,
+      "time": 1.291667,
+      "word": "beautiful",
+      "mouth": {
+        "aperture": 0.332,
+        "rounding": 0.12,
+        "spread": 0.72,
+        "smile": 0.52
+      }
+    },
+    {
+      "frame": 32,
+      "time": 1.333333,
+      "word": "beautiful",
+      "mouth": {
+        "aperture": 0.326,
+        "rounding": 0.12,
+        "spread": 0.72,
+        "smile": 0.52
+      }
+    },
+    {
+      "frame": 33,
+      "time": 1.375,
+      "word": "beautiful",
+      "mouth": {
+        "aperture": 0.059,
+        "rounding": 0.12,
+        "spread": 0.72,
+        "smile": 0.52
+      }
+    },
+    {
+      "frame": 34,
+      "time": 1.416667,
+      "word": "beautiful",
+      "mouth": {
+        "aperture": 0.062,
+        "rounding": 0.12,
+        "spread": 0.72,
+        "smile": 0.52
+      }
+    },
+    {
+      "frame": 35,
+      "time": 1.458333,
+      "word": "Captain",
+      "mouth": {
+        "aperture": 0.122,
+        "rounding": 0.12,
+        "spread": 0.32,
+        "smile": 0.52
+      }
+    },
+    {
+      "frame": 36,
+      "time": 1.5,
+      "word": "Captain",
+      "mouth": {
+        "aperture": 0.696,
+        "rounding": 0.12,
+        "spread": 0.32,
+        "smile": 0.52
+      }
+    },
+    {
+      "frame": 37,
+      "time": 1.541667,
+      "word": "Captain",
+      "mouth": {
+        "aperture": 0.699,
+        "rounding": 0.12,
+        "spread": 0.32,
+        "smile": 0.52
+      }
+    },
+    {
+      "frame": 38,
+      "time": 1.583333,
+      "word": "Captain",
+      "mouth": {
+        "aperture": 0.684,
+        "rounding": 0.12,
+        "spread": 0.32,
+        "smile": 0.52
+      }
+    },
+    {
+      "frame": 39,
+      "time": 1.625,
+      "word": "Captain",
+      "mouth": {
+        "aperture": 0.658,
+        "rounding": 0.12,
+        "spread": 0.32,
+        "smile": 0.52
+      }
+    },
+    {
+      "frame": 40,
+      "time": 1.666667,
+      "word": "Captain",
+      "mouth": {
+        "aperture": 0.632,
+        "rounding": 0.12,
+        "spread": 0.32,
+        "smile": 0.52
+      }
+    },
+    {
+      "frame": 41,
+      "time": 1.708333,
+      "word": "Captain",
+      "mouth": {
+        "aperture": 0.617,
+        "rounding": 0.12,
+        "spread": 0.32,
+        "smile": 0.52
+      }
+    },
+    {
+      "frame": 42,
+      "time": 1.75,
+      "word": "Captain",
+      "mouth": {
+        "aperture": 0.62,
+        "rounding": 0.12,
+        "spread": 0.32,
+        "smile": 0.52
+      }
+    },
+    {
+      "frame": 43,
+      "time": 1.791667,
+      "word": "Captain",
+      "mouth": {
+        "aperture": 0.115,
+        "rounding": 0.12,
+        "spread": 0.32,
+        "smile": 0.52
+      }
+    },
+    {
+      "frame": 44,
+      "time": 1.833333,
+      "word": "from",
+      "mouth": {
+        "aperture": 0.06,
+        "rounding": 0.82,
+        "spread": 0.12,
+        "smile": 0.18
+      }
+    },
+    {
+      "frame": 45,
+      "time": 1.875,
+      "word": "from",
+      "mouth": {
+        "aperture": 0.332,
+        "rounding": 0.82,
+        "spread": 0.12,
+        "smile": 0.18
+      }
+    },
+    {
+      "frame": 46,
+      "time": 1.916667,
+      "word": "from",
+      "mouth": {
+        "aperture": 0.301,
+        "rounding": 0.82,
+        "spread": 0.12,
+        "smile": 0.18
+      }
+    },
+    {
+      "frame": 47,
+      "time": 1.958333,
+      "word": "from",
+      "mouth": {
+        "aperture": 0.057,
+        "rounding": 0.82,
+        "spread": 0.12,
+        "smile": 0.18
+      }
+    },
+    {
+      "frame": 48,
+      "time": 2.0,
+      "word": "Earth!",
+      "mouth": {
+        "aperture": 0.37,
+        "rounding": 0.12,
+        "spread": 0.72,
+        "smile": 0.52
+      }
+    },
+    {
+      "frame": 49,
+      "time": 2.041667,
+      "word": "Earth!",
+      "mouth": {
+        "aperture": 0.346,
+        "rounding": 0.12,
+        "spread": 0.72,
+        "smile": 0.52
+      }
+    },
+    {
+      "frame": 50,
+      "time": 2.083333,
+      "word": "Earth!",
+      "mouth": {
+        "aperture": 0.326,
+        "rounding": 0.12,
+        "spread": 0.72,
+        "smile": 0.52
+      }
+    },
+    {
+      "frame": 51,
+      "time": 2.125,
+      "word": null,
+      "mouth": {
+        "aperture": 0.0,
+        "rounding": 0.0,
+        "spread": 0.0,
+        "smile": 0.28
+      }
+    },
+    {
+      "frame": 52,
+      "time": 2.166667,
+      "word": null,
+      "mouth": {
+        "aperture": 0.0,
+        "rounding": 0.0,
+        "spread": 0.0,
+        "smile": 0.28
+      }
+    },
+    {
+      "frame": 53,
+      "time": 2.208333,
+      "word": null,
+      "mouth": {
+        "aperture": 0.0,
+        "rounding": 0.0,
+        "spread": 0.0,
+        "smile": 0.28
+      }
+    },
+    {
+      "frame": 54,
+      "time": 2.25,
+      "word": null,
+      "mouth": {
+        "aperture": 0.0,
+        "rounding": 0.0,
+        "spread": 0.0,
+        "smile": 0.28
+      }
+    },
+    {
+      "frame": 55,
+      "time": 2.291667,
+      "word": "What",
+      "mouth": {
+        "aperture": 0.674,
+        "rounding": 0.12,
+        "spread": 0.32,
+        "smile": 0.18
+      }
+    },
+    {
+      "frame": 56,
+      "time": 2.333333,
+      "word": "What",
+      "mouth": {
+        "aperture": 0.699,
+        "rounding": 0.12,
+        "spread": 0.32,
+        "smile": 0.18
+      }
+    },
+    {
+      "frame": 57,
+      "time": 2.375,
+      "word": "What",
+      "mouth": {
+        "aperture": 0.658,
+        "rounding": 0.12,
+        "spread": 0.32,
+        "smile": 0.18
+      }
+    },
+    {
+      "frame": 58,
+      "time": 2.416667,
+      "word": "What",
+      "mouth": {
+        "aperture": 0.617,
+        "rounding": 0.12,
+        "spread": 0.32,
+        "smile": 0.18
+      }
+    },
+    {
+      "frame": 59,
+      "time": 2.458333,
+      "word": "What",
+      "mouth": {
+        "aperture": 0.642,
+        "rounding": 0.12,
+        "spread": 0.32,
+        "smile": 0.18
+      }
+    },
+    {
+      "frame": 60,
+      "time": 2.5,
+      "word": "can",
+      "mouth": {
+        "aperture": 0.699,
+        "rounding": 0.12,
+        "spread": 0.32,
+        "smile": 0.18
+      }
+    },
+    {
+      "frame": 61,
+      "time": 2.541667,
+      "word": "can",
+      "mouth": {
+        "aperture": 0.655,
+        "rounding": 0.12,
+        "spread": 0.32,
+        "smile": 0.18
+      }
+    },
+    {
+      "frame": 62,
+      "time": 2.583333,
+      "word": "can",
+      "mouth": {
+        "aperture": 0.619,
+        "rounding": 0.12,
+        "spread": 0.32,
+        "smile": 0.18
+      }
+    },
+    {
+      "frame": 63,
+      "time": 2.625,
+      "word": "I",
+      "mouth": {
+        "aperture": 0.218,
+        "rounding": 0.1,
+        "spread": 0.78,
+        "smile": 0.18
+      }
+    },
+    {
+      "frame": 64,
+      "time": 2.666667,
+      "word": "I",
+      "mouth": {
+        "aperture": 0.197,
+        "rounding": 0.1,
+        "spread": 0.78,
+        "smile": 0.18
+      }
+    },
+    {
+      "frame": 65,
+      "time": 2.708333,
+      "word": "do",
+      "mouth": {
+        "aperture": 0.327,
+        "rounding": 0.82,
+        "spread": 0.12,
+        "smile": 0.18
+      }
+    },
+    {
+      "frame": 66,
+      "time": 2.75,
+      "word": "do",
+      "mouth": {
+        "aperture": 0.336,
+        "rounding": 0.82,
+        "spread": 0.12,
+        "smile": 0.18
+      }
+    },
+    {
+      "frame": 67,
+      "time": 2.791667,
+      "word": "do",
+      "mouth": {
+        "aperture": 0.303,
+        "rounding": 0.82,
+        "spread": 0.12,
+        "smile": 0.18
+      }
+    },
+    {
+      "frame": 68,
+      "time": 2.833333,
+      "word": "do",
+      "mouth": {
+        "aperture": 0.314,
+        "rounding": 0.82,
+        "spread": 0.12,
+        "smile": 0.18
+      }
+    },
+    {
+      "frame": 69,
+      "time": 2.875,
+      "word": "for",
+      "mouth": {
+        "aperture": 0.34,
+        "rounding": 0.82,
+        "spread": 0.12,
+        "smile": 0.18
+      }
+    },
+    {
+      "frame": 70,
+      "time": 2.916667,
+      "word": "for",
+      "mouth": {
+        "aperture": 0.314,
+        "rounding": 0.82,
+        "spread": 0.12,
+        "smile": 0.18
+      }
+    },
+    {
+      "frame": 71,
+      "time": 2.958333,
+      "word": "for",
+      "mouth": {
+        "aperture": 0.303,
+        "rounding": 0.82,
+        "spread": 0.12,
+        "smile": 0.18
+      }
+    },
+    {
+      "frame": 72,
+      "time": 3.0,
+      "word": "you?",
+      "mouth": {
+        "aperture": 0.461,
+        "rounding": 0.18,
+        "spread": 0.45,
+        "smile": 0.18
+      }
+    },
+    {
+      "frame": 73,
+      "time": 3.041667,
+      "word": "you?",
+      "mouth": {
+        "aperture": 0.477,
+        "rounding": 0.18,
+        "spread": 0.45,
+        "smile": 0.18
+      }
+    },
+    {
+      "frame": 74,
+      "time": 3.083333,
+      "word": "you?",
+      "mouth": {
+        "aperture": 0.479,
+        "rounding": 0.18,
+        "spread": 0.45,
+        "smile": 0.18
+      }
+    },
+    {
+      "frame": 75,
+      "time": 3.125,
+      "word": "you?",
+      "mouth": {
+        "aperture": 0.468,
+        "rounding": 0.18,
+        "spread": 0.45,
+        "smile": 0.18
+      }
+    },
+    {
+      "frame": 76,
+      "time": 3.166667,
+      "word": "you?",
+      "mouth": {
+        "aperture": 0.448,
+        "rounding": 0.18,
+        "spread": 0.45,
+        "smile": 0.18
+      }
+    },
+    {
+      "frame": 77,
+      "time": 3.208333,
+      "word": "you?",
+      "mouth": {
+        "aperture": 0.43,
+        "rounding": 0.18,
+        "spread": 0.45,
+        "smile": 0.18
+      }
+    },
+    {
+      "frame": 78,
+      "time": 3.25,
+      "word": "you?",
+      "mouth": {
+        "aperture": 0.422,
+        "rounding": 0.18,
+        "spread": 0.45,
+        "smile": 0.18
+      }
+    },
+    {
+      "frame": 79,
+      "time": 3.291667,
+      "word": "you?",
+      "mouth": {
+        "aperture": 0.43,
+        "rounding": 0.18,
+        "spread": 0.45,
+        "smile": 0.18
+      }
+    },
+    {
+      "frame": 80,
+      "time": 3.333333,
+      "word": "you?",
+      "mouth": {
+        "aperture": 0.448,
+        "rounding": 0.18,
+        "spread": 0.45,
+        "smile": 0.18
+      }
+    },
+    {
+      "frame": 81,
+      "time": 3.375,
+      "word": null,
+      "mouth": {
+        "aperture": 0.0,
+        "rounding": 0.0,
+        "spread": 0.0,
+        "smile": 0.0
+      }
+    },
+    {
+      "frame": 82,
+      "time": 3.416667,
+      "word": null,
+      "mouth": {
+        "aperture": 0.0,
+        "rounding": 0.0,
+        "spread": 0.0,
+        "smile": 0.0
+      }
+    },
+    {
+      "frame": 83,
+      "time": 3.458333,
+      "word": null,
+      "mouth": {
+        "aperture": 0.0,
+        "rounding": 0.0,
+        "spread": 0.0,
+        "smile": 0.0
+      }
+    },
+    {
+      "frame": 84,
+      "time": 3.5,
+      "word": null,
+      "mouth": {
+        "aperture": 0.0,
+        "rounding": 0.0,
+        "spread": 0.0,
+        "smile": 0.0
+      }
+    },
+    {
+      "frame": 85,
+      "time": 3.541667,
+      "word": null,
+      "mouth": {
+        "aperture": 0.0,
+        "rounding": 0.0,
+        "spread": 0.0,
+        "smile": 0.0
+      }
+    },
+    {
+      "frame": 86,
+      "time": 3.583333,
+      "word": null,
+      "mouth": {
+        "aperture": 0.0,
+        "rounding": 0.0,
+        "spread": 0.0,
+        "smile": 0.0
+      }
+    },
+    {
+      "frame": 87,
+      "time": 3.625,
+      "word": null,
+      "mouth": {
+        "aperture": 0.0,
+        "rounding": 0.0,
+        "spread": 0.0,
+        "smile": 0.0
+      }
+    },
+    {
+      "frame": 88,
+      "time": 3.666667,
+      "word": null,
+      "mouth": {
+        "aperture": 0.0,
+        "rounding": 0.0,
+        "spread": 0.0,
+        "smile": 0.0
+      }
+    },
+    {
+      "frame": 89,
+      "time": 3.708333,
+      "word": null,
+      "mouth": {
+        "aperture": 0.0,
+        "rounding": 0.0,
+        "spread": 0.0,
+        "smile": 0.0
+      }
+    },
+    {
+      "frame": 90,
+      "time": 3.75,
+      "word": null,
+      "mouth": {
+        "aperture": 0.0,
+        "rounding": 0.0,
+        "spread": 0.0,
+        "smile": 0.0
+      }
+    },
+    {
+      "frame": 91,
+      "time": 3.791667,
+      "word": null,
+      "mouth": {
+        "aperture": 0.0,
+        "rounding": 0.0,
+        "spread": 0.0,
+        "smile": 0.0
+      }
+    },
+    {
+      "frame": 92,
+      "time": 3.833333,
+      "word": null,
+      "mouth": {
+        "aperture": 0.0,
+        "rounding": 0.0,
+        "spread": 0.0,
+        "smile": 0.0
+      }
+    },
+    {
+      "frame": 93,
+      "time": 3.875,
+      "word": null,
+      "mouth": {
+        "aperture": 0.0,
+        "rounding": 0.0,
+        "spread": 0.0,
+        "smile": 0.0
+      }
+    },
+    {
+      "frame": 94,
+      "time": 3.916667,
+      "word": null,
+      "mouth": {
+        "aperture": 0.0,
+        "rounding": 0.0,
+        "spread": 0.0,
+        "smile": 0.0
+      }
+    },
+    {
+      "frame": 95,
+      "time": 3.958333,
+      "word": null,
+      "mouth": {
+        "aperture": 0.0,
+        "rounding": 0.0,
+        "spread": 0.0,
+        "smile": 0.0
+      }
+    },
+    {
+      "frame": 96,
+      "time": 4.0,
+      "word": null,
+      "mouth": {
+        "aperture": 0.0,
+        "rounding": 0.0,
+        "spread": 0.0,
+        "smile": 0.0
+      }
+    },
+    {
+      "frame": 97,
+      "time": 4.041667,
+      "word": null,
+      "mouth": {
+        "aperture": 0.0,
+        "rounding": 0.0,
+        "spread": 0.0,
+        "smile": 0.0
+      }
+    },
+    {
+      "frame": 98,
+      "time": 4.083333,
+      "word": null,
+      "mouth": {
+        "aperture": 0.0,
+        "rounding": 0.0,
+        "spread": 0.0,
+        "smile": 0.0
+      }
+    },
+    {
+      "frame": 99,
+      "time": 4.125,
+      "word": null,
+      "mouth": {
+        "aperture": 0.0,
+        "rounding": 0.0,
+        "spread": 0.0,
+        "smile": 0.0
+      }
+    },
+    {
+      "frame": 100,
+      "time": 4.166667,
+      "word": null,
+      "mouth": {
+        "aperture": 0.0,
+        "rounding": 0.0,
+        "spread": 0.0,
+        "smile": 0.0
+      }
+    },
+    {
+      "frame": 101,
+      "time": 4.208333,
+      "word": "Please",
+      "mouth": {
+        "aperture": 0.063,
+        "rounding": 0.12,
+        "spread": 0.72,
+        "smile": 0.18
+      }
+    },
+    {
+      "frame": 102,
+      "time": 4.25,
+      "word": "Please",
+      "mouth": {
+        "aperture": 0.064,
+        "rounding": 0.12,
+        "spread": 0.72,
+        "smile": 0.18
+      }
+    },
+    {
+      "frame": 103,
+      "time": 4.291667,
+      "word": "Please",
+      "mouth": {
+        "aperture": 0.065,
+        "rounding": 0.12,
+        "spread": 0.72,
+        "smile": 0.18
+      }
+    },
+    {
+      "frame": 104,
+      "time": 4.333333,
+      "word": "Please",
+      "mouth": {
+        "aperture": 0.065,
+        "rounding": 0.12,
+        "spread": 0.72,
+        "smile": 0.18
+      }
+    },
+    {
+      "frame": 105,
+      "time": 4.375,
+      "word": "Please",
+      "mouth": {
+        "aperture": 0.367,
+        "rounding": 0.12,
+        "spread": 0.72,
+        "smile": 0.18
+      }
+    },
+    {
+      "frame": 106,
+      "time": 4.416667,
+      "word": "Please",
+      "mouth": {
+        "aperture": 0.369,
+        "rounding": 0.12,
+        "spread": 0.72,
+        "smile": 0.18
+      }
+    },
+    {
+      "frame": 107,
+      "time": 4.458333,
+      "word": "Please",
+      "mouth": {
+        "aperture": 0.37,
+        "rounding": 0.12,
+        "spread": 0.72,
+        "smile": 0.18
+      }
+    },
+    {
+      "frame": 108,
+      "time": 4.5,
+      "word": "Please",
+      "mouth": {
+        "aperture": 0.369,
+        "rounding": 0.12,
+        "spread": 0.72,
+        "smile": 0.18
+      }
+    },
+    {
+      "frame": 109,
+      "time": 4.541667,
+      "word": "Please",
+      "mouth": {
+        "aperture": 0.368,
+        "rounding": 0.12,
+        "spread": 0.72,
+        "smile": 0.18
+      }
+    },
+    {
+      "frame": 110,
+      "time": 4.583333,
+      "word": "Please",
+      "mouth": {
+        "aperture": 0.364,
+        "rounding": 0.12,
+        "spread": 0.72,
+        "smile": 0.18
+      }
+    },
+    {
+      "frame": 111,
+      "time": 4.625,
+      "word": "Please",
+      "mouth": {
+        "aperture": 0.36,
+        "rounding": 0.12,
+        "spread": 0.72,
+        "smile": 0.18
+      }
+    },
+    {
+      "frame": 112,
+      "time": 4.666667,
+      "word": "Please",
+      "mouth": {
+        "aperture": 0.355,
+        "rounding": 0.12,
+        "spread": 0.72,
+        "smile": 0.18
+      }
+    },
+    {
+      "frame": 113,
+      "time": 4.708333,
+      "word": "Please",
+      "mouth": {
+        "aperture": 0.35,
+        "rounding": 0.12,
+        "spread": 0.72,
+        "smile": 0.18
+      }
+    },
+    {
+      "frame": 114,
+      "time": 4.75,
+      "word": "Please",
+      "mouth": {
+        "aperture": 0.344,
+        "rounding": 0.12,
+        "spread": 0.72,
+        "smile": 0.18
+      }
+    },
+    {
+      "frame": 115,
+      "time": 4.791667,
+      "word": "Please",
+      "mouth": {
+        "aperture": 0.339,
+        "rounding": 0.12,
+        "spread": 0.72,
+        "smile": 0.18
+      }
+    },
+    {
+      "frame": 116,
+      "time": 4.833333,
+      "word": "Please",
+      "mouth": {
+        "aperture": 0.334,
+        "rounding": 0.12,
+        "spread": 0.72,
+        "smile": 0.18
+      }
+    },
+    {
+      "frame": 117,
+      "time": 4.875,
+      "word": "Please",
+      "mouth": {
+        "aperture": 0.33,
+        "rounding": 0.12,
+        "spread": 0.72,
+        "smile": 0.18
+      }
+    },
+    {
+      "frame": 118,
+      "time": 4.916667,
+      "word": "Please",
+      "mouth": {
+        "aperture": 0.328,
+        "rounding": 0.12,
+        "spread": 0.72,
+        "smile": 0.18
+      }
+    },
+    {
+      "frame": 119,
+      "time": 4.958333,
+      "word": "Please",
+      "mouth": {
+        "aperture": 0.326,
+        "rounding": 0.12,
+        "spread": 0.72,
+        "smile": 0.18
+      }
+    },
+    {
+      "frame": 120,
+      "time": 5.0,
+      "word": "Please",
+      "mouth": {
+        "aperture": 0.326,
+        "rounding": 0.12,
+        "spread": 0.72,
+        "smile": 0.18
+      }
+    },
+    {
+      "frame": 121,
+      "time": 5.041667,
+      "word": "Please",
+      "mouth": {
+        "aperture": 0.327,
+        "rounding": 0.12,
+        "spread": 0.72,
+        "smile": 0.18
+      }
+    },
+    {
+      "frame": 122,
+      "time": 5.083333,
+      "word": "Please",
+      "mouth": {
+        "aperture": 0.329,
+        "rounding": 0.12,
+        "spread": 0.72,
+        "smile": 0.18
+      }
+    },
+    {
+      "frame": 123,
+      "time": 5.125,
+      "word": "Please",
+      "mouth": {
+        "aperture": 0.06,
+        "rounding": 0.12,
+        "spread": 0.72,
+        "smile": 0.18
+      }
+    },
+    {
+      "frame": 124,
+      "time": 5.166667,
+      "word": "Please",
+      "mouth": {
+        "aperture": 0.061,
+        "rounding": 0.12,
+        "spread": 0.72,
+        "smile": 0.18
+      }
+    },
+    {
+      "frame": 125,
+      "time": 5.208333,
+      "word": "Please",
+      "mouth": {
+        "aperture": 0.062,
+        "rounding": 0.12,
+        "spread": 0.72,
+        "smile": 0.18
+      }
+    },
+    {
+      "frame": 126,
+      "time": 5.25,
+      "word": null,
+      "mouth": {
+        "aperture": 0.0,
+        "rounding": 0.0,
+        "spread": 0.0,
+        "smile": 0.0
+      }
+    },
+    {
+      "frame": 127,
+      "time": 5.291667,
+      "word": null,
+      "mouth": {
+        "aperture": 0.0,
+        "rounding": 0.0,
+        "spread": 0.0,
+        "smile": 0.0
+      }
+    },
+    {
+      "frame": 128,
+      "time": 5.333333,
+      "word": null,
+      "mouth": {
+        "aperture": 0.0,
+        "rounding": 0.0,
+        "spread": 0.0,
+        "smile": 0.0
+      }
+    },
+    {
+      "frame": 129,
+      "time": 5.375,
+      "word": null,
+      "mouth": {
+        "aperture": 0.0,
+        "rounding": 0.0,
+        "spread": 0.0,
+        "smile": 0.0
+      }
+    },
+    {
+      "frame": 130,
+      "time": 5.416667,
+      "word": null,
+      "mouth": {
+        "aperture": 0.0,
+        "rounding": 0.0,
+        "spread": 0.0,
+        "smile": 0.0
+      }
+    },
+    {
+      "frame": 131,
+      "time": 5.458333,
+      "word": null,
+      "mouth": {
+        "aperture": 0.0,
+        "rounding": 0.0,
+        "spread": 0.0,
+        "smile": 0.0
+      }
+    },
+    {
+      "frame": 132,
+      "time": 5.5,
+      "word": null,
+      "mouth": {
+        "aperture": 0.0,
+        "rounding": 0.0,
+        "spread": 0.0,
+        "smile": 0.0
+      }
+    },
+    {
+      "frame": 133,
+      "time": 5.541667,
+      "word": null,
+      "mouth": {
+        "aperture": 0.0,
+        "rounding": 0.0,
+        "spread": 0.0,
+        "smile": 0.0
+      }
+    },
+    {
+      "frame": 134,
+      "time": 5.583333,
+      "word": null,
+      "mouth": {
+        "aperture": 0.0,
+        "rounding": 0.0,
+        "spread": 0.0,
+        "smile": 0.0
+      }
+    },
+    {
+      "frame": 135,
+      "time": 5.625,
+      "word": null,
+      "mouth": {
+        "aperture": 0.0,
+        "rounding": 0.0,
+        "spread": 0.0,
+        "smile": 0.0
+      }
+    },
+    {
+      "frame": 136,
+      "time": 5.666667,
+      "word": null,
+      "mouth": {
+        "aperture": 0.0,
+        "rounding": 0.0,
+        "spread": 0.0,
+        "smile": 0.0
+      }
+    },
+    {
+      "frame": 137,
+      "time": 5.708333,
+      "word": null,
+      "mouth": {
+        "aperture": 0.0,
+        "rounding": 0.0,
+        "spread": 0.0,
+        "smile": 0.0
+      }
+    },
+    {
+      "frame": 138,
+      "time": 5.75,
+      "word": null,
+      "mouth": {
+        "aperture": 0.0,
+        "rounding": 0.0,
+        "spread": 0.0,
+        "smile": 0.0
+      }
+    },
+    {
+      "frame": 139,
+      "time": 5.791667,
+      "word": null,
+      "mouth": {
+        "aperture": 0.0,
+        "rounding": 0.0,
+        "spread": 0.0,
+        "smile": 0.0
+      }
+    },
+    {
+      "frame": 140,
+      "time": 5.833333,
+      "word": null,
+      "mouth": {
+        "aperture": 0.0,
+        "rounding": 0.0,
+        "spread": 0.0,
+        "smile": 0.0
+      }
+    },
+    {
+      "frame": 141,
+      "time": 5.875,
+      "word": null,
+      "mouth": {
+        "aperture": 0.0,
+        "rounding": 0.0,
+        "spread": 0.0,
+        "smile": 0.0
+      }
+    },
+    {
+      "frame": 142,
+      "time": 5.916667,
+      "word": null,
+      "mouth": {
+        "aperture": 0.0,
+        "rounding": 0.0,
+        "spread": 0.0,
+        "smile": 0.0
+      }
+    },
+    {
+      "frame": 143,
+      "time": 5.958333,
+      "word": null,
+      "mouth": {
+        "aperture": 0.0,
+        "rounding": 0.0,
+        "spread": 0.0,
+        "smile": 0.0
+      }
+    },
+    {
+      "frame": 144,
+      "time": 6.0,
+      "word": null,
+      "mouth": {
+        "aperture": 0.0,
+        "rounding": 0.0,
+        "spread": 0.0,
+        "smile": 0.0
+      }
+    },
+    {
+      "frame": 145,
+      "time": 6.041667,
+      "word": null,
+      "mouth": {
+        "aperture": 0.0,
+        "rounding": 0.0,
+        "spread": 0.0,
+        "smile": 0.0
+      }
+    },
+    {
+      "frame": 146,
+      "time": 6.083333,
+      "word": null,
+      "mouth": {
+        "aperture": 0.0,
+        "rounding": 0.0,
+        "spread": 0.0,
+        "smile": 0.0
+      }
+    },
+    {
+      "frame": 147,
+      "time": 6.125,
+      "word": "tell",
+      "mouth": {
+        "aperture": 0.35,
+        "rounding": 0.12,
+        "spread": 0.72,
+        "smile": 0.18
+      }
+    },
+    {
+      "frame": 148,
+      "time": 6.166667,
+      "word": "tell",
+      "mouth": {
+        "aperture": 0.364,
+        "rounding": 0.12,
+        "spread": 0.72,
+        "smile": 0.18
+      }
+    },
+    {
+      "frame": 149,
+      "time": 6.208333,
+      "word": "tell",
+      "mouth": {
+        "aperture": 0.37,
+        "rounding": 0.12,
+        "spread": 0.72,
+        "smile": 0.18
+      }
+    },
+    {
+      "frame": 150,
+      "time": 6.25,
+      "word": "tell",
+      "mouth": {
+        "aperture": 0.365,
+        "rounding": 0.12,
+        "spread": 0.72,
+        "smile": 0.18
+      }
+    },
+    {
+      "frame": 151,
+      "time": 6.291667,
+      "word": "tell",
+      "mouth": {
+        "aperture": 0.351,
+        "rounding": 0.12,
+        "spread": 0.72,
+        "smile": 0.18
+      }
+    },
+    {
+      "frame": 152,
+      "time": 6.333333,
+      "word": "tell",
+      "mouth": {
+        "aperture": 0.336,
+        "rounding": 0.12,
+        "spread": 0.72,
+        "smile": 0.18
+      }
+    },
+    {
+      "frame": 153,
+      "time": 6.375,
+      "word": "tell",
+      "mouth": {
+        "aperture": 0.326,
+        "rounding": 0.12,
+        "spread": 0.72,
+        "smile": 0.18
+      }
+    },
+    {
+      "frame": 154,
+      "time": 6.416667,
+      "word": "tell",
+      "mouth": {
+        "aperture": 0.328,
+        "rounding": 0.12,
+        "spread": 0.72,
+        "smile": 0.18
+      }
+    },
+    {
+      "frame": 155,
+      "time": 6.458333,
+      "word": "tell",
+      "mouth": {
+        "aperture": 0.34,
+        "rounding": 0.12,
+        "spread": 0.72,
+        "smile": 0.18
+      }
+    },
+    {
+      "frame": 156,
+      "time": 6.5,
+      "word": "me.",
+      "mouth": {
+        "aperture": 0.064,
+        "rounding": 0.12,
+        "spread": 0.72,
+        "smile": 0.18
+      }
+    },
+    {
+      "frame": 157,
+      "time": 6.541667,
+      "word": "me.",
+      "mouth": {
+        "aperture": 0.066,
+        "rounding": 0.12,
+        "spread": 0.72,
+        "smile": 0.18
+      }
+    },
+    {
+      "frame": 158,
+      "time": 6.583333,
+      "word": "me.",
+      "mouth": {
+        "aperture": 0.37,
+        "rounding": 0.12,
+        "spread": 0.72,
+        "smile": 0.18
+      }
+    },
+    {
+      "frame": 159,
+      "time": 6.625,
+      "word": "me.",
+      "mouth": {
+        "aperture": 0.367,
+        "rounding": 0.12,
+        "spread": 0.72,
+        "smile": 0.18
+      }
+    },
+    {
+      "frame": 160,
+      "time": 6.666667,
+      "word": "me.",
+      "mouth": {
+        "aperture": 0.358,
+        "rounding": 0.12,
+        "spread": 0.72,
+        "smile": 0.18
+      }
+    },
+    {
+      "frame": 161,
+      "time": 6.708333,
+      "word": "me.",
+      "mouth": {
+        "aperture": 0.345,
+        "rounding": 0.12,
+        "spread": 0.72,
+        "smile": 0.18
+      }
+    },
+    {
+      "frame": 162,
+      "time": 6.75,
+      "word": "me.",
+      "mouth": {
+        "aperture": 0.333,
+        "rounding": 0.12,
+        "spread": 0.72,
+        "smile": 0.18
+      }
+    },
+    {
+      "frame": 163,
+      "time": 6.791667,
+      "word": "me.",
+      "mouth": {
+        "aperture": 0.326,
+        "rounding": 0.12,
+        "spread": 0.72,
+        "smile": 0.18
+      }
+    },
+    {
+      "frame": 164,
+      "time": 6.833333,
+      "word": "me.",
+      "mouth": {
+        "aperture": 0.327,
+        "rounding": 0.12,
+        "spread": 0.72,
+        "smile": 0.18
+      }
+    },
+    {
+      "frame": 165,
+      "time": 6.875,
+      "word": "me.",
+      "mouth": {
+        "aperture": 0.06,
+        "rounding": 0.12,
+        "spread": 0.72,
+        "smile": 0.18
+      }
+    },
+    {
+      "frame": 166,
+      "time": 6.916667,
+      "word": "me.",
+      "mouth": {
+        "aperture": 0.062,
+        "rounding": 0.12,
+        "spread": 0.72,
+        "smile": 0.18
+      }
+    },
+    {
+      "frame": 167,
+      "time": 6.958333,
+      "word": null,
+      "mouth": {
+        "aperture": 0.0,
+        "rounding": 0.0,
+        "spread": 0.0,
+        "smile": 0.0
+      }
+    },
+    {
+      "frame": 168,
+      "time": 7.0,
+      "word": null,
+      "mouth": {
+        "aperture": 0.0,
+        "rounding": 0.0,
+        "spread": 0.0,
+        "smile": 0.0
+      }
+    },
+    {
+      "frame": 169,
+      "time": 7.041667,
+      "word": null,
+      "mouth": {
+        "aperture": 0.0,
+        "rounding": 0.0,
+        "spread": 0.0,
+        "smile": 0.0
+      }
+    },
+    {
+      "frame": 170,
+      "time": 7.083333,
+      "word": null,
+      "mouth": {
+        "aperture": 0.0,
+        "rounding": 0.0,
+        "spread": 0.0,
+        "smile": 0.0
+      }
+    },
+    {
+      "frame": 171,
+      "time": 7.125,
+      "word": null,
+      "mouth": {
+        "aperture": 0.0,
+        "rounding": 0.0,
+        "spread": 0.0,
+        "smile": 0.0
+      }
+    },
+    {
+      "frame": 172,
+      "time": 7.166667,
+      "word": null,
+      "mouth": {
+        "aperture": 0.0,
+        "rounding": 0.0,
+        "spread": 0.0,
+        "smile": 0.0
+      }
+    },
+    {
+      "frame": 173,
+      "time": 7.208333,
+      "word": null,
+      "mouth": {
+        "aperture": 0.0,
+        "rounding": 0.0,
+        "spread": 0.0,
+        "smile": 0.0
+      }
+    }
+  ],
+  "words": [
+    {
+      "text": "Ah,",
+      "start": 0.0,
+      "end": 0.34
+    },
+    {
+      "text": "my",
+      "start": 0.9,
+      "end": 1.06
+    },
+    {
+      "text": "beautiful",
+      "start": 1.06,
+      "end": 1.43
+    },
+    {
+      "text": "Captain",
+      "start": 1.43,
+      "end": 1.82
+    },
+    {
+      "text": "from",
+      "start": 1.82,
+      "end": 1.96
+    },
+    {
+      "text": "Earth!",
+      "start": 1.96,
+      "end": 2.12
+    },
+    {
+      "text": "What",
+      "start": 2.28,
+      "end": 2.47
+    },
+    {
+      "text": "can",
+      "start": 2.47,
+      "end": 2.61
+    },
+    {
+      "text": "I",
+      "start": 2.61,
+      "end": 2.7
+    },
+    {
+      "text": "do",
+      "start": 2.7,
+      "end": 2.84
+    },
+    {
+      "text": "for",
+      "start": 2.84,
+      "end": 2.98
+    },
+    {
+      "text": "you?",
+      "start": 2.98,
+      "end": 3.34
+    },
+    {
+      "text": "Please",
+      "start": 4.2,
+      "end": 5.25
+    },
+    {
+      "text": "tell",
+      "start": 6.12,
+      "end": 6.48
+    },
+    {
+      "text": "me.",
+      "start": 6.48,
+      "end": 6.92
+    }
+  ],
+  "expressive_beats": [
+    {
+      "time": 0.0,
+      "kind": "attention_open",
+      "note": "Bright greeting; open onset on Ah"
+    },
+    {
+      "time": 0.9,
+      "kind": "admiring_smile",
+      "note": "Smile begins with my beautiful Captain"
+    },
+    {
+      "time": 2.28,
+      "kind": "questioning",
+      "note": "Small brow-led conversational question; mouth shapes remain speech-led"
+    },
+    {
+      "time": 4.2,
+      "kind": "inviting_pause",
+      "note": "Gentle invitation; sustained please, then a deliberate pause before tell me"
+    }
+  ]
+}
